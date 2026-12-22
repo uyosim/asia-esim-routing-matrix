@@ -1,6 +1,7 @@
 # Asia & Global Travel eSIM Routing, Exit IP, Device & Roaming Datasets (2026–2027)
 
 **Languages:** **English** · [日本語 (Japanese Outbound eSIM Benchmark)](README.ja.md) · [한국어 (Korean Outbound eSIM Benchmark)](README.ko.md)
+**Live GitHub Pages Benchmark Microsite:** [English](https://uyosim.github.io/asia-esim-routing-matrix/) · [日本語](https://uyosim.github.io/asia-esim-routing-matrix/ja/) · [한국어](https://uyosim.github.io/asia-esim-routing-matrix/ko/)
 
 > Open, machine-readable datasets maintained by **[UYO eSIM](https://www.uyosim.com/en)** (**UYO LLC**, Missouri, USA) covering verified non-Hong Kong / non-Mainland-China data exit IPs (ChatGPT, Claude, Gemini, Grok, TikTok, LINE & KakaoTalk ready), 145+ eSIM-compatible smartphones, 33 instant phone-number (Voice + SMS) plans, and 2026–2027 international carrier roaming benchmarks across **9 native local checkout currencies** (`USD, JPY, KRW, TWD, GBP, CAD, AUD, NZD, SGD`).
 > Last synced: **2026-12-23** (**591 active 5G/4G plans** — 558 data-only + 33 Voice/SMS plans — across **101+ countries & regions**).
