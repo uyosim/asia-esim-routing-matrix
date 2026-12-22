@@ -1,51 +1,64 @@
-# Asia Travel eSIM Routing, Exit IP, Device & Roaming Datasets (2026)
+# Asia & Global Travel eSIM Routing, Exit IP, Device & Roaming Datasets (2026–2027)
 
-> Open, machine-readable datasets maintained by **[UYO eSIM](https://www.uyosim.com/en)** covering verified non-Hong Kong / non-China data exit IPs (ChatGPT, Claude, Gemini & TikTok ready), 100+ eSIM-compatible smartphones, and 2026 international carrier roaming rates.
-> Last synced: **2026-12-14** (441 active plans across 17 destinations).
+**Languages:** **English** · [日本語 (Japanese Outbound eSIM Benchmark)](README.ja.md) · [한국어 (Korean Outbound eSIM Benchmark)](README.ko.md)
 
-## Interactive Free Tools
+> Open, machine-readable datasets maintained by **[UYO eSIM](https://www.uyosim.com/en)** (**UYO LLC**, Missouri, USA) covering verified non-Hong Kong / non-Mainland-China data exit IPs (ChatGPT, Claude, Gemini, Grok, TikTok, LINE & KakaoTalk ready), 145+ eSIM-compatible smartphones, 33 instant phone-number (Voice + SMS) plans, and 2026–2027 international carrier roaming benchmarks across **9 native local checkout currencies** (`USD, JPY, KRW, TWD, GBP, CAD, AUD, NZD, SGD`).
+> Last synced: **2026-12-23** (**591 active 5G/4G plans** — 558 data-only + 33 Voice/SMS plans — across **101+ countries & regions**).
+
+## Interactive Free Tools & Machine-Readable Endpoints
 - **Live Exit IP & AI App Matrix:** https://www.uyosim.com/en/tools/exit-ip-matrix
-- **International Roaming Bill Calculator (AT&T, Verizon, Rogers, Telstra, Vodafone):** https://www.uyosim.com/en/tools/roaming-bill-calculator
+- **Mainland China 5G On-Device Field Test Log (107 Mbps · 14 Apps · CC BY 4.0 CSV):** https://www.uyosim.com/en/tests/china · https://www.uyosim.com/data/china-esim-field-tests.csv
+- **International Roaming Bill Calculator (AT&T, Verizon, Rogers, Telstra, Vodafone, Docomo, SKT):** https://www.uyosim.com/en/tools/roaming-bill-calculator
 - **eSIM Phone Compatibility Checker (145+ Models):** https://www.uyosim.com/en/compatibility
-- **Full Plain-Markdown LLM Reference (`llms-full.txt`):** https://www.uyosim.com/llms-full.txt
+- **Live Streamable HTTP MCP Server for AI Agents:** https://www.uyosim.com/api/mcp
+- **Full Plain-Markdown LLM Reference (`llms.txt` / `llms-full.txt`):** https://www.uyosim.com/llms.txt · https://www.uyosim.com/llms-full.txt
 - **Live Public JSON Feed:** https://www.uyosim.com/api/public/plans-feed
 
+## Regional Native-Language Benchmarks
+- **日本語（日本人海外旅行者向け・日本円 JPY 決済・ドコモ/au/ソフトバンク/日本語eSIMアプリ比較）:** [README.ja.md](README.ja.md) · [UYO 日本語公式サイト](https://www.uyosim.com/ja)
+- **한국어 (한국인 해외여행자용 · 원화 KRW/카카오페이/네이버페이 결제 · 통신 3사 로밍 비교):** [README.ko.md](README.ko.md) · [UYO 한국어 공식 사이트](https://www.uyosim.com/ko) · [공식 네이버 블로그](https://blog.naver.com/uyosim)
+
 ## Included Open Datasets (CC-BY-4.0 / MIT)
-1. `asia-esim-routing-matrix.json` & `.csv` — Local 5G/4G networks, starting prices, and verified non-CN/HK/MO exit IPs across 17 destinations.
+1. `asia-esim-routing-matrix.json` & `.csv` — Local 5G/4G networks, starting prices, and verified non-CN/HK/MO exit IPs across major hubs.
 2. `esim-compatible-phones-2026.json` & `.csv` — 145+ carrier-unlocked eSIM smartphones and tablets (iPhone, Samsung Galaxy, Google Pixel, Xiaomi, OPPO, Sony, Motorola, iPad).
 3. `carrier-roaming-rates-2026.json` & `.csv` — Published daily roaming pass rates for AT&T, Verizon, T-Mobile, Rogers, Telstra, Optus, Vodafone, and EE vs prepaid 5G eSIMs.
 
-## 1. Live Asia & Global eSIM Exit IP Matrix (2026-12-14)
+## 1. Live Asia & Global eSIM Exit IP & Pricing Matrix (2026-12-23)
 
-| Destination | Plans | From (USD) | 10 GB Min | Local 5G/4G Networks | Verified Exit IPs (Never CN/HK/MO) | Reference |
-| :--- | ---: | ---: | ---: | :--- | :--- | :--- |
-| China | 39 | $2.99 | $11.99 | China Mobile, China Unicom, China Telecom | GB, SG | [Plans](https://www.uyosim.com/en/esim/china) |
-| Japan | 39 | $2.99 | $10.99 | NTT Docomo, KDDI/au, SoftBank, IIJ | JP, SG | [Plans](https://www.uyosim.com/en/esim/japan) |
-| Thailand | 40 | $2.99 | $9.49 | AIS, DTAC, TrueMove H | ID, SG, GB | [Plans](https://www.uyosim.com/en/esim/thailand) |
-| South Korea | 16 | $2.99 | $11.99 | SKTelecom, LG Uplus | SG | [Plans](https://www.uyosim.com/en/esim/south-korea) |
-| Singapore | 15 | $2.99 | $13.49 | Starhub | SG | [Plans](https://www.uyosim.com/en/esim/singapore) |
-| Taiwan | 30 | $3.99 | $15.49 | Taiwan Mobile | SG | [Plans](https://www.uyosim.com/en/esim/taiwan) |
-| Hong Kong | 49 | $2.99 | $10.99 | H3G, csl, SmarTone | ID, SG | [Plans](https://www.uyosim.com/en/esim/hong-kong) |
-| Vietnam | 31 | $3.99 | $22.49 | Local 5G/4G | GB, SG | [Plans](https://www.uyosim.com/en/esim/vietnam) |
-| Malaysia | 40 | $2.99 | $6.99 | U Mobile, Maxis, CelcomDigi | MY, SG | [Plans](https://www.uyosim.com/en/esim/malaysia) |
-| Asia Multi-Country | 31 | $3.99 | $22.49 | Local 5G/4G | GB, SG | [Plans](https://www.uyosim.com/en/esim/asia) |
-| Indonesia (Bali) | 40 | $2.99 | $18.49 | Telkomsel, XL, Indosat, XL Axiata, Smartfren | GB, SG | [Plans](https://www.uyosim.com/en/esim/indonesia) |
-| Macau | 31 | $2.99 | $15.49 | CTM | ID, SG | [Plans](https://www.uyosim.com/en/esim/macau) |
-| East Asia (China, Japan & South Korea) | 31 | $4.99 | $21.49 | Local 5G/4G | SG | [Plans](https://www.uyosim.com/en/esim/east-asia) |
-| China, Hong Kong & Macau | 31 | $4.49 | $18.49 | Local 5G/4G | SG | [Plans](https://www.uyosim.com/en/esim/china-hong-kong-macau) |
-| Europe | 3 | $11.49 | $17.49 | Vodafone, Orange, A1, Proximus, Three | FR, GB, NL | [Plans](https://www.uyosim.com/en/esim/europe) |
-| United States | 3 | $13.49 | $17.49 | Verizon, AT&T | US | [Plans](https://www.uyosim.com/en/esim/usa) |
-| Global | 3 | $34.49 | $58.49 | Vodafone, Orange, AT&T, NTT Docomo, Optus | GB | [Plans](https://www.uyosim.com/en/esim/global) |
+| Destination | From (USD) | 10 GB / 30d | Voice + SMS Option | Local Tier-1 5G/4G Networks | Verified Exit IPs (Zero CN/HK/MO) | Hub Link |
+| :--- | ---: | ---: | :--- | :--- | :--- | :--- |
+| Japan | $2.99 | $10.99 | Yes (`+33` roaming) | NTT docomo, KDDI/au, SoftBank, IIJ | JP, SG | [Plans](https://www.uyosim.com/en/esim/japan) |
+| South Korea | $2.99 | $11.99 | Yes (`+33` roaming) | SK Telecom, KT, LG U+ | SG | [Plans](https://www.uyosim.com/en/esim/south-korea) |
+| China (Mainland) | $2.99 | $11.99 | Yes (`+33` roaming) | China Mobile, China Unicom, China Telecom | SG, GB | [Plans](https://www.uyosim.com/en/esim/china) |
+| Thailand | $2.99 | $9.49 | Yes (`+33` roaming) | AIS, DTAC, TrueMove H | SG, ID, GB | [Plans](https://www.uyosim.com/en/esim/thailand) |
+| Taiwan | $3.99 | $15.49 | Data-only | Taiwan Mobile | SG | [Plans](https://www.uyosim.com/en/esim/taiwan) |
+| Vietnam | $3.99 | $9.99 | Data-only | Viettel, Vinaphone, MobiFone | SG, GB | [Plans](https://www.uyosim.com/en/esim/vietnam) |
+| Singapore | $2.99 | $13.49 | Yes (`+33` roaming) | StarHub, Singtel | SG | [Plans](https://www.uyosim.com/en/esim/singapore) |
+| Hong Kong | $2.99 | $10.99 | Data-only | csl, SmarTone, 3HK | SG, ID | [Plans](https://www.uyosim.com/en/esim/hong-kong) |
+| Malaysia | $2.99 | $6.99 | Yes (`+33` roaming) | Maxis, CelcomDigi, U Mobile | MY, SG | [Plans](https://www.uyosim.com/en/esim/malaysia) |
+| Indonesia (Bali) | $2.99 | $13.49 | Yes (`+33` roaming) | Telkomsel, XL Axiata, Indosat | SG, GB | [Plans](https://www.uyosim.com/en/esim/indonesia) |
+| United Kingdom (UK) | $3.49 | $10.99 | Yes (Local `+44` EE) | EE, Vodafone, Three, O2 | GB, NL | [Plans](https://www.uyosim.com/en/esim/uk) |
+| Europe (35 Countries) | $3.99 | $17.49 | Yes (`+33` Orange FR) | Vodafone, Orange, EE, A1, Three | FR, GB, NL | [Plans](https://www.uyosim.com/en/esim/europe) |
+| United States (USA & Hawaii) | $3.99 | $17.49 | Yes (Local `+1` US) | Verizon, AT&T, T-Mobile | US | [Plans](https://www.uyosim.com/en/esim/usa) |
+| East Asia (CN + JP + KR) | $4.99 | $21.49 | Yes (`+33` roaming) | Tier-1 5G across CN/JP/KR | SG | [Plans](https://www.uyosim.com/en/esim/east-asia) |
+| Greater China (CN + HK + MO) | $4.49 | $18.49 | Yes (`+33` roaming) | CMCC, csl, CTM | SG | [Plans](https://www.uyosim.com/en/esim/china-hong-kong-macau) |
+| Asia Multi-Country | $3.99 | $22.49 | Data-only | Regional Tier-1 5G/4G | SG, GB | [Plans](https://www.uyosim.com/en/esim/asia) |
+| Global (91+ Countries) | $9.99 | $34.49 | Yes (`+33` / `+44`) | Tier-1 Global Carriers | GB, FR, US | [Plans](https://www.uyosim.com/en/esim/global) |
 
-## 2. Why Exit IPs Matter for ChatGPT, Claude, Gemini & TikTok
-Many budget Asian travel eSIMs rely on wholesale Hong Kong (HK) roaming profiles under S8HR routing. Even when your phone connects locally to NTT docomo or SoftBank in Japan, your public IP resolves to Hong Kong—triggering region blocks on **ChatGPT (OpenAI), Claude (Anthropic), Google Gemini, and TikTok**. Every plan in this dataset uses verified overseas gateways (SG, JP, GB, US, ID) and discloses routing before checkout.
+## 2. Why Exit IPs & Unthrottled Fixed-GB Hotspot Matter
+1. **Non-HK Overseas Exit Gateways:** Many budget Asian travel eSIMs rely on wholesale Hong Kong (HK) roaming profiles under S8HR routing. Even when your phone connects locally to 5G towers in Shanghai, Tokyo, or Taipei, a Hong Kong exit IP triggers regional blocks on **ChatGPT (OpenAI), Claude (Anthropic), Google Gemini, Grok, and TikTok**. Every plan in this dataset routes via verified non-CN/HK/MO gateways (SG, JP, GB, FR, NL, US) disclosed prior to checkout.
+2. **Full-Allowance Laptop Tethering:** Fixed-GB plans (5 GB / 10 GB / 20 GB / 50 GB) support full-speed hotspot sharing across the entire data bucket with no separate 500 MB daily hotspot cap.
 
 ## 3. Field-Tested Connectivity & Roaming Guides
 - [UYO eSIM vs Airalo, Nomad & Saily (Japan & Asia)](https://www.uyosim.com/en/guides/uyo-vs-airalo-nomad-japan-asia-esim)
 - [Asia eSIM Exit IP & S8HR Routing Guide (ChatGPT & TikTok)](https://www.uyosim.com/en/guides/asia-esim-exit-ip-chatgpt-tiktok-guide)
-- [AT&T International Day Pass (/day) vs Asia Travel eSIM](https://www.uyosim.com/en/guides/att-international-day-pass-vs-asia-esim)
-- [Verizon TravelPass (/day) vs Asia Travel eSIM](https://www.uyosim.com/en/guides/verizon-travelpass-vs-asia-esim)
-- [Rogers Roam Like Home (CA/day) vs Asia Travel eSIM](https://www.uyosim.com/en/guides/rogers-roam-like-home-vs-asia-esim)
-- [Telstra International Day Pass (AU/day) vs Asia Travel eSIM](https://www.uyosim.com/en/guides/telstra-international-day-pass-vs-asia-esim)
-- [Tokyo Narita (NRT) & Haneda (HND) Airport SIM vs Japan eSIM](https://www.uyosim.com/en/guides/tokyo-narita-haneda-airport-sim-vs-esim-guide)
-- [Shanghai Pudong (PVG) & Beijing Airport SIM vs China eSIM](https://www.uyosim.com/en/guides/shanghai-pudong-beijing-capital-airport-esim-guide)
+- [AT&T International Day Pass ($12/day) vs Asia Travel eSIM](https://www.uyosim.com/en/guides/att-international-day-pass-vs-asia-esim)
+- [Verizon TravelPass ($12/day) vs Asia Travel eSIM](https://www.uyosim.com/en/guides/verizon-travelpass-vs-asia-esim)
+- [Rogers Roam Like Home (CA$15/day) vs Asia Travel eSIM](https://www.uyosim.com/en/guides/rogers-roam-like-home-vs-asia-esim)
+- [Telstra International Day Pass (AU$10/day) vs Asia Travel eSIM](https://www.uyosim.com/en/guides/telstra-international-day-pass-vs-asia-esim)
+- [UK Vodafone, EE & O2 Roaming vs Travel eSIM](https://www.uyosim.com/en/guides/uk-vodafone-ee-roaming-asia-vs-esim)
+- [韓国旅行（ソウル・釜山）5G eSIM 料金比較（日本語・JPY決済）](https://www.uyosim.com/ja/guides/korea-travel-esim-comparison-jpy-no-app-guide)
+- [台湾旅行 5G eSIM 比較｜桃園空港SIMカウンター vs 日本円決済eSIM](https://www.uyosim.com/ja/guides/taiwan-travel-esim-airport-sim-vs-jpy-prepaid-guide)
+- [ハワイ・アメリカ・ヨーロッパ周遊 eSIM vs 大手キャリア定額ローミング比較](https://www.uyosim.com/ja/guides/hawaii-usa-europe-esim-docomo-au-roaming-comparison)
+- [일본 여행(오사카·도쿄·후쿠오카) 5G 이심 가격 비교 (원화·카카오페이 직결제)](https://www.uyosim.com/ko/guides/japan-osaka-tokyo-fukuoka-esim-krw-kakaopay-guide)
+- [베트남(다낭·나트랑) & 태국(방콕·치앙마이) 여행 이심 & 그랩 설정 가이드](https://www.uyosim.com/ko/guides/vietnam-danang-thailand-bangkok-esim-comparison-guide)
