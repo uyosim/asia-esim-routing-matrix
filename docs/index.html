@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2026–2027 Global & Asia Travel 5G eSIM Routing, Exit IP, Hotspot & Roaming Benchmark Dataset</title>
+  <meta name="description" content="Open CC BY 4.0 benchmark dataset covering 101+ travel eSIM destinations, non-Hong Kong overseas exit gateways (ChatGPT, Claude, Gemini, TikTok ready), unthrottled fixed-GB laptop hotspot rules, 33 instant Voice+SMS plans, and 14-day home-carrier roaming cost comparisons." />
+  <link rel="canonical" href="https://uyosim.github.io/asia-esim-routing-matrix/" />
+  <link rel="alternate" hreflang="en" href="https://uyosim.github.io/asia-esim-routing-matrix/" />
+  <link rel="alternate" hreflang="ja" href="https://uyosim.github.io/asia-esim-routing-matrix/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://uyosim.github.io/asia-esim-routing-matrix/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://uyosim.github.io/asia-esim-routing-matrix/" />
+  <style>
+    :root { --bg:#0b1017; --card:#131b26; --line:#233044; --ink:#eef3f9; --muted:#9fb0c7; --accent:#38bdf8; --ok:#34d399; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    .wrap { max-width:1080px; margin:0 auto; padding:32px 20px 64px; }
+    .lang-bar { display:flex; gap:12px; flex-wrap:wrap; font-size:14px; margin-bottom:20px; padding-bottom:14px; border-bottom:1px solid var(--line); }
+    .lang-bar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    .badge { display:inline-block; padding:4px 10px; border-radius:999px; background:rgba(56,189,248,.14); color:var(--accent); font-size:12px; font-weight:600; letter-spacing:.03em; }
+    h1 { font-size:clamp(26px,4vw,38px); line-height:1.18; margin:12px 0; }
+    h2 { font-size:22px; margin:36px 0 12px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    p, li { color:#d5e0ee; }
+    a { color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; margin:22px 0; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; }
+    .stat { font-size:26px; font-weight:700; color:var(--ok); }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:14px; background:var(--card); margin:16px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; text-align:left; }
+    th, td { padding:11px 14px; border-bottom:1px solid var(--line); white-space:nowrap; }
+    th { background:#182332; color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.04em; }
+    tr:last-child td { border-bottom:none; }
+    footer { margin-top:44px; padding-top:20px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Global & Asia Travel 5G eSIM Routing, Exit IP, Hotspot & Carrier Roaming Dataset (2026–2027)",
+    "description": "Open machine-readable dataset covering verified non-Hong Kong / non-Mainland-China eSIM data exit gateways, Tier-1 5G local networks, 33 instant Voice+SMS phone-number plans, 145+ compatible smartphones, and 14-day international carrier roaming comparisons.",
+    "url": "https://uyosim.github.io/asia-esim-routing-matrix/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "dateModified": "2026-12-23",
+    "creator": {
+      "@type": "Organization",
+      "name": "UYO eSIM (UYO LLC)",
+      "url": "https://www.uyosim.com/en"
+    },
+    "distribution": [
+      { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://www.uyosim.com/data/china-esim-field-tests.csv" },
+      { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://www.uyosim.com/api/public/plans-feed" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="lang-bar" aria-label="Language switcher">
+      <span><strong>Language:</strong></span>
+      <span>English</span> ·
+      <a href="./ja/">日本語 (日本円決済・海外eSIM比較)</a> ·
+      <a href="./ko/">한국어 (원화·카카오페이 직결제 비교)</a> ·
+      <a href="https://github.com/uyosim/asia-esim-routing-matrix">GitHub Source (CSV/JSON)</a>
+    </nav>
+
+    <span class="badge">CC BY 4.0 Open Benchmark · Synced 2026-12-23</span>
+    <h1>Global &amp; Asia Travel 5G eSIM Routing, Exit IP, Hotspot &amp; Roaming Benchmark (2026–2027)</h1>
+    <p>Maintained by the roaming engineering team at <a href="https://www.uyosim.com/en">UYO eSIM</a> (<strong>UYO LLC</strong>, Missouri, USA). Covers <strong>591 active 5G/4G plans</strong> (558 data-only + 33 instant Voice+SMS phone-number plans) across <strong>101+ destinations</strong>, settled natively in <strong>9 local currencies</strong> (<code>USD, GBP, CAD, AUD, NZD, SGD, JPY, KRW, TWD</code>) with zero app download or passport upload.</p>
+
+    <section class="grid" aria-label="Key benchmark metrics">
+      <div class="card"><div class="stat">107 Mbps</div><div>Shanghai CMCC 5G field-tested throughput via Singapore gateway (0% packet loss, 14 apps verified)</div></div>
+      <div class="card"><div class="stat">0 HK / CN Exits</div><div>Every plan routes via SG, JP, GB, FR, NL, or US — keeping ChatGPT, Claude, Gemini, Grok &amp; TikTok accessible</div></div>
+      <div class="card"><div class="stat">33 Voice+SMS SKUs</div><div>Instant local <code>+44</code> UK, <code>+1</code> US/CA, <code>+61</code> AU &amp; <code>+33</code> Europe/Asia phone numbers without ID upload</div></div>
+      <div class="card"><div class="stat">No 500 MB Cap</div><div>Fixed-GB buckets (5–50 GB) allow full-allowance laptop hotspot tethering with 30-day unused cash refund</div></div>
+    </section>
+
+    <h2>1. Live 17-Hub Tier-1 5G Network, Exit IP &amp; 14-Day Roaming Comparison</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Destination</th>
+            <th>Start (USD)</th>
+            <th>10 GB / 30d</th>
+            <th>14-Day Carrier Roaming Pass</th>
+            <th>Voice + SMS Option</th>
+            <th>Local Tier-1 5G Networks</th>
+            <th>Verified Exit IP</th>
+            <th>Live Catalog</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Japan</td><td>$2.99</td><td><strong>$10.99</strong></td><td>$140–$168 ($10–$12/day)</td><td>Yes (<code>+33</code>)</td><td>NTT docomo, KDDI/au, SoftBank</td><td>JP, SG</td><td><a href="https://www.uyosim.com/en/esim/japan">Japan 5G Plans</a></td></tr>
+          <tr><td>South Korea</td><td>$2.99</td><td><strong>$11.99</strong></td><td>$140–$168</td><td>Yes (<code>+33</code>)</td><td>SK Telecom, KT, LG U+</td><td>SG</td><td><a href="https://www.uyosim.com/en/esim/south-korea">Korea 5G Plans</a></td></tr>
+          <tr><td>Mainland China</td><td>$2.99</td><td><strong>$11.99</strong></td><td>$140–$168</td><td>Yes (<code>+33</code>)</td><td>China Mobile, Unicom, Telecom</td><td>SG, GB (Never HK)</td><td><a href="https://www.uyosim.com/en/esim/china">China 5G Plans</a></td></tr>
+          <tr><td>Europe (35 Countries)</td><td>$3.99</td><td><strong>$17.49</strong></td><td>$140–$210</td><td>Yes (<code>+33</code> Orange FR)</td><td>Vodafone, Orange, EE, A1, Three</td><td>FR, GB, NL</td><td><a href="https://www.uyosim.com/en/esim/europe">Europe 35 Plans</a></td></tr>
+          <tr><td>United Kingdom (UK)</td><td>$3.49</td><td><strong>$10.99</strong></td><td>$140–$168</td><td>Yes (Local <code>+44</code> EE)</td><td>EE, Vodafone, Three, O2</td><td>GB, NL</td><td><a href="https://www.uyosim.com/en/esim/uk">UK 5G Plans</a></td></tr>
+          <tr><td>United States &amp; Hawaii</td><td>$3.99</td><td><strong>$17.49</strong></td><td>CA$210 / £119 / AU$140</td><td>Yes (Local <code>+1</code> US)</td><td>Verizon, AT&amp;T, T-Mobile</td><td>US</td><td><a href="https://www.uyosim.com/en/esim/usa">USA 5G Plans</a></td></tr>
+          <tr><td>Thailand</td><td>$2.99</td><td><strong>$9.49</strong></td><td>$140–$168</td><td>Yes (<code>+33</code>)</td><td>AIS, DTAC, TrueMove H</td><td>SG, ID, GB</td><td><a href="https://www.uyosim.com/en/esim/thailand">Thailand 5G Plans</a></td></tr>
+          <tr><td>Vietnam</td><td>$3.99</td><td><strong>$9.99</strong></td><td>$140–$168</td><td>Data-only</td><td>Viettel, Vinaphone, MobiFone</td><td>SG, GB</td><td><a href="https://www.uyosim.com/en/esim/vietnam">Vietnam 5G Plans</a></td></tr>
+          <tr><td>Taiwan</td><td>$3.99</td><td><strong>$15.49</strong></td><td>$140–$168</td><td>Data-only (No airport ID queue)</td><td>Taiwan Mobile</td><td>SG</td><td><a href="https://www.uyosim.com/en/esim/taiwan">Taiwan 5G Plans</a></td></tr>
+          <tr><td>Indonesia (Bali)</td><td>$2.99</td><td><strong>$13.49</strong></td><td>$140–$168</td><td>Yes (<code>+33</code>)</td><td>Telkomsel, XL Axiata, Indosat</td><td>SG, GB</td><td><a href="https://www.uyosim.com/en/esim/indonesia">Bali 5G Plans</a></td></tr>
+          <tr><td>Singapore</td><td>$2.99</td><td><strong>$13.49</strong></td><td>$140–$168</td><td>Yes (<code>+33</code>)</td><td>StarHub, Singtel</td><td>SG</td><td><a href="https://www.uyosim.com/en/esim/singapore">Singapore 5G Plans</a></td></tr>
+          <tr><td>Malaysia</td><td>$2.99</td><td><strong>$6.99</strong></td><td>$140–$168</td><td>Yes (<code>+33</code>)</td><td>Maxis, CelcomDigi, U Mobile</td><td>MY, SG</td><td><a href="https://www.uyosim.com/en/esim/malaysia">Malaysia 5G Plans</a></td></tr>
+          <tr><td>East Asia (CN+JP+KR)</td><td>$4.99</td><td><strong>$21.49</strong></td><td>$168+</td><td>Yes (<code>+33</code>)</td><td>CMCC, docomo, SKT</td><td>SG</td><td><a href="https://www.uyosim.com/en/esim/east-asia">East Asia Pass</a></td></tr>
+          <tr><td>Global (91+ Countries)</td><td>$9.99</td><td><strong>$34.49</strong></td><td>$168–$250+</td><td>Yes (<code>+33</code> / <code>+44</code>)</td><td>Tier-1 Global Roaming</td><td>GB, FR, US</td><td><a href="https://www.uyosim.com/en/esim/global">Global 5G Plans</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. Open Verification Tools, AI Agent MCP &amp; Field Logs</h2>
+    <ul>
+      <li><a href="https://www.uyosim.com/en/tests/china">Mainland China 5G On-Device Field Test Log (107 Mbps · 14 Apps Screenshot-Verified · CC BY 4.0 CSV)</a></li>
+      <li><a href="https://www.uyosim.com/en/tools/exit-ip-matrix">Interactive Asia &amp; Global eSIM Exit-IP &amp; AI App Compatibility Matrix</a></li>
+      <li><a href="https://www.uyosim.com/en/tools/roaming-bill-calculator">Free International Carrier Roaming Bill Calculator (AT&amp;T, Verizon, Rogers, Telstra, EE, Vodafone)</a></li>
+      <li><a href="https://www.uyosim.com/en/compatibility">145+ Smartphone eSIM Compatibility Checker</a></li>
+      <li><a href="https://www.uyosim.com/en/compare">Side-by-Side Brand Comparisons (UYO vs Airalo, Holafly, Nomad, Saily, Ubigi)</a></li>
+      <li><a href="https://www.uyosim.com/api/mcp">Streamable HTTP MCP Server for AI Agents (<code>https://www.uyosim.com/api/mcp</code>)</a> &amp; <a href="https://www.uyosim.com/llms-full.txt"><code>llms-full.txt</code></a></li>
+    </ul>
+
+    <footer>
+      Published under CC BY 4.0 / MIT by <a href="https://www.uyosim.com/en">UYO LLC</a> · Source datasets available on <a href="https://github.com/uyosim/asia-esim-routing-matrix">GitHub</a>.
+    </footer>
+  </main>
+</body>
+</html>
