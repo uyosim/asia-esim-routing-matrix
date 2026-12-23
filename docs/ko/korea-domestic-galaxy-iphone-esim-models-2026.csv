@@ -1,0 +1,11 @@
+brand,series_ko,kr_domestic_release_esim_supported,overseas_release_esim_supported,first_kr_supported_generation,eid_dial_check,notes_ko
+Samsung Galaxy,갤럭시 S25 / S25+ / S25 울트라 / S25 엣지,true,true,2025,*#06# -> EID 32자리 확인,한국 자급제 및 통신 3사 정발 전 모델 듀얼심(유심+eSIM) 지원
+Samsung Galaxy,갤럭시 S24 / S24+ / S24 울트라 / S24 FE,true,true,2024,*#06# -> EID 32자리 확인,한국 자급제 및 통신 3사 정발 전 모델 지원
+Samsung Galaxy,갤럭시 S23 / S23+ / S23 울트라 / S23 FE,true,true,2023,*#06# -> EID 32자리 확인,국내 정발 갤럭시 S 시리즈 최초 eSIM 탑재 세대
+Samsung Galaxy,갤럭시 S22 / S21 / S20 / 노트20 이하,false,true,미지원 (국내판),*#06# 입력 시 국내판은 EID 없음,주의: 국내 정발 S22 이하는 eSIM 미지원 (북미·유럽 해외판만 지원)
+Samsung Galaxy,갤럭시 Z 폴드4·5·6·7 / Z 플립4·5·6·7,true,true,2022.08,*#06# -> EID 32자리 확인,2022년 8월 출시 폴드4·플립4부터 국내 정발 삼성 최초 eSIM 탑재
+Samsung Galaxy,갤럭시 Z 폴드3·2 / Z 플립3·플립 5G 이하,false,true,미지원 (국내판),*#06# 입력 시 국내판은 EID 없음,국내 정발 폴드3·플립3 이하는 eSIM 하드웨어 미탑재
+Samsung Galaxy,갤럭시 퀀텀4 / 갤럭시 A35 5G / 갤럭시 A55 5G,true,true,2023-2024,*#06# -> EID 32자리 확인,국내 보급형 중 eSIM 지원 모델 (국내판 A34·A53 이하는 미지원)
+Apple iPhone,아이폰 17 / 16 / 15 / 14 / 13 / 12 / 11 / XS / XR / SE2·SE3,true,true,2018,*#06# 또는 설정-일반-정보 EID 확인,한국 정발 전 모델 지원 (단 중국 본토판 및 홍콩판 물리 듀얼유심 모델 제외)
+Apple iPhone,아이폰 X / 8 / 7 이하 구형,false,false,미지원,EID 없음,전체 지역 eSIM 미지원
+Google Pixel,픽셀 4 / 5 / 6 / 7 / 8 / 9 / 10 시리즈,true,true,2019,*#06# -> EID 32자리 확인,SIM 잠금 해제 단말기 전체 지원

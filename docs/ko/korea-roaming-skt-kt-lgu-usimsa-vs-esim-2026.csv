@@ -1,0 +1,12 @@
+destination_ko,iso2,uyo_start_usd,uyo_5gb_30d_usd,uyo_10gb_30d_usd,skt_baro_6gb_krw,skt_baro_12gb_krw,kr_local_reseller_10gb_krw_range,local_tier1_5g_carriers,overseas_exit_ip,hk_ip_free,krw_kakaopay_naverpay_direct,uyo_ko_hub_url
+일본 (오사카·도쿄·후쿠오카·삿포로),JP,2.99,7.99,10.99,39000,59000,14000-22000,"NTT docomo, KDDI au, SoftBank",JP / SG,true,true,https://www.uyosim.com/ko/esim/japan
+태국 (방콕·치앙마이·푸켓),TH,2.99,6.49,9.49,39000,59000,13000-19000,"AIS, DTAC TrueMove H",SG / ID / GB,true,true,https://www.uyosim.com/ko/esim/thailand
+베트남 (다낭·나트랑·푸꾸옥),VN,3.99,6.99,9.99,39000,59000,13000-19000,"Viettel, Vinaphone, MobiFone",SG / GB,true,true,https://www.uyosim.com/ko/esim/vietnam
+대만 (타이베이·가오슝 무실명),TW,3.99,7.99,12.49,39000,59000,15000-22000,"Taiwan Mobile (No eKYC required)",SG,true,true,https://www.uyosim.com/ko/esim/taiwan
+홍콩 · 마카오 통합 (무실명·AI지원),HK/MO,2.99,11.99,14.99,39000,59000,15000-24000,"CSL, 3HK, SmarTone, CTM",SG (Non-HK Exit),true,true,https://www.uyosim.com/ko/esim/china-hong-kong-macau
+중국 본토 (상하이·칭다오·장가계),CN,2.99,9.49,11.99,39000,59000,18000-29000,"China Mobile, China Unicom, China Telecom",SG / GB (Non-HK Exit),true,true,https://www.uyosim.com/ko/esim/china
+인도네시아 · 발리 (IMEI 등록 면제),ID,2.99,9.49,13.49,39000,59000,18000-26000,"Telkomsel, XL, Indosat",SG / GB,true,true,https://www.uyosim.com/ko/esim/indonesia
+말레이시아 (코타키나발루·쿠알라룸푸르),MY,2.99,4.99,6.99,39000,59000,11000-17000,"CelcomDigi, Maxis",SG,true,true,https://www.uyosim.com/ko/esim/malaysia
+싱가포르 (마리나베이·센토사),SG,2.99,6.99,10.99,39000,59000,13000-19000,"Singtel, StarHub, Simba",SG,true,true,https://www.uyosim.com/ko/esim/singapore
+유럽 35개국 통합 (영국·스위스 포함),EU,3.99,8.99,13.99,39000,59000,22000-35000,"Vodafone, Orange, EE, O2 (+33 Voice option)",FR / GB / NL,true,true,https://www.uyosim.com/ko/esim/europe
+미국 본토 · 하와이 (+1 번호 옵션),US,3.99,9.99,13.99,39000,59000,21000-34000,"Verizon, AT&T, T-Mobile (+1 Voice option)",US,true,true,https://www.uyosim.com/ko/esim/usa
