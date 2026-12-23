@@ -4,7 +4,7 @@
 
 > 미국 법인 **UYO LLC**가 운영하는 **[UYO eSIM 한국어 공식 사이트](https://www.uyosim.com/ko)** 및 **[공식 네이버 블로그](https://blog.naver.com/uyosim)** 의 공개 벤치마크 데이터셋(CC BY 4.0)입니다.
 > 한국인 해외여행자가 가장 많이 찾는 **일본(오사카·도쿄·후쿠오카·삿포로)·베트남(다낭·나트랑·푸꾸옥)·태국(방콕·치앙마이)·대만·중국 본토·유럽 35개국·미국/하와이**의 현지 5G 통신망, 해외 데이터 출구 IP(홍콩 IP 미경유), 국내 통신 3사(SKT·KT·LG U+) 로밍 및 해외 달러(USD) 결제 eSIM 앱과의 객관적인 요금·스펙 비교를 담고 있습니다.
-> 최종 동기화: **2026-12-23** (전 세계 101개 이상 국가/지역 · 총 591개 플랜: 데이터 전용 558종 + 여권 업로드 없는 음성통화·문자 포함 33종).
+> 최종 동기화: **2026-12-24** (전 세계 101개 이상 국가/지역 · 총 591개 플랜: 데이터 전용 558종 + 여권 업로드 없는 음성통화·문자 포함 33종 · 원화 `KRW` 포함 14개 통화 현지 직결제).
 
 ---
 
@@ -28,11 +28,13 @@
 | **일본 (오사카·도쿄·후쿠오카)** | US$2.99 | **US$10.99** (원화 직결제) | 약 ₩29,000 ~ ₩44,000 | US$18 ~ US$26 (+해외수수료) | NTT 도코모 / KDDI / 소프트뱅크 | JP / SG | [일본 eSIM](https://www.uyosim.com/ko/esim/japan) |
 | **베트남 (다낭·나트랑·푸꾸옥)** | US$3.99 | **US$9.99** (원화 직결제) | 약 ₩35,000 ~ ₩49,000 | US$18 ~ US$24 (+해외수수료) | Viettel / Vinaphone / MobiFone | SG / GB | [베트남 eSIM](https://www.uyosim.com/ko/esim/vietnam) |
 | **태국 (방콕·치앙마이·푸켓)** | US$2.99 | **US$9.49** (원화 직결제) | 약 ₩35,000 ~ ₩49,000 | US$16 ~ US$22 (+해외수수료) | AIS / DTAC / TrueMove H | SG / ID / GB | [태국 eSIM](https://www.uyosim.com/ko/esim/thailand) |
-| **대만 (타이베이·가오슝)** | US$3.99 | **US$15.49** (원화 직결제) | 약 ₩29,000 ~ ₩42,000 | US$18 ~ US$25 (+해외수수료) | Taiwan Mobile (공항 실명등록 줄서기 불필요) | SG | [대만 eSIM](https://www.uyosim.com/ko/esim/taiwan) |
+| **대만 (타이베이·가오슝)** | US$3.99 | **US$12.49** (원화 직결제) | 약 ₩29,000 ~ ₩42,000 | US$18 ~ US$25 (+해외수수료) | Taiwan Mobile (공항 실명등록 줄서기 불필요) | SG | [대만 eSIM](https://www.uyosim.com/ko/esim/taiwan) |
+| **홍콩 · 마카오 통합** | US$2.99 | **US$11.99~14.99** (원화 직결제) | 약 ₩29,000 ~ ₩39,000 | US$18 ~ US$26 (홍콩 실명인증 주의) | CSL / 3HK / CTM (여권 실명인증 생략) | **SG (홍콩 내 ChatGPT 지원)** | [홍콩 eSIM](https://www.uyosim.com/ko/esim/hong-kong) · [중화권 통합](https://www.uyosim.com/ko/esim/china-hong-kong-macau) |
 | **중국 본토 (상하이·베이징·칭다오)** | US$2.99 | **US$11.99** (원화 직결제) | 약 ₩29,000 ~ ₩59,000 | US$20 ~ US$28 (홍콩 IP는 AI 차단 주의) | 차이나모바일 / 유니콤 / 텔레콤 | **SG / GB (홍콩 IP 없음)** | [중국 eSIM](https://www.uyosim.com/ko/esim/china) |
-| **유럽 35개국 통합** | US$3.99 | **US$17.49** (원화 직결제) | 약 ₩49,000 ~ ₩79,000 | US$28 ~ US$37 (+해외수수료) | Vodafone / Orange / EE / A1 (`+33` 번호 옵션) | FR / GB / NL | [유럽 eSIM](https://www.uyosim.com/ko/esim/europe) |
-| **미국 본토 · 하와이** | US$3.99 | **US$17.49** (원화 직결제) | 약 ₩49,000 ~ ₩79,000 | US$24 ~ US$32 (+해외수수료) | Verizon / AT&T (현지 `+1` 번호 옵션) | US | [미국 eSIM](https://www.uyosim.com/ko/esim/usa) |
-| **인도네시아 (발리)** | US$2.99 | **US$13.49** (원화 직결제) | 약 ₩39,000 ~ ₩59,000 | US$22 ~ US$29 (+해외수수료) | Telkomsel / XL / Indosat | SG / GB | [발리 eSIM](https://www.uyosim.com/ko/esim/indonesia) |
+| **유럽 35개국 통합** | US$3.99 | **US$13.99** (원화 직결제) | 약 ₩59,000 ~ ₩79,000 | US$28 ~ US$37 (+해외수수료) | Vodafone / Orange / EE / A1 (`+33` 번호 옵션) | FR / GB / NL | [유럽 eSIM](https://www.uyosim.com/ko/esim/europe) |
+| **미국 본토 · 하와이** | US$3.99 | **US$13.99** (원화 직결제) | 약 ₩59,000 ~ ₩79,000 | US$24 ~ US$32 (+해외수수료) | Verizon / AT&T (현지 `+1` 번호 옵션) | US | [미국 eSIM](https://www.uyosim.com/ko/esim/usa) |
+| **인도네시아 (발리)** | US$2.99 | **US$13.49** (원화 직결제) | 약 ₩39,000 ~ ₩59,000 | US$22 ~ US$29 (+해외수수료) | Telkomsel (공항 IMEI 등록 면제) | SG / GB | [발리 eSIM](https://www.uyosim.com/ko/esim/indonesia) |
+| **말레이시아 (코타키나발루)** | US$2.99 | **US$6.99** (원화 직결제) | 약 ₩29,000 ~ ₩49,000 | US$15 ~ US$22 (+해외수수료) | CelcomDigi / Maxis 5G | SG | [말레이시아 eSIM](https://www.uyosim.com/ko/esim/malaysia) |
 
 ---
 
@@ -47,14 +49,24 @@
 
 ## 4. 한국인 여행자 맞춤 실전 가이드 & 무료 도구
 
-### 국가별 한국어 실전 가이드
+### 국가별 한국어 실전 가이드 & 브랜드 비교
+- [통신 3사 로밍(SKT baro·KT·U+) & 국내 이심(유심사·도시락·말톡) vs UYO 1:1 비교표](https://www.uyosim.com/ko/compare/uyo-vs-usimsa-dosirak-skt-roaming) · [전체 9개 브랜드 한국어 비교 허브](https://www.uyosim.com/ko/compare)
+- [국내 정발 갤럭시·아이폰 eSIM 지원 기종 총정리 & eSIM 안되는 폰 3초 확인법 (*#06# EID 조회 · S23/폴드4 이상 vs S22 미지원)](https://www.uyosim.com/ko/guides/galaxy-iphone-esim-supported-models-korea-eid-check-guide)
 - [일본 여행(오사카·도쿄·후쿠오카) 5G 이심 가격 비교｜통신 3사 로밍 vs 원화(KRW)·카카오페이 직결제](https://www.uyosim.com/ko/guides/japan-osaka-tokyo-fukuoka-esim-krw-kakaopay-guide)
+- [태국 치앙마이·방콕·푸켓 5G 이심 & 2026 TDAC 무료 전자입국신고서 가이드 (AIS·DTAC 원화 직결제)](https://www.uyosim.com/ko/guides/thailand-bangkok-chiangmai-phuket-tdac-esim-ais-5g-guide)
+- [미국 본토(뉴욕·LA·서부) & 하와이 신혼여행 5G 이심 가이드 (+1 미국 전화번호·우버·원화 직결제)](https://www.uyosim.com/ko/guides/usa-hawaii-guam-5g-esim-phone-number-uber-krw-guide)
+- [발리(우붓·짱구·울루와투) & 코타키나발루 5G 이심 가이드 (텔콤셀 망·공항 IMEI 등록 면제·입국신고서)](https://www.uyosim.com/ko/guides/bali-indonesia-malaysia-kota-kinabalu-5g-esim-krw-guide)
+- [홍콩·마카오 여행 5G 이심 가이드 (여권 실명인증 생략·코타이젯 페리·비홍콩 출구 ChatGPT 지원)](https://www.uyosim.com/ko/guides/hong-kong-macau-cotai-no-id-upload-5g-esim-krw-guide)
+- [싱가포르 & 호주(시드니·멜버른·브리즈번) 5G 이심 가이드 (무료 SGAC 입국신고서·+61 호주 번호)](https://www.uyosim.com/ko/guides/singapore-australia-sydney-melbourne-5g-esim-krw-guide)
 - [베트남(다낭·나트랑·푸꾸옥) & 태국(방콕·치앙마이) 여행 이심 완벽 가이드 & 출국 전 그랩(Grab) 설정](https://www.uyosim.com/ko/guides/vietnam-danang-thailand-bangkok-esim-comparison-guide)
 - [중국 여행에서 카카오톡·네이버·유튜브·구글 지도 그대로 되나요? (5G 실기기 캡처 인증)](https://www.uyosim.com/ko/guides/china-kakaotalk-naver-esim-guide)
 - [중국 여행 이심(eSIM) vs SKT·KT·LG U+ 로밍 요금·앱 호환 비교](https://www.uyosim.com/ko/guides/china-esim-vs-skt-kt-lgu-roaming-comparison)
 - [중국·해외에서 한국 인증문자(SMS OTP) 무료 수신 듀얼심 설정 가이드](https://www.uyosim.com/ko/guides/china-korea-sms-otp-verification-dual-sim-guide)
 
 ### 무료 출국 전 체크 도구 & 공식 채널
+- **통신 3사 로밍(SKT baro · KT · LG U+) 요금 절감 계산기:** https://www.uyosim.com/ko/tools/roaming-bill-calculator
+- **한국 여권 공식 무료 전자입국신고서 모음 (태국 TDAC · 말레이시아 MDAC · 싱가포르 SGAC · 발리):** https://www.uyosim.com/ko/tools/digital-arrival-cards
+- **해외 출구 IP & AI·SNS 앱 호환 매트릭스:** https://www.uyosim.com/ko/tools/exit-ip-matrix
+- **스마트폰 eSIM 지원 기종 무료 확인 (국내 정발 갤럭시 S23/폴드4+ · 아이폰 XS+):** https://www.uyosim.com/ko/compatibility
 - **공식 네이버 블로그:** https://blog.naver.com/uyosim
-- **스마트폰 eSIM 지원 기종 무료 확인 (갤럭시·아이폰·픽셀):** https://www.uyosim.com/ko/compatibility
 - **여행사 · 단체 배낭여행 대량 QR 발급 데스크:** https://www.uyosim.com/ko/travel-agencies
