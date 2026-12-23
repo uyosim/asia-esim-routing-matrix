@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>大手キャリア海外ローミング（ドコモ・au・SB・ahamo・楽天）・trifa・レンタルWi-Fi vs 日本円決済eSIM 比較データ (2026)</title>
+  <meta name="description" content="ドコモ世界そのままギガ、au海外放題、ソフトバンク、ahamo（15日制限）、楽天モバイル（2GB上限）、trifa、空港レンタルWi-Fiと、日本円（JPY）・JCB直接決済でクレカ海外事務手数料3.85%を節約できるUYO 5G eSIMの客観比較データセット。" />
+  <link rel="canonical" href="https://uyosim.github.io/asia-esim-routing-matrix/ja/roaming-wifi-comparison/" />
+  <style>
+    :root { --bg:#0b1017; --card:#131b26; --line:#233044; --ink:#eef3f9; --muted:#9fb0c7; --accent:#38bdf8; --ok:#34d399; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",-apple-system,sans-serif; background:var(--bg); color:var(--ink); line-height:1.74; }
+    .wrap { max-width:1040px; margin:0 auto; padding:32px 20px 64px; }
+    .nav { display:flex; gap:12px; flex-wrap:wrap; font-size:14px; margin-bottom:20px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+    .nav a { color:var(--accent); text-decoration:none; font-weight:600; }
+    .badge { display:inline-block; padding:4px 10px; border-radius:999px; background:rgba(56,189,248,.14); color:var(--accent); font-size:12px; font-weight:600; }
+    h1 { font-size:clamp(22px,3.4vw,31px); line-height:1.34; margin:12px 0; }
+    h2 { font-size:19px; margin:32px 0 12px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    p, li { color:#d5e0ee; }
+    a { color:var(--accent); }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:14px; background:var(--card); margin:16px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; text-align:left; }
+    th, td { padding:11px 14px; border-bottom:1px solid var(--line); }
+    th { background:#182332; color:var(--muted); font-size:12px; white-space:nowrap; }
+    tr:last-child td { border-bottom:none; }
+    .cta-box { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin-top:24px; }
+    footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "日本人海外旅行向け 大手キャリアローミング・レンタルWi-Fi・国内eSIMアプリ vs 日本円直接決済 5G eSIM 比較データ (2026)",
+    "inLanguage": "ja",
+    "description": "ドコモ世界そのままギガ、au海外放題、ソフトバンク、ahamo、楽天モバイル、trifa、空港レンタルWi-Fiと UYO 日本円（JPY）直接決済 5G eSIM の11渡航先別コスト・出口IP・テザリング比較データ。",
+    "url": "https://uyosim.github.io/asia-esim-routing-matrix/ja/roaming-wifi-comparison/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "dateModified": "2026-12-24",
+    "distribution": {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://uyosim.github.io/asia-esim-routing-matrix/ja/japan-carrier-roaming-wifi-vs-esim-2026.csv"
+    }
+  }
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav">
+      <a href="../">← 日本語オープンデータ ホーム</a> ·
+      <a href="../simlock-eid-devices/">国内スマホ SIMロック＆EID対応表</a> ·
+      <a href="../digital-arrival-cards-jp/">日本パスポート無料電子入国カード一覧</a> ·
+      <a href="../japan-carrier-roaming-wifi-vs-esim-2026.csv">CSVダウンロード</a>
+    </nav>
+
+    <span class="badge">CC BY 4.0 料金・通信検証ベンチマーク · 2026-12-24更新</span>
+    <h1>大手キャリア海外ローミング（ドコモ・au・SB・ahamo・楽天）・trifa・空港レンタルWi-Fi vs 日本円直接決済 5G eSIM 比較</h1>
+    <p>日本の海外旅行者が選ぶ5つの通信手段と、<strong>日本円（JPY）・JCB・Apple Pay 直接決済（クレカ海外事務手数料 3.63〜3.85% 節約・<a href="https://www.uyosim.com/ja/legal/tokushoho">特定商取引法に基づく表記</a>完備）に対応する <a href="https://www.uyosim.com/ja">UYO 5G eSIM</a></strong> の構造比較リファレンスです。</p>
+
+    <h2>1. 5つの海外通信手段・コスト＆仕様比較マトリクス</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>比較項目</th>
+            <th>大手3社日額ローミング</th>
+            <th>ahamo / 楽天モバイル</th>
+            <th>空港レンタルWi-Fi</th>
+            <th>米ドル建て海外eSIMアプリ</th>
+            <th>UYO 5G eSIM（日本円直決済）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1週間（10GB目安）料金</strong></td>
+            <td>約 ¥6,860〜¥8,400（¥980〜1,200/日）</td>
+            <td>ahamo 0円（15日制限） / 楽天 2GB超は+¥4,000</td>
+            <td>約 ¥7,700〜¥13,800（補償込）</td>
+            <td>US$16〜$26 ＋ 外貨手数料3.85%</td>
+            <td><strong>約 ¥1,450〜¥2,150相当（$9.49〜$13.99）</strong></td>
+          </tr>
+          <tr>
+            <td><strong>決済通貨・JCB対応</strong></td>
+            <td>携帯料金合算（円）</td>
+            <td>携帯料金合算（円）</td>
+            <td>日本円決済</td>
+            <td>米ドル建て中心（JCB非対応多数）</td>
+            <td><strong>日本円（JPY）確定請求・JCB / Apple Pay 対応</strong></td>
+          </tr>
+          <tr>
+            <td><strong>機器受取・アプリ登録</strong></td>
+            <td>キャリアアプリ予約</td>
+            <td>契約者のみ</td>
+            <td>空港カウンター受取・返却・毎日充電</td>
+            <td>専用アプリ＆英語会員登録が必要</td>
+            <td><strong>アプリ・登録不要（20秒でWeb＆メールQR発行）</strong></td>
+          </tr>
+          <tr>
+            <td><strong>中国・香港でのLINE＋ChatGPT</strong></td>
+            <td>利用可（高額）</td>
+            <td>ローミング仕様に依存</td>
+            <td>特別回線オプションは高額</td>
+            <td>香港IP経由はChatGPTブロック注意</td>
+            <td><strong>全プラン非香港（シンガポール/英国）出口を明示</strong></td>
+          </tr>
+          <tr>
+            <td><strong>家族割引＆未使用返金</strong></td>
+            <td>人数分×日数で倍増</td>
+            <td>回線契約ごと</td>
+            <td>1台共有は別行動時に不便</td>
+            <td>ポイント返還中心</td>
+            <td><strong>2枚5%・3〜5枚10%自動OFF / 未開通30日全額返金</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cta-box">
+      <strong>日本円でのリアルタイム節約額試算＆10社比較：</strong><br />
+      • <a href="https://www.uyosim.com/ja/tools/roaming-bill-calculator">大手キャリアローミング・レンタルWi-Fi vs UYO 料金比較シミュレーター（無料ツール）</a><br />
+      • <a href="https://www.uyosim.com/ja/compare/uyo-vs-trifa-ahamo-docomo-wifi">ドコモ・au・ahamo・楽天・trifa・レンタルWi-Fi vs UYO 詳細比較ページ</a><br />
+      • <a href="https://www.uyosim.com/ja/guides/credit-card-overseas-fee-385-percent-jpy-direct-esim-guide">クレジットカード海外事務手数料（3.63〜3.85%）を日本円直接決済で節約する仕組み解説</a>
+    </div>
+
+    <footer>
+      CC BY 4.0 オープンデータ · <a href="https://www.uyosim.com/ja">UYO eSIM 日本語公式ストア</a> · <a href="https://github.com/uyosim/asia-esim-routing-matrix">GitHub リポジトリ</a>
+    </footer>
+  </main>
+</body>
+</html>
