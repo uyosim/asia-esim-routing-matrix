@@ -1,0 +1,23 @@
+app_id,app_name,category,china_wifi_status,hk_exit_policy_status,uyo_sg_exit_status,verified_date,exit_gateway,test_id,detail,policy_source_url,license
+chatgpt,ChatGPT (OpenAI),ai,restricted,blocked_by_provider_policy,pass,2026-12-19,Singapore,cn-2026-12-19-cmcc-roamify-sg,App login & chat replies verified on 5G (2026-12-19),https://help.openai.com/en/articles/9131992,CC-BY-4.0
+claude,Claude (Anthropic),ai,restricted,blocked_by_provider_policy,pass,2026-12-19,Singapore,cn-2026-12-19-cmcc-roamify-sg,App login & chat replies verified on 5G (2026-12-19),https://www.anthropic.com/legal/supported-regions,CC-BY-4.0
+gemini,Google Gemini,ai,restricted,blocked_by_provider_policy,pass,2026-12-20,Singapore,cn-2026-12-20-cmcc-roamify-sg-apps,Google Gemini iOS app verified on 5G (2026-12-20),,CC-BY-4.0
+grok,Grok (xAI),ai,restricted,blocked_by_provider_policy,pass,2026-12-20,Singapore,cn-2026-12-20-cmcc-roamify-sg-apps,Grok iOS app verified on 5G (2026-12-20),,CC-BY-4.0
+tiktok,TikTok (International),social,restricted,blocked_by_provider_policy,pass,2026-12-19,Singapore,cn-2026-12-19-cmcc-roamify-sg,International For You feed & video playback verified on 5G (2026-12-19),,CC-BY-4.0
+line,LINE,chat,restricted,available,pass,2026-12-20,Singapore,cn-2026-12-20-cmcc-roamify-sg-apps,LINE home contacts & official accounts verified on 5G (2026-12-20),,CC-BY-4.0
+kakaotalk,KakaoTalk,chat,restricted,available,pass,2026-12-20,Singapore,cn-2026-12-20-cmcc-roamify-sg-apps,KakaoTalk profile friends & unread messages verified on 5G (2026-12-20),,CC-BY-4.0
+naver,NAVER,maps,available,available,pass,2026-12-20,Singapore,cn-2026-12-20-cmcc-roamify-sg-apps,NAVER app home feed search & AI bar verified on 5G (2026-12-20),,CC-BY-4.0
+google_maps,Google Maps,maps,restricted,available,pass,2026-12-20,Singapore,cn-2026-12-20-cmcc-roamify-sg-apps,Google Maps live GPS positioning in Shanghai verified on 5G (2026-12-20),,CC-BY-4.0
+google_search,Google Search & AI Mode,maps,restricted,available,pass,2026-12-20,Singapore,cn-2026-12-20-cmcc-roamify-sg-apps,Google App search AI Mode & Discover feed verified on 5G (2026-12-20),,CC-BY-4.0
+youtube,YouTube,social,restricted,available,pass,2026-12-20,Singapore,cn-2026-12-20-cmcc-roamify-sg-apps,YouTube home feed & thumbnails verified on 5G (2026-12-20),,CC-BY-4.0
+instagram,Instagram,social,restricted,available,pass,2026-12-20,Singapore,cn-2026-12-20-cmcc-roamify-sg-apps,Instagram Stories & Reels playback verified on 5G (2026-12-20),,CC-BY-4.0
+threads,Threads,social,restricted,available,pass,2026-12-20,Singapore,cn-2026-12-20-cmcc-roamify-sg-apps,Threads feed & images verified on 5G (2026-12-20),,CC-BY-4.0
+x,X (Twitter),social,restricted,available,pass,2026-12-20,Singapore,cn-2026-12-20-cmcc-roamify-sg-apps,X timeline & media verified on 5G (2026-12-20),,CC-BY-4.0
+whatsapp,WhatsApp,chat,restricted,available,untested,,Singapore,,Routed via Singapore international gateway; live call screenshot queued,,CC-BY-4.0
+gmail,Gmail & Google Workspace,maps,restricted,available,untested,,Singapore,,Routed via Singapore international gateway; mail sync screenshot queued,,CC-BY-4.0
+zalo,Zalo,chat,available,available,untested,,Singapore,,Routed via Singapore international gateway; messaging test queued,,CC-BY-4.0
+facebook,Facebook & Messenger,social,restricted,available,untested,,Singapore,,Routed via Singapore international gateway; feed & Messenger test queued,,CC-BY-4.0
+telegram,Telegram,chat,restricted,available,untested,,Singapore,,Routed via Singapore international gateway; messaging test queued,,CC-BY-4.0
+alipay,Alipay (Foreign Card),local,available,available,untested,,Singapore,,Network reachable over roaming data; payment depends on passport verification & card 3DS,,CC-BY-4.0
+wechat_pay,WeChat Pay (Foreign Card),local,available,available,untested,,Singapore,,Network reachable over roaming data; payment depends on passport verification & card 3DS,,CC-BY-4.0
+dual_sim_sms,Home SIM Bank OTP SMS,local,available,available,untested,,Singapore,,Home SIM receives SMS with Data Roaming OFF; verification screenshot queued,,CC-BY-4.0

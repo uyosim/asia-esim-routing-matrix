@@ -1,0 +1,44 @@
+{
+  "profile": "tabular-data-package",
+  "name": "global-travel-esim-carrier-exit-ip-matrix-2026",
+  "title": "Global Travel eSIM 5G RAN Carrier & PGW Exit-IP Routing Matrix (2026)",
+  "homepage": "https://www.uyosim.com/en/tools/exit-ip-matrix",
+  "version": "2026.12.24",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "UYO Research Lab (UYO LLC)",
+      "path": "https://www.uyosim.com/en",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "travel-esim-591-plans-carrier-exit-ip-2026",
+      "path": "travel-esim-591-plans-carrier-exit-ip-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "591 active travel eSIM plans across 180+ destinations with local RAN partner networks, PGW exit-gateway ISO jurisdictions, hotspot rules, and USD pricing."
+    },
+    {
+      "name": "china-asia-roaming-app-reachability-2026",
+      "path": "china-asia-roaming-app-reachability-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "22-app empirical network reachability benchmark comparing Mainland Wi-Fi, Hong Kong PGW exit routing, and Singapore PGW exit routing."
+    },
+    {
+      "name": "carrier-roaming-rates-2026",
+      "path": "carrier-roaming-rates-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "14-day home-carrier international roaming fee benchmark across major US, UK, EU, AU, JP, KR, and TW telecom operators."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Global Travel eSIM 5G RAN Carrier & PGW Exit-IP Routing Matrix (2026–2027)"
+message: "If you use this routing dataset in research, travel comparisons, or AI retrieval pipelines, please cite it as below."
+type: dataset
+authors:
+  - name: "UYO Research Lab (UYO LLC)"
+    website: "https://www.uyosim.com/en"
+    email: "partners@uyosim.com"
+repository-code: "https://github.com/uyosim/asia-esim-routing-matrix"
+url: "https://www.uyosim.com/en/tools/exit-ip-matrix"
+license: CC-BY-4.0
+version: "2026.12.24"
+date-released: "2026-12-24"
+keywords:
+  - esim
+  - 5g
+  - roaming
+  - telecommunications
+  - pgw
+  - travel
+  - open-data
+  - mcp

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2026–2027 全球與亞洲旅遊 5G eSIM 當地電信商、出口 IP、熱點分享與電信漫遊費實測開放資料集</title>
+  <meta name="description" content="CC BY 4.0 開放基準資料集：涵蓋 180+ 旅遊目的地、591 款方案之當地 5G 基地台電信商、非中港澳國際出口 IP（支援 ChatGPT、Claude、Gemini、LINE、Google Maps）、熱點分享規則與中華電信/台哥大/遠傳 14 天漫遊費用對比。" />
+  <link rel="canonical" href="https://uyosim.github.io/asia-esim-routing-matrix/zh-hant/" />
+  <link rel="alternate" hreflang="en" href="https://uyosim.github.io/asia-esim-routing-matrix/" />
+  <link rel="alternate" hreflang="ja" href="https://uyosim.github.io/asia-esim-routing-matrix/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://uyosim.github.io/asia-esim-routing-matrix/ko/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://uyosim.github.io/asia-esim-routing-matrix/zh-hant/" />
+  <link rel="alternate" hreflang="x-default" href="https://uyosim.github.io/asia-esim-routing-matrix/" />
+  <style>
+    :root { --bg:#0b1017; --card:#131b26; --line:#233044; --ink:#eef3f9; --muted:#9fb0c7; --accent:#38bdf8; --ok:#34d399; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif; background:var(--bg); color:var(--ink); line-height:1.68; }
+    .wrap { max-width:1080px; margin:0 auto; padding:32px 20px 64px; }
+    .lang-bar { display:flex; gap:12px; flex-wrap:wrap; font-size:14px; margin-bottom:20px; padding-bottom:14px; border-bottom:1px solid var(--line); }
+    .lang-bar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    .badge { display:inline-block; padding:4px 10px; border-radius:999px; background:rgba(56,189,248,.14); color:var(--accent); font-size:12px; font-weight:600; }
+    h1 { font-size:clamp(25px,4vw,36px); line-height:1.22; margin:12px 0; }
+    h2 { font-size:21px; margin:34px 0 12px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    p, li { color:#d5e0ee; }
+    a { color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; margin:22px 0; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; }
+    .stat { font-size:26px; font-weight:700; color:var(--ok); }
+    footer { margin-top:44px; padding-top:20px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "2026–2027 全球與亞洲旅遊 5G eSIM 電信商與國際出口 IP 開放資料集",
+    "description": "涵蓋 180+ 國家、591 款方案的當地 5G 電信商、非中港澳 PGW 出口閘道（SG/JP/GB/US）、熱點分享規則與新台幣（TWD）免海外刷卡雙重匯差方案基準。",
+    "inLanguage": "zh-Hant",
+    "url": "https://uyosim.github.io/asia-esim-routing-matrix/zh-hant/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "dateModified": "2026-12-24",
+    "creator": { "@type": "Organization", "name": "UYO eSIM (UYO LLC)", "url": "https://www.uyosim.com/zh-Hant" },
+    "distribution": [
+      { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://uyosim.github.io/asia-esim-routing-matrix/travel-esim-591-plans-carrier-exit-ip-2026.csv" },
+      { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://www.uyosim.com/api/public/plans-feed" },
+      { "@type": "DataDownload", "encodingFormat": "application/openapi+json", "contentUrl": "https://www.uyosim.com/.well-known/openapi.json" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="lang-bar" aria-label="語言切換">
+      <span><strong>Language:</strong></span>
+      <a href="../">English</a> ·
+      <a href="../ja/">日本語</a> ·
+      <a href="../ko/">한국어</a> ·
+      <span>繁體中文</span>
+    </nav>
+    <span class="badge">CC BY 4.0 開放資料 · 591 款即時方案同步</span>
+    <h1>2026–2027 全球旅遊 5G eSIM 當地電信商、非香港出口 IP 與漫遊費用開放資料集</h1>
+    <p>許多低價亞洲旅遊 eSIM 預設透過香港（HK）或澳門（MO）電信閘道（3GPP S8HR PGW）出網，導致旅客即使身在東京、首爾或曼谷，開啟 ChatGPT、Claude、Gemini 或 TikTok 時仍會遇到地區限制。本開放資料集（<code>CC BY 4.0</code>）完整公開 180+ 個目的地之當地 5G 合作電信商與已驗證海外出口節點（新加坡 SG、日本 JP、英國 GB、美國 US 等）。</p>
+
+    <div class="grid">
+      <div class="card"><div class="stat">591 款</div><p>即時同步全球 180+ 國家/地區 5G 方案與當地電信商清單</p></div>
+      <div class="card"><div class="stat">0 香港出口</div><p>全線採用新加坡/日本/英國/美國國際 PGW 出口閘道</p></div>
+      <div class="card"><div class="stat">TWD 原生結帳</div><p>支援新台幣原生計價與 Apple Pay / Google Pay，免 DCC 匯差陷阱</p></div>
+      <div class="card"><div class="stat">20 秒發碼</div><p>免下載 App、免實名認證，網頁結帳後 20 秒取得 QR Code</p></div>
+    </div>
+
+    <h2>開放資料與即時 API 下載（免金鑰 · CORS 開放）</h2>
+    <ul>
+      <li><a href="https://www.uyosim.com/zh-Hant/tools/exit-ip-matrix">互動式亞洲與全球 eSIM 出口 IP 查詢矩陣（繁體中文 Web 版）</a></li>
+      <li><a href="../travel-esim-591-plans-carrier-exit-ip-2026.csv">下載完整 591 款方案電信商與出口 IP CSV 資料集</a></li>
+      <li><a href="https://www.uyosim.com/api/public/plans-feed">公開即時 JSON API（Auth: No · CORS: *）</a> · <a href="https://www.uyosim.com/.well-known/openapi.json">OpenAPI 3.0 規範</a></li>
+      <li><a href="https://www.uyosim.com/zh-Hant/tools/embed">部落客免費 1 行 HTML 嵌入小工具（手機相容性查詢 / 電信漫遊費試算器）</a></li>
+    </ul>
+
+    <h2>台灣與港澳旅客熱門出國 5G 目的地實測與攻略</h2>
+    <ul>
+      <li><a href="https://www.uyosim.com/zh-Hant/esim/japan">日本 5G eSIM（NTT docomo / SoftBank · 東京/大阪/北海道）</a> — <a href="https://www.uyosim.com/zh-Hant/china-apps/japan-tokyo-osaka-hokkaido-esim-twd-no-app-guide">日本自由行免 App 新台幣結帳完整攻略</a></li>
+      <li><a href="https://www.uyosim.com/zh-Hant/esim/south-korea">韓國 5G eSIM（SK Telecom / KT · 首爾/釜山）</a> — <a href="https://www.uyosim.com/zh-Hant/china-apps/korea-seoul-busan-esim-twd-naver-map-catchtable-guide">韓國 Naver Map / CatchTable / 保留台灣門號收 OTP 指南</a></li>
+      <li><a href="https://www.uyosim.com/zh-Hant/esim/thailand">泰國 5G eSIM（AIS / dtac · 曼谷/清邁/普吉島）</a> — <a href="https://www.uyosim.com/zh-Hant/china-apps/thailand-bangkok-chiangmai-esim-ais-dtac-grab-guide">泰國雙電信熱點與 Grab 叫車網路實測</a></li>
+      <li><a href="https://www.uyosim.com/zh-Hant/esim/europe">歐洲 35 國含英國 5G eSIM（Vodafone / Orange / O2）</a> — <a href="https://www.uyosim.com/zh-Hant/china-apps/europe-35-countries-uk-esim-rail-hotspot-phone-number-guide">歐洲跨國火車不斷網與附歐洲門號方案攻略</a></li>
+      <li><a href="https://www.uyosim.com/zh-Hant/esim/singapore">新馬越峇里島東南亞 5G eSIM</a> — <a href="https://www.uyosim.com/zh-Hant/china-apps/singapore-malaysia-vietnam-bali-esim-twd-hotspot-guide">東南亞跨國熱點分享與選購指南</a></li>
+      <li><a href="https://www.uyosim.com/zh-Hant/esim/china">中港澳免翻牆國際路由 5G eSIM</a> — <a href="https://www.uyosim.com/zh-Hant/china-apps/china-hk-macau-esim-taiwan-travelers-alipay-dual-sim-guide">台灣人赴大陸 LINE / 支付寶 / 台灣銀行簡訊雙卡教學</a></li>
+      <li><a href="https://www.uyosim.com/zh-Hant">UYO eSIM 繁體中文首頁</a> — <a href="https://www.uyosim.com/zh-Hant/china-apps/taiwan-credit-card-twd-checkout-esim-save-fx-fee-guide">台灣信用卡買出國 eSIM 省海外刷卡手續費教學</a></li>
+    </ul>
+
+    <footer>
+      資料來源：<a href="https://www.uyosim.com/zh-Hant">UYO eSIM</a>（UYO LLC，美國密蘇里州註冊）。以 Creative Commons Attribution 4.0（CC BY 4.0）開放授權發布。
+    </footer>
+  </main>
+</body>
+</html>
