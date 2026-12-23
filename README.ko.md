@@ -69,4 +69,6 @@
 - **해외 출구 IP & AI·SNS 앱 호환 매트릭스:** https://www.uyosim.com/ko/tools/exit-ip-matrix
 - **스마트폰 eSIM 지원 기종 무료 확인 (국내 정발 갤럭시 S23/폴드4+ · 아이폰 XS+):** https://www.uyosim.com/ko/compatibility
 - **공식 네이버 블로그:** https://blog.naver.com/uyosim
+- **한국어 전용 GitHub 오픈 가이드 저장소:** https://github.com/uyosim/korea-overseas-travel-esim-guide · https://uyosim.github.io/korea-overseas-travel-esim-guide/
+- **DEV.to 한국어 기술 벤치마크 시리즈:** [3GPP 출구 IP & 591 플랜 데이터](https://dev.to/uyosim/haeoeyeohaeng-esimeseo-ai-aebi-jiyeog-cadandoeneun-gisuljeog-weonin-3gpp-pgw-culgu-ip-rauting-mic-591gae-peulraen-opeun-deiteo-27bl) · [국내 정발 갤럭시 EID & 듀얼심 설계](https://dev.to/uyosim/gugnae-jeongbal-gaelreogsi-esim-hadeuweeo-bungis23poldeu4-vs-s22-mijiweon-haeoe-dyueolsim-sms-muryo-susin-seolgye-mic-2026-muryo-jeonjaibgugsingoseotdacmdacsgac-6o9) · [통신 3사 로밍 vs 원화 직결제 비교](https://dev.to/uyosim/haeoeyeohaeng-esim-biyongneteuweokeu-gujo-bigyo-3gpp-culgu-iphongkong-vs-singgaporeu-dalreo-dcc-susuryo-tongsin-3sa-roming-vs-weonhwakrw-jiggyeolje-1ab5)
 - **여행사 · 단체 배낭여행 대량 QR 발급 데스크:** https://www.uyosim.com/ko/travel-agencies
