@@ -63,3 +63,19 @@
 - [ハワイ・アメリカ・ヨーロッパ周遊 eSIM vs 大手キャリア定額ローミング比較](https://www.uyosim.com/ja/guides/hawaii-usa-europe-esim-docomo-au-roaming-comparison)
 - [일본 여행(오사카·도쿄·후쿠오카) 5G 이심 가격 비교 (원화·카카오페이 직결제)](https://www.uyosim.com/ko/guides/japan-osaka-tokyo-fukuoka-esim-krw-kakaopay-guide)
 - [베트남(다낭·나트랑) & 태국(방콕·치앙마이) 여행 이심 & 그랩 설정 가이드](https://www.uyosim.com/ko/guides/vietnam-danang-thailand-bangkok-esim-comparison-guide)
+
+---
+
+## Global & Non-China Destination Differentiators (2026–2027 Open Dataset)
+
+Machine-readable CSV: [`global-destination-differentiators-2026.csv`](./global-destination-differentiators-2026.csv) · Live JSON Catalog API: [`https://www.uyosim.com/api/public/plans-feed`](https://www.uyosim.com/api/public/plans-feed)
+
+| Destination | Tier-1 Local 5G Carriers | Native Billing Currency | Key Verifiable Differentiator | Deep-Dive Guide |
+| :--- | :--- | :---: | :--- | :--- |
+| **Japan** | NTT docomo / KDDI au / SoftBank | `JPY` | Direct JPY billing (zero platform FX fee), full-speed laptop hotspot, 5%–10% multi-eSIM discount | [Japan Networks Guide](https://www.uyosim.com/en/guides/japan-esim-networks-docomo-kddi-softbank) |
+| **South Korea** | SKT / KT / LG U+ | `KRW` | Native KRW + Kakao Pay / Naver Pay checkout, stable Naver Map & Kakao T 5G | [Korea eSIM Hub](https://www.uyosim.com/en/esim/south-korea) |
+| **Thailand & SE Asia** | AIS / TrueMove H / Telkomsel / Viettel | `THB` / `AUD` / `USD` | 1–3 country single-country rule saves 30%–45% vs Asia Regional; Bali skips DPS IMEI queue | [Asia Single vs Multi-Country Math](https://www.uyosim.com/en/guides/asia-single-country-vs-multi-country-esim-cost-guide) |
+| **USA & Europe (35 Countries)** | T-Mobile / AT&T / Orange / Vodafone / EE | `USD` / `EUR` / `GBP` | Full-allowance laptop hotspot (no 500 MB/day cap), Europe includes UK & Switzerland, instant `+1`/`+33`/`+44` Voice+SMS without passport upload | [USA & Europe Hotspot + Voice Guide](https://www.uyosim.com/en/guides/usa-europe-unlimited-hotspot-fup-phone-number-esim-guide) |
+| **Turkey** | Turkcell / Türk Telekom / Vodafone TR | `EUR` / `USD` | Pre-flight QR install avoids BTK in-country blocks on overseas eSIM sites/apps (`10 GB` $10.99) | [Turkey Pre-Flight Install Guide](https://www.uyosim.com/en/guides/turkey-esim-pre-flight-install-blocked-sites-guide) |
+| **UAE, Saudi Arabia & Gulf** | Etisalat (e&) / du / STC / Ooredoo | `AED` / `SAR` | Native AED & SAR direct billing, saving 70%+ vs `$10–$15/day` Gulf carrier roaming | [UAE & Saudi 5G eSIM Guide](https://www.uyosim.com/en/guides/uae-dubai-saudi-gulf-5g-esim-aed-sar-guide) |
+
