@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[ผลทดสอบจริง 5G เซี่ยงไฮ้ 107 Mbps] ทำไมซิมเที่ยวจีนทั่วไปเล่น LINE ได้ แต่โดนบล็อก TikTok และ ChatGPT? (IP ฮ่องกง vs เกตเวย์สิงคโปร์ จ่าย THB)</title>
+  <meta name="description" content="เจาะลึกสาเหตุที่คนไทยซื้อซิมโรมมิ่งไปจีนฟรีวีซ่าแล้วเปิด LINE/IG ได้ แต่เข้า TikTok, ChatGPT, Claude และ Gemini ไม่ได้เพราะติดเกตเวย์ฮ่องกง (HK Exit IP) พร้อมข้อมูลทดสอบจริง 5G เซี่ยงไฮ้ 107 Mbps ครบ 14 แอปบน UYO China eSIM เกตเวย์สิงคโปร์ ชำระตรงเป็นเงินบาท THB" />
+  <link rel="canonical" href="https://uyosim.github.io/asia-esim-routing-matrix/th/china-tiktok-chatgpt/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "[ผลทดสอบ 5G เซี่ยงไฮ้ 107 Mbps] ทำไมซิมเที่ยวจีนทั่วไปเล่น LINE ได้ แต่โดนบล็อก TikTok และ ChatGPT? (IP ฮ่องกง vs เกตเวย์สิงคโปร์)",
+        "description": "เปรียบเทียบสถาปัตยกรรม 3GPP S8HR Roaming ระหว่างซิมจีนที่ออกเกตเวย์ฮ่องกง (HK IP) กับ UYO China 5G eSIM ที่ออกเกตเวย์สิงคโปร์ (SG IP) พร้อมบันทึกผลสปีดเทสต์จริง 107 Mbps และการใช้งาน TikTok, LINE, ChatGPT, Claude และ Alipay ในจีนแผ่นดินใหญ่",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "inLanguage": "th",
+        "author": { "@type": "Organization", "name": "UYO eSIM Open Network Research (UYO LLC)", "url": "https://www.uyosim.com/th" },
+        "mainEntityOfPage": "https://uyosim.github.io/asia-esim-routing-matrix/th/china-tiktok-chatgpt/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "ทำไมซิมโรมมิ่งเที่ยวจีนส่วนใหญ่เล่น LINE และ Facebook ได้ แต่เข้า TikTok กับ ChatGPT ไม่ได้?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "เพราะซิมเที่ยวจีนราคาประหยัดเกิน 80% ส่งข้อมูลอินเทอร์เน็ตออกทางเกตเวย์ฮ่องกง (HK Exit IP) ซึ่ง TikTok สากล, OpenAI (ChatGPT), Anthropic (Claude) และ Google Gemini ไม่เปิดให้บริการบน IP ฮ่องกง ในขณะที่ UYO China 5G eSIM ส่งทราฟฟิกออกผ่านเกตเวย์สิงคโปร์ (SG) และสหราชอาณาจักร (GB) จึงใช้งานได้ครบทั้ง LINE, TikTok, ChatGPT, Claude และ Alipay"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ผลทดสอบความเร็ว 5G จริงในจีนของ UYO China eSIM ได้กี่ Mbps และใช้แอปอะไรได้บ้าง?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "จากการทดสอบบนสมาร์ทโฟนจริงบนสัญญาณ 5G ล้วน (ปิด Wi-Fi) ที่นครเซี่ยงไฮ้เมื่อวันที่ 19–20 ธันวาคม 2026 ทำความเร็วดาวน์โหลดได้ 107 Mbps ค่าสูญเสียแพ็กเก็ต 0% และยืนยันการใช้งานจริงครบ 14 แอป ได้แก่ TikTok, LINE, Instagram, Facebook, Threads, X, YouTube, Google Maps, Google Search, ChatGPT, Claude, Gemini และ Grok"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#0b1017; --card:#131b26; --line:#233044; --ink:#eef3f9; --muted:#9fb0c7; --accent:#38bdf8; --ok:#34d399; --warn:#f87171; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Sarabun","Noto Sans Thai",system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
+    .wrap { max-width:1040px; margin:0 auto; padding:34px 20px 68px; }
+    .nav { display:flex; gap:12px; flex-wrap:wrap; font-size:14px; margin-bottom:20px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+    .nav a { color:var(--accent); text-decoration:none; font-weight:600; }
+    .badge { display:inline-block; padding:4px 12px; border-radius:999px; background:rgba(52,211,153,.16); color:var(--ok); font-size:13px; font-weight:700; }
+    h1 { font-size:clamp(23px,3.6vw,34px); line-height:1.35; margin:14px 0; }
+    h2 { font-size:20px; margin:32px 0 12px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    p, li { color:#d5e0ee; }
+    a { color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin:20px 0; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; }
+    .stat { font-size:26px; font-weight:700; color:var(--ok); }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:14px; background:var(--card); margin:16px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; text-align:left; }
+    th, td { padding:11px 14px; border-bottom:1px solid var(--line); }
+    th { background:#182332; color:var(--muted); font-size:12px; }
+    .ok { color:var(--ok); font-weight:700; }
+    .bad { color:var(--warn); font-weight:700; }
+    footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav">
+      <a href="../">← ฐานข้อมูลเปิด eSIM ภาษาไทย</a> ·
+      <a href="https://www.uyosim.com/th/esim/china">แพ็กเกจ UYO China 5G eSIM (จ่ายเงินบาท THB)</a> ·
+      <a href="https://www.uyosim.com/th/tests/china">คลังผลทดสอบ 5G เซี่ยงไฮ้ 107 Mbps (14 แอป)</a> ·
+      <a href="../roaming-comparison/">ตารางเปรียบเทียบโรมมิ่งค่ายไทย</a>
+    </nav>
+
+    <span class="badge">ทดสอบเครื่องจริง 5G เซี่ยงไฮ้ (19–20 ธ.ค. 2026) · 107 Mbps · Packet Loss 0% · CC BY 4.0</span>
+    <h1>ทำไมซิมเที่ยวจีนทั่วไปเล่น LINE ได้ แต่โดนบล็อก TikTok และ ChatGPT? (เจาะลึกกับดัก IP ฮ่องกง vs เกตเวย์สิงคโปร์ 107 Mbps)</h1>
+    <p>นักเดินทางชาวไทยที่บินไปเที่ยวจีนฟรีวีซ่า (เซี่ยงไฮ้ ปักกิ่ง เฉิงตู ฉงชิ่ง ฮาร์บิน กว่างโจว) มักเจอปัญหาชวนหงุดหงิดเมื่อเครื่องลงจอด: <strong>ซิมโรมมิ่งที่ซื้อไปสามารถส่งข้อความ LINE และเปิด Facebook ได้ แต่พอเปิดแอป <code>TikTok</code> เพื่อดูรีวิวร้านอาหารหรืออัปคลิปเที่ยว รวมถึงเปิด <code>ChatGPT</code> / <code>Claude</code> / <code>Gemini</code> ช่วยแปลเมนูอาหารภาษาจีน หน้าจอกลับขึ้นบล็อกว่าไม่รองรับภูมิภาค!</strong></p>
+
+    <div class="grid">
+      <div class="card"><div class="stat">107 Mbps</div><p>ความเร็วดาวน์โหลดจริงบน 5G ล้วนใจกลางเซี่ยงไฮ้ (ปิด Wi-Fi โรงแรม)</p></div>
+      <div class="card"><div class="stat">ครบ 14 แอป</div><p>TikTok · LINE · IG · FB · YouTube · Google Maps · ChatGPT · Claude · Gemini</p></div>
+      <div class="card"><div class="stat">เกตเวย์สิงคโปร์</div><p>ปลอด IP ฮ่องกง 100% ของแพ็กเกจทั้งหมด จึงไม่ติดบล็อก AI และ TikTok</p></div>
+      <div class="card"><div class="stat">จ่ายตรง THB</div><p>ตัดยอดเป็นเงินบาทผ่าน Apple Pay / บัตรไทย รับ QR Code ใน 20 วินาที</p></div>
+    </div>
+
+    <h2>1. ตารางเปรียบเทียบการใช้งานแอปในจีน: Wi-Fi โรงแรม vs ซิมออกฮ่องกง (`HK IP`) vs UYO เกตเวย์สิงคโปร์ (`SG IP`)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>แอปพลิเคชันยอดฮิตของคนไทย</th>
+            <th>Wi-Fi โรงแรมในจีน</th>
+            <th>ซิมโรมมิ่งจีนทั่วไป (ออกเกตเวย์ฮ่องกง <code>HK</code>)</th>
+            <th><a href="https://www.uyosim.com/th/esim/china">UYO China 5G eSIM</a> (เกตเวย์สิงคโปร์ <code>SG</code>)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>TikTok (เวอร์ชันสากลที่คนไทยใช้)</strong></td>
+            <td class="bad">× ใช้งานไม่ได้</td>
+            <td class="bad">× ถูกจำกัดพื้นที่ (TikTok ไม่ให้บริการในฮ่องกง)</td>
+            <td class="ok">◎ ดูฟีด · ค้นหาร้าน · อัปคลิปได้เต็มสปีด</td>
+          </tr>
+          <tr>
+            <td><strong>ChatGPT · Claude · Google Gemini · Grok</strong></td>
+            <td class="bad">× ใช้งานไม่ได้</td>
+            <td class="bad">× ถูกบล็อกภูมิภาค (ไม่รองรับ IP ฮ่องกง)</td>
+            <td class="ok">◎ ใช้งานได้ครบทั้งแชท โหมดเสียง และส่งรูปแปลเมนู</td>
+          </tr>
+          <tr>
+            <td><strong>LINE · Facebook · Instagram · YouTube · Google Maps</strong></td>
+            <td class="bad">× ใช้งานไม่ได้</td>
+            <td>○ ใช้งานได้</td>
+            <td class="ok">◎ ใช้งานได้ลื่นไหล (สปีดจริง 107 Mbps)</td>
+          </tr>
+          <tr>
+            <td><strong>Alipay · TrueMoney (Alipay+) · WeChat Pay · DiDi</strong></td>
+            <td>○ ใช้งานได้</td>
+            <td>○ ใช้งานได้</td>
+            <td class="ok">◎ สแกนจ่ายได้ทันทีในเครื่องเดียวโดยไม่ต้องสลับซิม</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. คู่มือและเครื่องมือฟรีสำหรับคนไทยเตรียมตัวไปจีนฟรีวีซ่า</h2>
+    <ul>
+      <li><strong>ดูแพ็กเกจและราคาเงินบาท (เริ่มต้น 1 GB US$2.99 · 5 GB US$9.99 · 10 GB US$11.99–US$12.99):</strong> <a href="https://www.uyosim.com/th/esim/china">https://www.uyosim.com/th/esim/china</a> · <a href="https://www.uyosim.com/th/china-travel">หน้าโปรโมชันเที่ยวจีนฟรีวีซ่า</a></li>
+      <li><strong>บันทึกหลักฐานทดสอบ 5G จริงที่เซี่ยงไฮ้ (107 Mbps · 14 แอป):</strong> <a href="https://www.uyosim.com/th/tests/china">https://www.uyosim.com/th/tests/china</a></li>
+      <li><strong>คู่มือเจาะลึกภาษาไทย:</strong>
+        <ul>
+          <li><a href="https://www.uyosim.com/th/guides/china-tiktok-line-ig-youtube-5g-test-esim-guide">ไปจีนฟรีวีซ่า เล่น TikTok, LINE, IG และ YouTube ได้จริงไหม? (ผลทดสอบ 5G เซี่ยงไฮ้ 107 Mbps)</a></li>
+          <li><a href="https://www.uyosim.com/th/guides/china-esim-hong-kong-vs-singapore-exit-ip">ทำไมซิมเที่ยวจีนบางเจ้าเล่น LINE ได้ แต่เปิด TikTok กับ ChatGPT ไม่ได้? (IP ฮ่องกง vs สิงคโปร์)</a></li>
+          <li><a href="https://www.uyosim.com/th/guides/chatgpt-claude-gemini-in-china-esim-guide">ไปจีนใช้ ChatGPT, Claude และ Google Gemini ทำงาน/แปลภาษาได้ไหม? (แชร์ Hotspot โน้ตบุ๊กเต็มโควตา)</a></li>
+          <li><a href="https://www.uyosim.com/th/guides/china-alipay-truemoney-wechat-pay-thai-traveler-esim-guide">วิธีผูก Alipay · TrueMoney · WeChat Pay + ตั้งค่าซิมคู่รับ OTP ธนาคารไทยฟรี 0 บาท</a></li>
+        </ul>
+      </li>
+      <li><strong>เครื่องมือคำนวณฟรี:</strong> <a href="https://www.uyosim.com/th/tools/roaming-bill-calculator">เทียบค่าแพ็กโรมมิ่ง AIS Ready2Fly / True GO Travel vs eSIM เงินบาท</a> · <a href="https://www.uyosim.com/th/tools/asia-app-checker">เครื่องมือเช็กแอปเดินทางเอเชีย</a></li>
+    </ul>
+
+    <footer>
+      เผยแพร่โดย <a href="https://www.uyosim.com/th">UYO eSIM ประเทศไทย</a> (UYO LLC, Missouri, USA) ภายใต้สัญญาอนุญาตข้อมูลเปิด CC BY 4.0
+    </footer>
+  </main>
+</body>
+</html>
