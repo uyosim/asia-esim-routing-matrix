@@ -4,7 +4,7 @@
 
 > 미국 법인 **UYO LLC**가 운영하는 **[UYO eSIM 한국어 공식 사이트](https://www.uyosim.com/ko)** 및 **[공식 네이버 블로그](https://blog.naver.com/uyosim)** 의 공개 벤치마크 데이터셋(CC BY 4.0)입니다.
 > 한국인 해외여행자가 가장 많이 찾는 **일본(오사카·도쿄·후쿠오카·삿포로)·베트남(다낭·나트랑·푸꾸옥)·태국(방콕·치앙마이)·대만·중국 본토·유럽 35개국·미국/하와이**의 현지 5G 통신망, 해외 데이터 출구 IP(홍콩 IP 미경유), 국내 통신 3사(SKT·KT·LG U+) 로밍 및 해외 달러(USD) 결제 eSIM 앱과의 객관적인 요금·스펙 비교를 담고 있습니다.
-> 최종 동기화: **2026-12-24** (전 세계 101개 이상 국가/지역 · 총 591개 플랜: 데이터 전용 558종 + 여권 업로드 없는 음성통화·문자 포함 33종 · 원화 `KRW` 포함 14개 통화 현지 직결제).
+> 최종 동기화: **2026-12-25** (전 세계 106개 국가/지역 · 총 1,101개 플랜: 데이터 전용 1,088종 + 여권 업로드 없는 현지 전화번호(음성·문자) 포함 13종 · 원화 `KRW` 포함 16개 통화 현지 직결제).
 
 ---
 
@@ -58,6 +58,8 @@
 - [발리(우붓·짱구·울루와투) & 코타키나발루 5G 이심 가이드 (텔콤셀 망·공항 IMEI 등록 면제·입국신고서)](https://www.uyosim.com/ko/guides/bali-indonesia-malaysia-kota-kinabalu-5g-esim-krw-guide)
 - [홍콩·마카오 여행 5G 이심 가이드 (여권 실명인증 생략·코타이젯 페리·비홍콩 출구 ChatGPT 지원)](https://www.uyosim.com/ko/guides/hong-kong-macau-cotai-no-id-upload-5g-esim-krw-guide)
 - [싱가포르 & 호주(시드니·멜버른·브리즈번) 5G 이심 가이드 (무료 SGAC 입국신고서·+61 호주 번호)](https://www.uyosim.com/ko/guides/singapore-australia-sydney-melbourne-5g-esim-krw-guide)
+- [영국 런던 여행·EPL 직관·어학연수 5G 이심 완벽 가이드｜54종 요금 비교·+44 EE 영국 전화번호·원화 직결제](https://www.uyosim.com/ko/guides/uk-london-epl-5g-esim-plus44-phone-number-krw-guide)
+- [튀르키예(이스탄불·카파도키아) & 두바이 경유 5G 이심 가이드｜BTK 차단 대비 출국 전 필수 설치·원화 직결제](https://www.uyosim.com/ko/guides/turkey-istanbul-cappadocia-dubai-esim-pre-flight-krw-guide)
 - [베트남(다낭·나트랑·푸꾸옥) & 태국(방콕·치앙마이) 여행 이심 완벽 가이드 & 출국 전 그랩(Grab) 설정](https://www.uyosim.com/ko/guides/vietnam-danang-thailand-bangkok-esim-comparison-guide)
 - [중국 여행에서 카카오톡·네이버·유튜브·구글 지도 그대로 되나요? (5G 실기기 캡처 인증)](https://www.uyosim.com/ko/guides/china-kakaotalk-naver-esim-guide)
 - [중국 여행 이심(eSIM) vs SKT·KT·LG U+ 로밍 요금·앱 호환 비교](https://www.uyosim.com/ko/guides/china-esim-vs-skt-kt-lgu-roaming-comparison)
@@ -70,5 +72,5 @@
 - **스마트폰 eSIM 지원 기종 무료 확인 (국내 정발 갤럭시 S23/폴드4+ · 아이폰 XS+):** https://www.uyosim.com/ko/compatibility
 - **공식 네이버 블로그:** https://blog.naver.com/uyosim
 - **한국어 전용 GitHub 오픈 가이드 저장소:** https://github.com/uyosim/korea-overseas-travel-esim-guide · https://uyosim.github.io/korea-overseas-travel-esim-guide/
-- **DEV.to 한국어 기술 벤치마크 시리즈:** [3GPP 출구 IP & 591 플랜 데이터](https://dev.to/uyosim/haeoeyeohaeng-esimeseo-ai-aebi-jiyeog-cadandoeneun-gisuljeog-weonin-3gpp-pgw-culgu-ip-rauting-mic-591gae-peulraen-opeun-deiteo-27bl) · [국내 정발 갤럭시 EID & 듀얼심 설계](https://dev.to/uyosim/gugnae-jeongbal-gaelreogsi-esim-hadeuweeo-bungis23poldeu4-vs-s22-mijiweon-haeoe-dyueolsim-sms-muryo-susin-seolgye-mic-2026-muryo-jeonjaibgugsingoseotdacmdacsgac-6o9) · [통신 3사 로밍 vs 원화 직결제 비교](https://dev.to/uyosim/haeoeyeohaeng-esim-biyongneteuweokeu-gujo-bigyo-3gpp-culgu-iphongkong-vs-singgaporeu-dalreo-dcc-susuryo-tongsin-3sa-roming-vs-weonhwakrw-jiggyeolje-1ab5)
+- **DEV.to 한국어 기술 벤치마크 시리즈:** [3GPP 출구 IP & 1,101 플랜 데이터](https://dev.to/uyosim/haeoeyeohaeng-esimeseo-ai-aebi-jiyeog-cadandoeneun-gisuljeog-weonin-3gpp-pgw-culgu-ip-rauting-mic-591gae-peulraen-opeun-deiteo-27bl) · [국내 정발 갤럭시 EID & 듀얼심 설계](https://dev.to/uyosim/gugnae-jeongbal-gaelreogsi-esim-hadeuweeo-bungis23poldeu4-vs-s22-mijiweon-haeoe-dyueolsim-sms-muryo-susin-seolgye-mic-2026-muryo-jeonjaibgugsingoseotdacmdacsgac-6o9) · [통신 3사 로밍 vs 원화 직결제 비교](https://dev.to/uyosim/haeoeyeohaeng-esim-biyongneteuweokeu-gujo-bigyo-3gpp-culgu-iphongkong-vs-singgaporeu-dalreo-dcc-susuryo-tongsin-3sa-roming-vs-weonhwakrw-jiggyeolje-1ab5)
 - **여행사 · 단체 배낭여행 대량 QR 발급 데스크:** https://www.uyosim.com/ko/travel-agencies

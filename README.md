@@ -4,7 +4,7 @@
 **Live GitHub Pages Benchmark Microsite:** [English](https://uyosim.github.io/asia-esim-routing-matrix/) · [日本語](https://uyosim.github.io/asia-esim-routing-matrix/ja/) · [한국어](https://uyosim.github.io/asia-esim-routing-matrix/ko/)
 
 > Open, machine-readable datasets maintained by **[UYO eSIM](https://www.uyosim.com/en)** (**UYO LLC**, Missouri, USA) covering verified non-Hong Kong / non-Mainland-China data exit IPs (ChatGPT, Claude, Gemini, Grok, TikTok, LINE & KakaoTalk ready), 145+ eSIM-compatible smartphones, 33 instant phone-number (Voice + SMS) plans, and 2026–2027 international carrier roaming benchmarks across **9 native local checkout currencies** (`USD, JPY, KRW, TWD, GBP, CAD, AUD, NZD, SGD`).
-> Last synced: **2026-12-23** (**591 active 5G/4G plans** — 558 data-only + 33 Voice/SMS plans — across **101+ countries & regions**).
+> Last synced: **2026-12-25** (**1,101 active 5G/4G plans** — 1,088 data-only + 13 genuine local/EU Voice/SMS plans — across **106 countries & regions**).
 
 ## Interactive Free Tools & Machine-Readable Endpoints
 - **Live Exit IP & AI App Matrix:** https://www.uyosim.com/en/tools/exit-ip-matrix
@@ -24,7 +24,7 @@
 2. `esim-compatible-phones-2026.json` & `.csv` — 145+ carrier-unlocked eSIM smartphones and tablets (iPhone, Samsung Galaxy, Google Pixel, Xiaomi, OPPO, Sony, Motorola, iPad).
 3. `carrier-roaming-rates-2026.json` & `.csv` — Published daily roaming pass rates for AT&T, Verizon, T-Mobile, Rogers, Telstra, Optus, Vodafone, and EE vs prepaid 5G eSIMs.
 
-## 1. Live Asia & Global eSIM Exit IP & Pricing Matrix (2026-12-23)
+## 1. Live Asia & Global eSIM Exit IP & Pricing Matrix (2026-12-25)
 
 | Destination | From (USD) | 10 GB / 30d | Voice + SMS Option | Local Tier-1 5G/4G Networks | Verified Exit IPs (Zero CN/HK/MO) | Hub Link |
 | :--- | ---: | ---: | :--- | :--- | :--- | :--- |
@@ -75,7 +75,7 @@ Machine-readable CSV: [`global-destination-differentiators-2026.csv`](./global-d
 | **Japan** | NTT docomo / KDDI au / SoftBank | `JPY` | Direct JPY billing ($0 platform FX markup), full-speed laptop hotspot, 5%–10% multi-eSIM discount | [Japan Networks Guide](https://www.uyosim.com/en/guides/japan-esim-networks-docomo-kddi-softbank) |
 | **South Korea** | SK Telecom / LG U+ | `KRW` | Native KRW + Kakao Pay / Naver Pay checkout, stable Naver Map & Kakao T 5G | [Korea eSIM Hub](https://www.uyosim.com/en/esim/south-korea) |
 | **Thailand & SE Asia** | AIS / TrueMove H / dtac · Telkomsel · Wintel (Reddi) | `THB` / `AUD` / `USD` | 1–3 country single-country rule saves 30%–45% vs Asia Regional; Bali skips DPS IMEI queue | [Asia Single vs Multi-Country Math](https://www.uyosim.com/en/guides/asia-single-country-vs-multi-country-esim-cost-guide) |
-| **USA & Europe (35 Countries)** | AT&T / Verizon (USA) · EE / Vodafone / Orange (UK & EU) | `USD` / `EUR` / `GBP` | Full-allowance laptop hotspot (no 500 MB/day cap), Europe includes UK & Switzerland, instant `+1`/`+33`/`+44` Voice+SMS without passport upload | [USA & Europe Hotspot + Voice Guide](https://www.uyosim.com/en/guides/usa-europe-unlimited-hotspot-fup-phone-number-esim-guide) |
+| **USA (52 Plans), UK (54 Plans) & Europe (32–34 Countries)** | Verizon / AT&T / T-Mobile (USA) · EE / Vodafone / O2 / Three (UK) · Orange / Vodafone (EU) | `USD` / `GBP` / `EUR` | Disclosed native US & UK IP options, `5 Mbps` / `1 Mbps` unlimited series, full-allowance laptop hotspot, and instant `+1` / `+44` / `+33` Voice+SMS without passport upload | [USA 52-Plan Guide](https://www.uyosim.com/en/guides/usa-5g-travel-esim-verizon-att-tmobile-phone-number-guide) · [UK 54-Plan Guide](https://www.uyosim.com/en/guides/uk-5g-travel-esim-ee-vodafone-o2-three-44-number-guide) |
 | **Turkey** | Vodafone TR / Türk Telekom (Turkcell on select tiers) | `EUR` / `USD` | Pre-flight QR install avoids BTK in-country blocks on overseas eSIM sites/apps (`10 GB` $10.99) | [Turkey Pre-Flight Install Guide](https://www.uyosim.com/en/guides/turkey-esim-pre-flight-install-blocked-sites-guide) |
 | **UAE, Saudi Arabia & Gulf** | Etisalat (e&) / du / STC / Mobily / Ooredoo | `AED` / `SAR` | Native AED & SAR direct billing ($0 platform FX markup, from $3.99), saving 70%+ vs `$10–$15/day` Gulf carrier roaming | [UAE & Saudi 5G eSIM Guide](https://www.uyosim.com/en/guides/uae-dubai-saudi-gulf-5g-esim-aed-sar-guide) |
 

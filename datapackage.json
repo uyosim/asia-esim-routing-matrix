@@ -3,7 +3,7 @@
   "name": "global-travel-esim-carrier-exit-ip-matrix-2026",
   "title": "Global Travel eSIM 5G RAN Carrier & PGW Exit-IP Routing Matrix (2026)",
   "homepage": "https://www.uyosim.com/en/tools/exit-ip-matrix",
-  "version": "2026.12.24",
+  "version": "2026.12.25",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -20,11 +20,11 @@
   ],
   "resources": [
     {
-      "name": "travel-esim-591-plans-carrier-exit-ip-2026",
-      "path": "travel-esim-591-plans-carrier-exit-ip-2026.csv",
+      "name": "travel-esim-carrier-exit-ip-plans-2026",
+      "path": "travel-esim-carrier-exit-ip-plans-2026.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "591 active travel eSIM plans across 180+ destinations with local RAN partner networks, PGW exit-gateway ISO jurisdictions, hotspot rules, and USD pricing."
+      "description": "1,101 active travel eSIM plans (1,088 data-only + 13 genuine local/EU phone-number plans) across 106 countries & regions with local RAN partner networks, PGW exit-gateway ISO jurisdictions, hotspot rules, and USD pricing."
     },
     {
       "name": "china-asia-roaming-app-reachability-2026",

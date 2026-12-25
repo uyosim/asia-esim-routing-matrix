@@ -4,7 +4,7 @@
 
 > 米国法人 **UYO LLC** が運営する **[UYO eSIM 日本語公式サイト](https://www.uyosim.com/ja)** による公開ベンチマークデータ（CC BY 4.0）。
 > 日本人海外旅行者向けに、**韓国・台湾・タイ・ベトナム・中国本土・ハワイ/米国・ヨーロッパ35か国・英国**の現地5G通信網、データ通信出口IP（香港IP不使用による ChatGPT / Claude / Gemini / TikTok / LINE 利用可否）、大手キャリア日額海外ローミング（ドコモ・au・ソフトバンク）および一般的な日本語eSIMアプリとの客観料金比較を収録しています。
-> 最終同期日: **2026-12-24**（世界101以上の国と地域・全591プラン：データ専用558種＋パスポート提出不要の電話番号・音声通話/SMS付き33種・日本円 `JPY` を含む14通貨ネイティブ直接決済）。
+> 最終同期日: **2026-12-25**（世界106の国と地域・全1,101プラン：データ専用1,088種＋パスポート提出不要の現地電話番号・音声通話/SMS付き13種・日本円 `JPY` を含む16通貨ネイティブ直接決済）。
 
 ---
 
@@ -63,6 +63,8 @@
 - [ベトナム旅行（ホーチミン・ハノイ・ダナン）5G eSIM比較＆出発前のGrab設定ガイド](https://www.uyosim.com/ja/guides/vietnam-hochiminh-hanoi-danang-esim-grab-jpy-guide)
 - [香港・マカオ旅行 5G eSIM完全ガイド｜パスポート実名登録（eKYC）不要＆香港内ChatGPT対応](https://www.uyosim.com/ja/guides/hong-kong-macau-shenzhen-no-ekyc-chatgpt-5g-esim-guide)
 - [ハワイ・アメリカ本土・ヨーロッパ周遊 eSIM 料金比較｜大手キャリア定額ローミングとの7〜14日間コスト試算](https://www.uyosim.com/ja/guides/hawaii-usa-europe-esim-docomo-au-roaming-comparison)
+- [イギリス・ロンドン旅行＆短期留学 5G eSIM 完全ガイド｜全54プラン比較・+44 EE現地電話番号・日本円直接決済](https://www.uyosim.com/ja/guides/uk-london-5g-esim-plus44-phone-number-jpy-guide)
+- [トルコ（イスタンブール・カッパドキア）＆ドバイ乗り継ぎ 5G eSIM ガイド｜BTK規制に備える日本出発前インストール](https://www.uyosim.com/ja/guides/turkey-dubai-transit-5g-esim-pre-flight-install-jpy-guide)
 - [中国旅行でLINE・Instagram・YouTubeはそのまま使える？（5G実機スクリーンショット検証）](https://www.uyosim.com/ja/guides/china-line-esim-guide)
 - [中国旅行 ahamo・povo・楽天モバイル海外ローミング vs eSIM 比較](https://www.uyosim.com/ja/guides/china-roaming-ahamo-povo-rakuten-vs-esim-comparison)
 - [中国旅行で日本のSMS認証コードを受信するデュアルSIM設定（iPhone・Android）](https://www.uyosim.com/ja/guides/china-dual-sim-japan-sms-otp-iphone-android-setup)
