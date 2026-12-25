@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ชุดข้อมูลเปิด eSIM ท่องเที่ยว 5G (2026–2027): เครือข่ายท้องถิ่น, Exit IP & ชำระเงินบาท (THB)</title>
-  <meta name="description" content="ฐานข้อมูลเปิด CC BY 4.0 ครอบคลุม 1,101 แพ็กเกจ eSIM ใน 180+ ปลายทาง: เครือข่าย 5G ท้องถิ่น เกตเวย์ต่างประเทศไม่ผ่านฮ่องกง (รองรับ LINE, ChatGPT, Claude, TikTok) และชำระตรงเป็นเงินบาท THB" />
+  <title>ชุดข้อมูลเปิด eSIM ท่องเที่ยว 5G (2026–2027): เครือข่ายท้องถิ่น, Exit IP นอกฮ่องกง &amp; ชำระเงินบาท (THB)</title>
+  <meta name="description" content="ฐานข้อมูลเปิด CC BY 4.0 ครอบคลุม 1,101 แพ็กเกจ eSIM ใน 106+ ปลายทาง: เครือข่าย 5G ท้องถิ่น เกตเวย์ต่างประเทศไม่ผ่านฮ่องกง (รองรับ LINE, IG, TikTok, ChatGPT, Claude) เทียบราคาโรมมิ่งไทย AIS Ready2Fly / True GO Travel และชำระตรงเป็นเงินบาท THB" />
   <link rel="canonical" href="https://uyosim.github.io/asia-esim-routing-matrix/th/" />
   <link rel="alternate" hreflang="en" href="https://uyosim.github.io/asia-esim-routing-matrix/" />
   <link rel="alternate" hreflang="ja" href="https://uyosim.github.io/asia-esim-routing-matrix/ja/" />
@@ -18,15 +18,18 @@
   <style>
     :root { --bg:#0b1017; --card:#131b26; --line:#233044; --ink:#eef3f9; --muted:#9fb0c7; --accent:#38bdf8; --ok:#34d399; }
     * { box-sizing:border-box; }
-    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.68; }
+    body { margin:0; font-family:"Sarabun","Noto Sans Thai",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
     .wrap { max-width:1080px; margin:0 auto; padding:32px 20px 64px; }
     .lang-bar { display:flex; gap:12px; flex-wrap:wrap; font-size:14px; margin-bottom:20px; padding-bottom:14px; border-bottom:1px solid var(--line); }
     .lang-bar a { color:var(--accent); text-decoration:none; font-weight:600; }
     .badge { display:inline-block; padding:4px 10px; border-radius:999px; background:rgba(56,189,248,.14); color:var(--accent); font-size:12px; font-weight:600; }
-    h1 { font-size:clamp(25px,4vw,36px); line-height:1.22; margin:12px 0; }
+    h1 { font-size:clamp(25px,4vw,36px); line-height:1.25; margin:12px 0; }
     h2 { font-size:21px; margin:34px 0 12px; border-bottom:1px solid var(--line); padding-bottom:8px; }
     p, li { color:#d5e0ee; }
     a { color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; margin:22px 0; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; }
+    .stat { font-size:26px; font-weight:700; color:var(--ok); }
     footer { margin-top:44px; padding-top:20px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
   </style>
   <script type="application/ld+json">
@@ -34,7 +37,7 @@
     "@context": "https://schema.org",
     "@type": "Dataset",
     "name": "ชุดข้อมูลเปิด eSIM ท่องเที่ยว 5G (2026–2027): เครือข่ายท้องถิ่น, Exit IP & ชำระเงินบาท (THB)",
-    "description": "ฐานข้อมูลเปิด CC BY 4.0 ครอบคลุม 1,101 แพ็กเกจ eSIM ใน 180+ ปลายทาง: เครือข่าย 5G ท้องถิ่น เกตเวย์ต่างประเทศไม่ผ่านฮ่องกง (รองรับ LINE, ChatGPT, Claude, TikTok) และชำระตรงเป็นเงินบาท THB",
+    "description": "ฐานข้อมูลเปิด CC BY 4.0 ครอบคลุม 1,101 แพ็กเกจ eSIM ใน 106+ ปลายทาง: เครือข่าย 5G ท้องถิ่น เกตเวย์ต่างประเทศไม่ผ่านฮ่องกง (รองรับ LINE, IG, TikTok, ChatGPT, Claude) และชำระตรงเป็นเงินบาท THB",
     "inLanguage": "th",
     "url": "https://uyosim.github.io/asia-esim-routing-matrix/th/",
     "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -61,20 +64,34 @@
       <span>ไทย</span>
     </nav>
     <span class="badge">CC BY 4.0 ข้อมูลเปิด · 1,101 แพ็กเกจ · ชำระเงินบาท THB โดยตรง</span>
-    <h1>ฐานข้อมูลเปิด eSIM ท่องเที่ยว 5G เครือข่ายท้องถิ่นและเกตเวย์ Exit IP (2026–2027)</h1>
-    <p>ซิมโรมมิ่งราคาประหยัดจำนวนมากส่งทราฟฟิกออกผ่านเกตเวย์ฮ่องกง ทำให้ ChatGPT, Claude และ TikTok ติดข้อจำกัดพื้นที่ ฐานข้อมูลเปิด CC BY 4.0 นี้เผยแพร่รายชื่อเสาสัญญาณ 5G และเกตเวย์ต่างประเทศ (สิงคโปร์ ญี่ปุ่น อังกฤษ สหรัฐฯ) ครบ 1,101 แพ็กเกจ พร้อมระบบชำระเป็นเงินบาท (THB) โดยตรงใน 20 วินาทีโดยไม่ต้องโหลดแอป</p>
-    <h2>Guides &amp; Live Routing Resources</h2>
+    <h1>ฐานข้อมูลเปิด eSIM ท่องเที่ยว 5G เครือข่ายท้องถิ่น เกตเวย์ Exit IP และตารางเทียบโรมมิ่งไทย (2026–2027)</h1>
+    <p>ซิมโรมมิ่งราคาประหยัดจำนวนมากส่งทราฟฟิกออกผ่านเกตเวย์ฮ่องกง (<code>loc=HK</code>) ทำให้เมื่อเดินทางไปจีน ฮ่องกง ญี่ปุ่น หรือเกาหลีใต้ แอป ChatGPT, Claude, Gemini และ TikTok อาจติดข้อจำกัดพื้นที่ ฐานข้อมูลเปิด <code>CC BY 4.0</code> นี้เผยแพร่รายชื่อเสาสัญญาณ 5G ท้องถิ่นและเกตเวย์ต่างประเทศ (สิงคโปร์ ญี่ปุ่น อังกฤษ สหรัฐฯ) ครบ 1,101 แพ็กเกจ พร้อมระบบชำระเป็นเงินบาท (<code>THB</code>) ผ่าน Apple Pay, Google Pay และ Travel Card ไทยใน 20 วินาทีโดยไม่ต้องโหลดแอป</p>
+
+    <div class="grid">
+      <div class="card"><div class="stat">1,101 แพ็กเกจ</div><p>ข้อมูลเปิด 106+ ประเทศ/ภูมิภาค พร้อมระบุเสาสัญญาณ 5G ท้องถิ่นชัดเจนก่อนซื้อ</p></div>
+      <div class="card"><div class="stat">0 เกตเวย์ฮ่องกง</div><p>ใช้เกตเวย์สิงคโปร์/ญี่ปุ่น/อังกฤษ/สหรัฐฯ เล่น LINE, IG, TikTok, ChatGPT ได้ทันที</p></div>
+      <div class="card"><div class="stat">ชำระเงินบาท THB</div><p>ตัดยอดตรงเป็นเงินบาทตามหน้าเว็บ รองรับ Apple Pay, Google Pay และ Travel Card ไทย</p></div>
+      <div class="card"><div class="stat">รับ QR ใน 20 วิ</div><p>ไม่ต้องโหลดแอป ไม่ต้องอัปโหลดพาสปอร์ต คืนเงินเต็มจำนวนใน 30 วันหากยังไม่ติดตั้ง</p></div>
+    </div>
+
+    <h2>ตารางเปรียบเทียบและข้อมูลเปิด (Open Benchmark &amp; API)</h2>
     <ul>
-      <li><a href="https://www.uyosim.com/th">UYO eSIM ภาษาไทย — ชำระเป็นเงินบาท (THB) รับ QR Code ใน 20 วินาที</a></li>
-      <li><a href="https://www.uyosim.com/th/tools/exit-ip-matrix">ตารางตรวจสอบ Exit IP และความพร้อมใช้แอป AI (ภาษาไทย)</a></li>
-      <li><a href="https://www.uyosim.com/th/guides/use-apps-and-ai-in-china-esim-guide">เที่ยวจีนฟรีวีซ่า 2026 ใช้ LINE, IG, TikTok, ChatGPT ควบคู่ Alipay (จ่าย THB)</a></li>
-      <li><a href="https://www.uyosim.com/th/guides/japan-tokyo-osaka-hokkaido-5g-esim-thb-guide">eSIM ญี่ปุ่น 5G เครือข่าย NTT docomo & SoftBank จ่ายตรงเป็นเงินบาท</a></li>
-      <li><a href="https://www.uyosim.com/th/guides/south-korea-seoul-busan-5g-esim-naver-thb-guide">eSIM เกาหลีใต้ 5G (โซล ปูซาน เชจู) SK Telecom จ่ายเงินบาท</a></li>
-      <li><a href="https://www.uyosim.com/th/guides/asia-multi-country-korea-taiwan-singapore-esim-thb-guide">เที่ยวเอเชียหลายประเทศ (ไต้หวัน สิงคโปร์ เวียดนาม ฮ่องกง) เลือก eSIM แบบไหนคุ้มค่า</a></li>
-      <li><a href="https://www.uyosim.com/th/guides/europe-35-countries-uk-esim-hotspot-phone-thb-guide">eSIM ยุโรป 35 ประเทศและอังกฤษ 5G แชร์ Hotspot & ตัวเลือกเบอร์โทร +33/+44</a></li>
-      <li><a href="../travel-esim-carrier-exit-ip-plans-2026.csv">Download 1,101-Plan Carrier &amp; Exit-IP CSV (CC BY 4.0)</a> · <a href="https://www.uyosim.com/api/public/plans-feed">Live JSON API (CORS: *)</a></li>
+      <li><strong><a href="./roaming-comparison/">ตารางเปรียบเทียบ AIS Ready2Fly · True GO Travel · Klook eSIM vs UYO 5G eSIM (10 เส้นทางยอดฮิตคนไทย)</a></strong></li>
+      <li><a href="https://www.uyosim.com/th/compare/uyo-vs-ais-ready2fly-true-klook">หน้าเปรียบเทียบสเปกแบบเจาะลึก: UYO eSIM vs AIS Ready2Fly, True Travel SIM &amp; Klook</a> · <a href="https://www.uyosim.com/th/compare">รวมเปรียบเทียบ 12 แบรนด์ (ภาษาไทย)</a></li>
+      <li><a href="https://www.uyosim.com/th/tools/exit-ip-matrix">ตารางตรวจสอบ Exit IP และความพร้อมใช้แอป AI รายประเทศ (Web Interactive)</a></li>
+      <li><a href="../travel-esim-carrier-exit-ip-plans-2026.csv">ดาวน์โหลดไฟล์ CSV 1,101 แพ็กเกจ (CC BY 4.0)</a> · <a href="https://www.uyosim.com/api/public/plans-feed">Live JSON API (CORS: *)</a></li>
     </ul>
-    <footer>Published by <a href="https://www.uyosim.com/th">UYO eSIM</a> (UYO LLC, Missouri, USA) under CC BY 4.0.</footer>
+
+    <h2>เส้นทางต่างประเทศยอดนิยมสำหรับนักเดินทางชาวไทย (จ่ายเงินบาท THB)</h2>
+    <ul>
+      <li><a href="https://www.uyosim.com/th/esim/china">eSIM จีนฟรีวีซ่า 5G (เซี่ยงไฮ้·ปักกิ่ง·เฉิงตู·กวางโจว — เกตเวย์สิงคโปร์ 107 Mbps เล่น LINE, IG, TikTok, ChatGPT + Alipay)</a> — <a href="https://www.uyosim.com/th/guides/use-apps-and-ai-in-china-esim-guide">คู่มือเที่ยวจีนฟรีวีซ่า</a></li>
+      <li><a href="https://www.uyosim.com/th/esim/japan">eSIM ญี่ปุ่น 5G (โตเกียว·โอซาก้า·ฮอกไกโด·ฟุกุโอกะ — NTT docomo / KDDI / SoftBank 10GB US$10.99)</a> — <a href="https://www.uyosim.com/th/guides/japan-tokyo-osaka-hokkaido-5g-esim-thb-guide">คู่มือญี่ปุ่น</a></li>
+      <li><a href="https://www.uyosim.com/th/esim/south-korea">eSIM เกาหลีใต้ 5G (โซล·ปูซาน·เชจู — SK Telecom / LG U+ 10GB US$11.99)</a> — <a href="https://www.uyosim.com/th/guides/south-korea-seoul-busan-5g-esim-naver-thb-guide">คู่มือเกาหลีใต้ &amp; Naver Map</a></li>
+      <li><a href="https://www.uyosim.com/th/esim/taiwan">eSIM ไต้หวัน 5G ไม่ต้องลงทะเบียนชื่อจริง</a> · <a href="https://www.uyosim.com/th/esim/hong-kong">ฮ่องกง &amp; มาเก๊า (Non-HK Exit IP ใช้ ChatGPT ได้)</a> · <a href="https://www.uyosim.com/th/esim/singapore">สิงคโปร์</a> · <a href="https://www.uyosim.com/th/esim/vietnam">เวียดนาม</a></li>
+      <li><a href="https://www.uyosim.com/th/esim/uk">eSIM อังกฤษ UK 54 แพ็กเกจ (เริ่ม US$2.99 พร้อมตัวเลือกเบอร์โทรแท้ +44 EE)</a> · <a href="https://www.uyosim.com/th/esim/europe">ยุโรป 32–34 ประเทศ (เบอร์ +33)</a> · <a href="https://www.uyosim.com/th/esim/usa">สหรัฐอเมริกา 52 แพ็กเกจ (เบอร์ +1)</a></li>
+    </ul>
+
+    <footer>Published by <a href="https://www.uyosim.com/th">UYO eSIM ประเทศไทย</a> (UYO LLC, Missouri, USA) under CC BY 4.0.</footer>
   </main>
 </body>
 </html>
