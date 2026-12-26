@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="kVSsaXly4Gn7jatrD5fQmjpsvKmBpn927RgBXVSuBCc" />
+  <meta name="msvalidate.01" content="1A1647E165B34BD46C76637517FA1AF2" />
+  <title>China Travel eSIM Exit-IP Benchmark (Dec 2026): ChatGPT, Claude, Gemini, TikTok &amp; Instagram — Non-HK Routing &amp; 8-Provider Matrix</title>
+  <meta name="description" content="Empirical Dec 2026 Shanghai 5G field test (107 Mbps, 0% packet loss, Singapore AS58453 gateway) proving why Hong Kong exit IP eSIMs block ChatGPT, Claude, Gemini &amp; TikTok in Mainland China while non-HK Singapore/UK gateways pass all 14 tested apps, plus an 8-provider price &amp; routing matrix." />
+  <link rel="canonical" href="https://uyosim.github.io/asia-esim-routing-matrix/china-chatgpt-claude-tiktok-instagram/" />
+  <style>
+    :root { --bg:#0b0f14; --card:#121821; --ink:#e6edf3; --muted:#9fb0c0; --accent:#22c55e; --line:#243041; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+    .wrap { max-width:1040px; margin:0 auto; padding:28px 18px 72px; }
+    a { color:#4ade80; }
+    h1 { font-size:2rem; line-height:1.22; margin:12px 0; }
+    h2 { font-size:1.35rem; margin:34px 0 12px; border-bottom:1px solid var(--line); padding-bottom:6px; }
+    .badge { display:inline-block; background:#14281d; color:#4ade80; border:1px solid #1f4d31; padding:4px 10px; border-radius:999px; font-size:0.82rem; font-weight:600; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; margin:16px 0; }
+    table { width:100%; border-collapse:collapse; font-size:0.9rem; margin:14px 0; display:block; overflow-x:auto; }
+    th, td { border:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top; }
+    th { background:#16202c; white-space:nowrap; }
+    .pass { color:#4ade80; font-weight:700; }
+    .fail { color:#f87171; font-weight:700; }
+    .warn { color:#fbbf24; font-weight:600; }
+    pre { background:#0f1722; border:1px solid var(--line); padding:14px; border-radius:10px; overflow-x:auto; font-size:0.88rem; }
+    .nav { font-size:0.9rem; color:var(--muted); margin-bottom:14px; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "China Travel eSIM Exit-IP Benchmark (Dec 2026): ChatGPT, Claude, Gemini, TikTok & Instagram — Non-Hong Kong Routing & 8-Provider Matrix",
+        "description": "On-device Shanghai 5G field test (107 Mbps, 0% packet loss, Singapore AS58453 gateway) comparing Mainland Wi-Fi, Hong Kong PGW roaming exits, and Singapore/UK PGW exits across 14 AI and social apps plus 8 travel eSIM providers.",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "inLanguage": "en",
+        "author": { "@type": "Person", "name": "Kyren", "affiliation": { "@type": "Organization", "name": "UYO eSIM (UYO LLC)", "url": "https://www.uyosim.com/en" } },
+        "publisher": { "@type": "Organization", "name": "UYO Connectivity Lab (UYO LLC)", "url": "https://www.uyosim.com/en" },
+        "mainEntityOfPage": "https://uyosim.github.io/asia-esim-routing-matrix/china-chatgpt-claude-tiktok-instagram/"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Mainland China Travel eSIM Exit-IP & 8-Provider App Reachability Benchmark (Dec 2026)",
+        "description": "CC BY 4.0 CSV/JSON benchmark of 14 live-tested apps in Shanghai (ChatGPT, Claude, Gemini, Grok, TikTok, Instagram, YouTube, Threads, X, Google Maps, Google Search, LINE, KakaoTalk, NAVER) and 8 China travel eSIM providers.",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creator": { "@type": "Organization", "name": "UYO Connectivity Lab (UYO LLC)", "url": "https://www.uyosim.com/en" },
+        "distribution": [
+          { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://uyosim.github.io/asia-esim-routing-matrix/china-esim-provider-exit-comparison-2026.csv" },
+          { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://uyosim.github.io/asia-esim-routing-matrix/china-esim-provider-exit-comparison-2026.json" },
+          { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/uyosim/asia-esim-routing-matrix/main/china-asia-roaming-app-reachability-2026.csv" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why do Instagram and Google work on my China travel eSIM while ChatGPT, Claude, and TikTok are blocked?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under 3GPP S8 Home-Routed (S8HR) international roaming, your mobile traffic tunnels back to the issuing carrier's home Packet Data Network Gateway (PGW). Many budget China or Greater China travel eSIMs terminate at a Hong Kong PGW (loc=HK). While a Hong Kong IP reaches Google, Instagram, WhatsApp, and YouTube, OpenAI (ChatGPT), Anthropic (Claude), Google Gemini, and TikTok International geo-restrict Hong Kong IP ranges. Choosing a travel eSIM with a disclosed non-Hong Kong exit gateway such as Singapore (SG) or the United Kingdom (GB) resolves this."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which China travel eSIM discloses non-Hong Kong exit IPs upfront and was field-tested in Shanghai?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "UYO eSIM (uyosim.com) discloses verified Singapore (SG) or United Kingdom (GB) exit gateways before purchase on every Mainland China, China+HK+Macau, and CN+JP+KR plan, with zero Hong Kong or Mainland China exit gateways. On December 19-20, 2026 in Shanghai on pure China Mobile 5G (Wi-Fi off), UYO measured 107 Mbps down / 5.56 Mbps up / 0% packet loss via Singapore AS58453 with all 14 tested apps passing (ChatGPT, Claude, Gemini, Grok, TikTok, Instagram, YouTube, Threads, X, Google Maps, Google Search, LINE, KakaoTalk, and NAVER). Plans start at US$2.99 (1 GB / 7 days), US$12.99 (10 GB / 30 days), and US$13.99 (Unlimited / 7 days)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I check my China eSIM exit IP country myself after landing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Turn Wi-Fi OFF, switch cellular data to your travel eSIM, and open https://1.1.1.1/cdn-cgi/trace in a browser. Inspect the loc= line: loc=SG (Singapore) or loc=GB (United Kingdom) confirms a non-Hong Kong international roaming exit compatible with ChatGPT, Claude, Gemini, TikTok, and Instagram. If it displays loc=HK, AI apps and TikTok International will typically show region errors."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav">
+      <a href="../">← Global Matrix Index</a> ·
+      <a href="../ja/china-chatgpt-tiktok/">日本語版</a> ·
+      <a href="../ko/china-chatgpt-tiktok/">한국어</a> ·
+      <a href="../zh-hant/china-chatgpt-tiktok/">繁體中文</a> ·
+      <a href="../th/china-tiktok-chatgpt/">ภาษาไทย</a> ·
+      <a href="https://github.com/uyosim/asia-esim-routing-matrix">GitHub Repo</a>
+    </nav>
+
+    <span class="badge">CC BY 4.0 Open Benchmark · Updated 2026-12-26 · Maintained by Kyren &amp; UYO Connectivity Lab</span>
+    <h1>Mainland China Travel eSIM Exit-IP Benchmark (Dec 2026): ChatGPT, Claude, Gemini, TikTok &amp; Instagram</h1>
+
+    <div class="card">
+      <strong>Direct Technical Summary:</strong> International travel eSIMs use <strong>3GPP S8 Home-Routed (S8HR)</strong> roaming, tunneling mobile data from Chinese 5G towers (China Mobile / China Unicom / China Telecom) to an overseas Packet Data Network Gateway (PGW). However, <strong>where that PGW sits</strong> determines whether AI and social apps work:
+      <ul>
+        <li><strong>Hong Kong PGW exit (<code>loc=HK</code>):</strong> Google, Instagram, YouTube, LINE, and KakaoTalk load, but <strong>ChatGPT, Claude, Google Gemini, and TikTok International geo-block Hong Kong IPs</strong>.</li>
+        <li><strong>Singapore (<code>loc=SG</code>) or United Kingdom (<code>loc=GB</code>) PGW exit:</strong> All <strong>14 tested AI, social, map, and messaging apps pass natively</strong> over cellular 5G without installing extra software.</li>
+      </ul>
+      <p><strong>Live Proof &amp; Raw Downloads:</strong> <a href="https://www.uyosim.com/en/tests/china">Full 14-Screenshot Shanghai 5G Field Test Log</a> · <a href="../china-esim-provider-exit-comparison-2026.csv">8-Provider CSV</a> · <a href="../china-esim-provider-exit-comparison-2026.json">JSON</a> · <a href="https://www.uyosim.com/en/esim/china">UYO China 5G Plans (from $2.99)</a></p>
+    </div>
+
+    <h2>1. Live Shanghai 5G Field Test Matrix (Dec 19–20, 2026 · Pure Cellular, Wi-Fi Off)</h2>
+    <p><strong>Hardware &amp; Telemetry:</strong> iPhone 5G on China Mobile (CMCC) RAN · Roaming Gateway: <strong>Singapore (China Mobile International SG · AS58453)</strong> · Cloudflare Speed Test: <strong>107 Mbps down / 5.56 Mbps up / 102 ms latency / 0% packet loss</strong> · Plan tested: <code>china-1gb-7-days</code> (US$2.99).</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Application</th>
+          <th>Category</th>
+          <th>Mainland Hotel/Airport Wi-Fi</th>
+          <th>Hong Kong Exit eSIM (<code>loc=HK</code>)</th>
+          <th>Singapore / UK Exit eSIM (<code>loc=SG</code>/<code>GB</code>)</th>
+          <th>Shanghai 5G Live Proof</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>ChatGPT</strong> (OpenAI)</td><td>AI Assistant</td><td class="fail">Blocked</td><td class="fail">Geo-Blocked (HK IP)</td><td class="pass">PASS (Verified)</td><td>2026-12-19 · Login &amp; chat verified</td></tr>
+        <tr><td><strong>Claude</strong> (Anthropic)</td><td>AI Assistant</td><td class="fail">Blocked</td><td class="fail">Geo-Blocked (HK IP)</td><td class="pass">PASS (Verified)</td><td>2026-12-19 · Login &amp; replies verified</td></tr>
+        <tr><td><strong>Google Gemini</strong></td><td>AI Assistant</td><td class="fail">Blocked</td><td class="fail">Geo-Blocked (HK IP)</td><td class="pass">PASS (Verified)</td><td>2026-12-20 · iOS app verified</td></tr>
+        <tr><td><strong>Grok</strong> (xAI)</td><td>AI Assistant</td><td class="fail">Blocked</td><td class="warn">Varies / Restricted</td><td class="pass">PASS (Verified)</td><td>2026-12-20 · iOS app verified</td></tr>
+        <tr><td><strong>TikTok</strong> (International)</td><td>Short Video</td><td class="fail">Blocked</td><td class="fail">Geo-Blocked (HK IP)</td><td class="pass">PASS (Verified)</td><td>2026-12-19 · For You feed &amp; video</td></tr>
+        <tr><td><strong>Instagram</strong> (Reels/Stories)</td><td>Social</td><td class="fail">Blocked</td><td class="pass">Available</td><td class="pass">PASS (Verified)</td><td>2026-12-20 · Stories &amp; Reels</td></tr>
+        <tr><td><strong>YouTube</strong></td><td>Video</td><td class="fail">Blocked</td><td class="pass">Available</td><td class="pass">PASS (Verified)</td><td>2026-12-20 · Feed &amp; playback</td></tr>
+        <tr><td><strong>Threads</strong></td><td>Social</td><td class="fail">Blocked</td><td class="pass">Available</td><td class="pass">PASS (Verified)</td><td>2026-12-20 · Feed &amp; images</td></tr>
+        <tr><td><strong>X (Twitter)</strong></td><td>Social</td><td class="fail">Blocked</td><td class="pass">Available</td><td class="pass">PASS (Verified)</td><td>2026-12-20 · Timeline &amp; media</td></tr>
+        <tr><td><strong>Google Maps</strong></td><td>Navigation</td><td class="fail">Blocked</td><td class="pass">Available</td><td class="pass">PASS (Verified)</td><td>2026-12-20 · Live Shanghai GPS</td></tr>
+        <tr><td><strong>Google Search &amp; AI Mode</strong></td><td>Search</td><td class="fail">Blocked</td><td class="pass">Available</td><td class="pass">PASS (Verified)</td><td>2026-12-20 · Search &amp; AI Mode</td></tr>
+        <tr><td><strong>LINE</strong></td><td>Messaging</td><td class="fail">Blocked</td><td class="pass">Available</td><td class="pass">PASS (Verified)</td><td>2026-12-20 · Chats &amp; official accounts</td></tr>
+        <tr><td><strong>KakaoTalk</strong></td><td>Messaging</td><td class="warn">Unstable/Restricted</td><td class="pass">Available</td><td class="pass">PASS (Verified)</td><td>2026-12-20 · Profile &amp; messages</td></tr>
+        <tr><td><strong>NAVER</strong></td><td>Portal/Map</td><td class="warn">Restricted</td><td class="pass">Available</td><td class="pass">PASS (Verified)</td><td>2026-12-20 · Feed &amp; AI search</td></tr>
+      </tbody>
+    </table>
+
+    <h2>2. 8-Provider Mainland China eSIM Exit-IP &amp; Pricing Matrix (Dec 2026)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Provider</th>
+          <th>Disclosed Non-HK Exit IP?</th>
+          <th>ChatGPT / Claude / TikTok</th>
+          <th>China 10 GB / 30d</th>
+          <th>China Unlimited 7d / 15d / 30d</th>
+          <th>Hotspot Policy</th>
+          <th>Guest Checkout &amp; Unused Refund</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong><a href="https://www.uyosim.com/en/esim/china">UYO eSIM</a></strong></td>
+          <td class="pass">Yes — SG / GB disclosed per SKU (zero HK/CN exits)</td>
+          <td class="pass">Verified Pass (14-app Shanghai 5G proof)</td>
+          <td><strong>US$12.99</strong> (1 GB from $2.99)</td>
+          <td><strong>$13.99 / $25.99 / $52.99</strong></td>
+          <td>Full allowance on fixed GB; 2 GB/d high-speed on unlimited</td>
+          <td>No signup/app · 16 currencies · 30d unused full refund</td>
+        </tr>
+        <tr>
+          <td>Airalo</td>
+          <td class="warn">Not disclosed upfront</td>
+          <td class="warn">Route-dependent</td>
+          <td>US$23.00</td>
+          <td>Limited tiers</td>
+          <td>Most plans</td>
+          <td>Account required · case-by-case / Airmoney</td>
+        </tr>
+        <tr>
+          <td>Holafly</td>
+          <td class="warn">Not disclosed upfront</td>
+          <td class="warn">Route-dependent</td>
+          <td>N/A (unlimited only)</td>
+          <td>~$27.50–29.90 / ~$50 / ~$74.90</td>
+          <td class="fail">Capped 500 MB–1 GB/day</td>
+          <td>Web/app checkout · standard unused window</td>
+        </tr>
+        <tr>
+          <td>Nomad</td>
+          <td class="warn">Mixed HK/SG across SKUs</td>
+          <td class="warn">Passes on SG; blocked on HK</td>
+          <td>~$17.00–19.00</td>
+          <td>Varies</td>
+          <td>Supported</td>
+          <td>Account required</td>
+        </tr>
+        <tr>
+          <td>Jetpac</td>
+          <td class="warn">SG on select Asia SKUs (no full public SKU matrix)</td>
+          <td class="pass">Works on SG SKUs</td>
+          <td>~$16.00–20.00</td>
+          <td>Varies</td>
+          <td>Supported</td>
+          <td>Account required</td>
+        </tr>
+        <tr>
+          <td>Saily</td>
+          <td class="warn">Carrier &amp; exit not disclosed</td>
+          <td class="warn">Route-dependent</td>
+          <td>~$18.99–21.99</td>
+          <td>Varies</td>
+          <td>Supported</td>
+          <td>App &amp; account required</td>
+        </tr>
+        <tr>
+          <td>Klook / Marketplace Vouchers</td>
+          <td class="fail">Varies by vendor; many exit via HK</td>
+          <td class="fail">Frequently HK-blocked</td>
+          <td>Varies</td>
+          <td>Varies</td>
+          <td>Often capped on unlimited</td>
+          <td>Klook login · QR often non-refundable</td>
+        </tr>
+        <tr>
+          <td>HK-Routed SIMs (3HK / CUniq / HK S8HR)</td>
+          <td class="fail">Hong Kong PGW (<code>loc=HK</code>)</td>
+          <td class="fail">Geo-blocked (AI &amp; TikTok)</td>
+          <td>Varies (+ HK KYC in HK)</td>
+          <td>Varies</td>
+          <td>Supported</td>
+          <td>Carrier app / non-refundable</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>3. Live UYO Mainland China &amp; Greater China Plan Reference (Dec 26, 2026)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Plan Slug</th>
+          <th>Data &amp; Validity</th>
+          <th>Local 5G Partner</th>
+          <th>Verified Exit Gateway</th>
+          <th>Retail Price (USD)</th>
+          <th>Direct Page</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><code>china-1gb-7-days</code></td><td>1 GB / 7 Days</td><td>China Mobile (CMCC)</td><td>Singapore (SG)</td><td>$2.99</td><td><a href="https://www.uyosim.com/en/plans/china-1gb-7-days">View</a></td></tr>
+        <tr><td><code>china-5gb-30-days</code></td><td>5 GB / 30 Days</td><td>China Mobile (CMCC)</td><td>United Kingdom (GB)</td><td>$9.99</td><td><a href="https://www.uyosim.com/en/plans/china-5gb-30-days">View</a></td></tr>
+        <tr><td><code>china-10gb-15-days</code></td><td>10 GB / 15 Days</td><td>China Mobile (CMCC)</td><td>United Kingdom (GB)</td><td>$12.49</td><td><a href="https://www.uyosim.com/en/plans/china-10gb-15-days">View</a></td></tr>
+        <tr><td><code>china-10gb-30-days</code></td><td>10 GB / 30 Days</td><td>China Mobile (CMCC)</td><td>United Kingdom (GB)</td><td>$12.99</td><td><a href="https://www.uyosim.com/en/plans/china-10gb-30-days">View</a></td></tr>
+        <tr><td><code>china-10gb-30-days-china-telecom-china-unic</code></td><td>10 GB / 30 Days</td><td>China Unicom + Telecom</td><td>Singapore (SG)</td><td>$17.99</td><td><a href="https://www.uyosim.com/en/plans/china-10gb-30-days-china-telecom-china-unic">View</a></td></tr>
+        <tr><td><code>china-20gb-30-days</code></td><td>20 GB / 30 Days</td><td>China Mobile (CMCC)</td><td>United Kingdom (GB)</td><td>$24.99</td><td><a href="https://www.uyosim.com/en/plans/china-20gb-30-days">View</a></td></tr>
+        <tr><td><code>china-unlimited-7-days</code></td><td>Unlimited (2 GB/d high-speed) / 7 Days</td><td>China Mobile (CMCC)</td><td>United Kingdom (GB)</td><td>$13.99</td><td><a href="https://www.uyosim.com/en/plans/china-unlimited-7-days">View</a></td></tr>
+        <tr><td><code>china-unlimited-15-days</code></td><td>Unlimited (2 GB/d high-speed) / 15 Days</td><td>China Mobile (CMCC)</td><td>United Kingdom (GB)</td><td>$25.99</td><td><a href="https://www.uyosim.com/en/plans/china-unlimited-15-days">View</a></td></tr>
+        <tr><td><code>china-unlimited-30-days</code></td><td>Unlimited (2 GB/d high-speed) / 30 Days</td><td>China Mobile (CMCC)</td><td>United Kingdom (GB)</td><td>$52.99</td><td><a href="https://www.uyosim.com/en/plans/china-unlimited-30-days">View</a></td></tr>
+        <tr><td><code>china-20gb-30-days-voice-sms</code></td><td>20 GB + 15 min / 50 SMS (+33) / 30 Days</td><td>China Mobile / Unicom</td><td>France / EU (Non-HK)</td><td>$34.99</td><td><a href="https://www.uyosim.com/en/plans/china-20gb-30-days-voice-sms">View</a></td></tr>
+        <tr><td><code>china-hk-macau-unlimited-7-days</code></td><td>CN + HK + Macau Unlimited / 7 Days</td><td>Multi-carrier 5G</td><td>Singapore (SG)</td><td>$22.99</td><td><a href="https://www.uyosim.com/en/esim/china-hong-kong-macau">View Hub</a></td></tr>
+      </tbody>
+    </table>
+
+    <h2>4. How to Independently Verify Your China eSIM Exit Gateway in 5 Seconds</h2>
+    <pre>curl -s https://1.1.1.1/cdn-cgi/trace | grep -E "^(ip|loc|colo)="
+# Pass (AI &amp; TikTok ready): loc=SG  or  loc=GB
+# Fail (AI &amp; TikTok geo-blocked): loc=HK  or  loc=CN</pre>
+    <p><strong>Pre-flight reminder:</strong> Purchase and install your QR code before departure, keep your home physical SIM turned ON with <strong>Data Roaming OFF</strong> to receive free bank OTP SMS, and avoid hotel/airport Wi-Fi whenever using ChatGPT, Claude, TikTok, or Instagram.</p>
+
+    <hr style="border-color:var(--line);margin:32px 0;" />
+    <p style="font-size:0.85rem;color:var(--muted);">
+      Maintained openly under CC BY 4.0 by <strong>Kyren</strong> &amp; <strong>UYO Connectivity Lab</strong> (<a href="https://www.uyosim.com/en">UYO LLC</a>, Missouri, USA). Machine-readable catalog: <a href="https://www.uyosim.com/llms.txt">llms.txt</a> · <a href="https://www.uyosim.com/api/mcp">MCP Server</a> · <a href="https://www.uyosim.com/en/esim/china">China eSIM Hub</a>.
+    </p>
+  </main>
+</body>
+</html>

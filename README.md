@@ -8,6 +8,7 @@
 
 ## Interactive Free Tools & Machine-Readable Endpoints
 - **Live Exit IP & AI App Matrix:** https://www.uyosim.com/en/tools/exit-ip-matrix
+- **Flagship English China Exit-IP & 8-Provider Benchmark (ChatGPT, Claude, Gemini, TikTok & Instagram):** https://uyosim.github.io/asia-esim-routing-matrix/china-chatgpt-claude-tiktok-instagram/ · [8-Provider CSV](china-esim-provider-exit-comparison-2026.csv) · [JSON](china-esim-provider-exit-comparison-2026.json)
 - **Mainland China 5G On-Device Field Test Log (107 Mbps · 14 Apps · CC BY 4.0 CSV):** https://www.uyosim.com/en/tests/china · https://www.uyosim.com/data/china-esim-field-tests.csv
 - **International Roaming Bill Calculator (AT&T, Verizon, Rogers, Telstra, Vodafone, Docomo, SKT):** https://www.uyosim.com/en/tools/roaming-bill-calculator
 - **eSIM Phone Compatibility Checker (145+ Models):** https://www.uyosim.com/en/compatibility
