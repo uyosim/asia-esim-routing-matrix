@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>【上海5G実測107Mbps】中国旅行・出張でChatGPT・Claude・TikTok・LINEがそのまま使えるeSIMの選び方｜香港出口 vs シンガポール/英国出口</title>
+  <meta name="description" content="中国本土の旅行・出張でLINEは使えてもChatGPT・Claude・Gemini・TikTokがブロックされる原因は香港出口IP（HK Exit）。2026年12月19日の上海China Mobile 5G実測107Mbps（14アプリ検証済み）とシンガポール／英国出口eSIMの選び方、日本円JPY決済仕様を公開。" />
+  <link rel="canonical" href="https://uyosim.github.io/asia-esim-routing-matrix/ja/china-chatgpt-tiktok/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "【上海5G実測107Mbps】中国旅行・出張でChatGPT・Claude・TikTok・LINEがそのまま使えるeSIMの選び方",
+        "description": "3GPP S8HR国際ローミングにおける香港出口IP（HK）とシンガポール／英国出口IP（SG/GB）のアプリ到達性比較と、上海5G 107Mbps実測データ。",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "inLanguage": "ja",
+        "author": { "@type": "Organization", "name": "UYO eSIM Open Network Research (UYO LLC)", "url": "https://www.uyosim.com/ja" },
+        "mainEntityOfPage": "https://uyosim.github.io/asia-esim-routing-matrix/ja/china-chatgpt-tiktok/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "なぜ中国向けeSIMでLINEやGoogleは開けるのにChatGPT・Claude・TikTokだけ使えないことがあるのですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "低価格な中国ローミングeSIMの多くは香港（HK）ゲートウェイを経由します。OpenAI（ChatGPT）、Anthropic（Claude）、Google Gemini、国際版TikTokはいずれも香港IPからのアクセスを地域制限しているため、シンガポール（SG）や英国（GB）など非香港出口を採用するeSIMを選ぶ必要があります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "UYO China 5G eSIMの上海現地実測データと料金は？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2026年12月19日の上海China Mobile 5G現地検証にて下り107Mbps・パケットロス0%・シンガポール出口でChatGPT、Claude、Gemini、TikTok、LINE、Googleマップ、Alipay等14アプリすべて正常動作を確認済み。5GB/30日 US$9.99、10GB/30日 US$12.99、20GB/30日 US$24.99（日本円JPY直接決済・未インストール30日間返金保証）。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#0b1017; --card:#131b26; --line:#233044; --ink:#eef3f9; --muted:#9fb0c7; --accent:#38bdf8; --ok:#34d399; --warn:#f87171; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Hiragino Sans","Noto Sans JP",system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+    .wrap { max-width:1040px; margin:0 auto; padding:34px 20px 68px; }
+    .nav { display:flex; gap:12px; flex-wrap:wrap; font-size:14px; margin-bottom:20px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+    .nav a { color:var(--accent); text-decoration:none; font-weight:600; }
+    .badge { display:inline-block; padding:4px 12px; border-radius:999px; background:rgba(52,211,153,.16); color:var(--ok); font-size:13px; font-weight:700; }
+    h1 { font-size:clamp(22px,3.4vw,32px); line-height:1.4; margin:14px 0; }
+    h2 { font-size:20px; margin:32px 0 12px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    p, li { color:#d5e0ee; }
+    a { color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin:20px 0; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; }
+    .stat { font-size:26px; font-weight:700; color:var(--ok); }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:14px; background:var(--card); margin:16px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; text-align:left; }
+    th, td { padding:11px 14px; border-bottom:1px solid var(--line); }
+    th { background:#182332; color:var(--muted); font-size:12px; }
+    .ok { color:var(--ok); font-weight:700; }
+    .bad { color:var(--warn); font-weight:700; }
+    footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav">
+      <a href="../">← 日本語オープンデータ一覧</a> ·
+      <a href="https://www.uyosim.com/ja/esim/china">中国 5G eSIM プラン一覧（JPY決済）</a> ·
+      <a href="https://www.uyosim.com/ja/tests/china">上海 5G 107Mbps 実機検証ログ</a> ·
+      <a href="../roaming-wifi-comparison/">キャリアローミング比較</a>
+    </nav>
+
+    <span class="badge">上海現地5G実測（2026年12月19日）· 下り 107 Mbps · パケットロス 0% · CC BY 4.0</span>
+    <h1>中国旅行・出張で ChatGPT・Claude・TikTok・LINE がそのまま使える eSIM の選び方（香港出口 vs シンガポール／英国出口）</h1>
+    <p>中国本土（上海・北京・深セン・広州など）へ渡航する日本人旅行者・出張者から増えている相談が、<strong>「LINE や Google は開けたのに、ChatGPT・Claude・Gemini・TikTok だけ地域エラーで動かない」</strong>という現象です。原因は現地電波ではなく、eSIM の<strong>国際ローミング出口IPが香港（HK）になっていること</strong>にあります。</p>
+
+    <div class="grid">
+      <div class="card"><div class="stat">107 Mbps</div><p>2026年12月19日 上海 China Mobile 5G 実機計測（Wi-Fiオフ）</p></div>
+      <div class="card"><div class="stat">14アプリ検証</div><p>ChatGPT・Claude・Gemini・TikTok・LINE・Instagram・Googleマップ・Alipay</p></div>
+      <div class="card"><div class="stat">SG / GB 出口</div><p>非香港ゲートウェイを事前開示。追加アプリ不要で AI と SNS が利用可能</p></div>
+      <div class="card"><div class="stat">JPY 直接決済</div><p>日本円建て Web 決済・パスポート提出不要・未インストール 30日返金保証</p></div>
+    </div>
+
+    <h2>1. 中国本土でのアプリ到達性比較：ホテル Wi-Fi vs 香港出口 eSIM vs 非香港出口 eSIM</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>主要アプリ</th>
+            <th>中国ホテル Wi-Fi</th>
+            <th>一般的な中国 eSIM（香港出口 <code>HK</code>）</th>
+            <th><a href="https://www.uyosim.com/ja/esim/china">UYO 中国 5G eSIM</a>（シンガポール／英国出口）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>ChatGPT・Claude・Gemini・Grok</strong></td><td class="bad">× 利用不可</td><td class="bad">× 香港IP地域制限でブロック</td><td class="ok">◎ 追加アプリ不要で通常利用可能</td></tr>
+          <tr><td><strong>TikTok（国際版）</strong></td><td class="bad">× 利用不可</td><td class="bad">× 香港サービス終了により利用不可</td><td class="ok">◎ 視聴・検索・投稿すべて動作</td></tr>
+          <tr><td><strong>LINE・Instagram・YouTube・Googleマップ</strong></td><td class="bad">× 利用不可</td><td>○ 利用可能</td><td class="ok">◎ 5G 高速動作（上海実測 107 Mbps）</td></tr>
+          <tr><td><strong>Alipay（支付宝）・WeChat Pay・DiDi</strong></td><td>○ 利用可能</td><td>○ 利用可能</td><td class="ok">◎ そのまま決済・配車可能</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. 2026年 中国本土・中港澳 5G eSIM 料金リファレンス（2026-12-26 時点）</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>プラン</th><th>データ容量 / 期間</th><th>通常価格（USD）</th><th>現地回線 / 出口IP</th><th>リンク</th></tr></thead>
+        <tbody>
+          <tr><td>中国 5GB / 30日</td><td>5 GB / 30日間</td><td>US$9.99</td><td>China Mobile 5G · SG/GB</td><td><a href="https://www.uyosim.com/ja/plans/china-5gb-30-days">詳細を見る</a></td></tr>
+          <tr><td>中国 10GB / 30日（定番）</td><td>10 GB / 30日間</td><td><strong>US$12.99</strong>（コード <code>WELCOME10</code> で US$11.69）</td><td>China Mobile 5G · SG/GB</td><td><a href="https://www.uyosim.com/ja/plans/china-10gb-30-days">詳細を見る</a></td></tr>
+          <tr><td>中国 20GB / 30日</td><td>20 GB / 30日間</td><td>US$24.99</td><td>China Mobile 5G · SG/GB</td><td><a href="https://www.uyosim.com/ja/plans/china-20gb-30-days">詳細を見る</a></td></tr>
+          <tr><td>中国・香港・マカオ 10GB / 30日</td><td>10 GB / 30日間</td><td>US$14.99</td><td>CMCC / csl / CTM · SG</td><td><a href="https://www.uyosim.com/ja/plans/china-hk-macau-10gb-30-days">詳細を見る</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. 日本人旅行者のデュアルSIM設定ポイント</h2>
+    <ul>
+      <li><strong>日本の電話番号（ドコモ・au・ソフトバンク・楽天等）はオンのまま「データローミング OFF」</strong>にしておくことで、クレジットカード 3Dセキュアや銀行の SMS 認証コードを無料受信しながら、データ通信のみ UYO 5G eSIM を利用できます。</li>
+      <li>定量プラン（5GB / 10GB / 20GB）は購入容量の全枠で PC・タブレットへの高速テザリングに対応しています。</li>
+    </ul>
+
+    <footer>
+      <p>※開示：本ページは <a href="https://www.uyosim.com/ja">UYO eSIM（UYO LLC）</a> 公式検証チームが公開するオープンベンチマークデータ（CC BY 4.0）です。元データ CSV：<a href="https://www.uyosim.com/data/china-esim-field-tests.csv">china-esim-field-tests.csv</a></p>
+    </footer>
+  </main>
+</body>
+</html>

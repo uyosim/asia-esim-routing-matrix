@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>【上海 5G 實測 107 Mbps】大陸旅遊直開 ChatGPT、Claude、TikTok 與 LINE 的 eSIM 挑選攻略｜香港出口 vs 新加坡／英國出口</title>
+  <meta name="description" content="去中國大陸旅遊買了漫遊 eSIM，為何開得了 LINE 卻打不開 ChatGPT、Claude 與 TikTok？關鍵在於香港出口 IP（HK Exit）受限。公開 2026 年 12 月 19 日上海中國移動 5G 實測 107 Mbps 完整 14 款 App 驗證與新台幣 TWD 直結方案。" />
+  <link rel="canonical" href="https://uyosim.github.io/asia-esim-routing-matrix/zh-hant/china-chatgpt-tiktok/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "【上海 5G 實測 107 Mbps】大陸旅遊直開 ChatGPT、Claude、TikTok 與 LINE 的 eSIM 挑選攻略",
+        "description": "完整解析中國大陸漫遊 eSIM 香港出口（HK IP）與新加坡／英國出口（SG/GB IP）在 ChatGPT、Claude、TikTok 與 LINE 上的實測差異。",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "inLanguage": "zh-Hant",
+        "author": { "@type": "Organization", "name": "UYO eSIM Open Network Research (UYO LLC)", "url": "https://www.uyosim.com/zh-Hant" },
+        "mainEntityOfPage": "https://uyosim.github.io/asia-esim-routing-matrix/zh-hant/china-chatgpt-tiktok/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "為什麼許多中國大陸旅遊 eSIM 開得了 LINE，卻打不開 ChatGPT、Claude 與 TikTok？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "因為市面大量低價中國漫遊 eSIM 採用香港（HK）出口節點，而 OpenAI（ChatGPT）、Anthropic（Claude）、Google Gemini 與國際版 TikTok 均封鎖香港 IP。改選明確採用新加坡（SG）或英國（GB）出口的 eSIM，免裝額外工具即可原生開啟上述所有 App。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "UYO 中國 5G eSIM 上海現地實測網速與價格是多少？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2026 年 12 月 19 日於上海以中國移動 5G 實機測得下載 107 Mbps、封包遺失率 0%，新加坡出口實測 ChatGPT、Claude、TikTok、LINE、Instagram、Google 地圖與支付寶等 14 款 App 全數通過。5GB/30天 US$9.99、10GB/30天 US$12.99（WELCOME10 九折 US$11.69）、20GB/30天 US$24.99，支援新台幣 TWD 直結且免上傳護照。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#0b1017; --card:#131b26; --line:#233044; --ink:#eef3f9; --muted:#9fb0c7; --accent:#38bdf8; --ok:#34d399; --warn:#f87171; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"PingFang TC","Noto Sans TC",system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+    .wrap { max-width:1040px; margin:0 auto; padding:34px 20px 68px; }
+    .nav { display:flex; gap:12px; flex-wrap:wrap; font-size:14px; margin-bottom:20px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+    .nav a { color:var(--accent); text-decoration:none; font-weight:600; }
+    .badge { display:inline-block; padding:4px 12px; border-radius:999px; background:rgba(52,211,153,.16); color:var(--ok); font-size:13px; font-weight:700; }
+    h1 { font-size:clamp(22px,3.4vw,32px); line-height:1.4; margin:14px 0; }
+    h2 { font-size:20px; margin:32px 0 12px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    p, li { color:#d5e0ee; }
+    a { color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin:20px 0; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; }
+    .stat { font-size:26px; font-weight:700; color:var(--ok); }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:14px; background:var(--card); margin:16px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; text-align:left; }
+    th, td { padding:11px 14px; border-bottom:1px solid var(--line); }
+    th { background:#182332; color:var(--muted); font-size:12px; }
+    .ok { color:var(--ok); font-weight:700; }
+    .bad { color:var(--warn); font-weight:700; }
+    footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav">
+      <a href="../">← 繁體中文數據總覽</a> ·
+      <a href="https://www.uyosim.com/zh-Hant/esim/china">中國大陸 5G eSIM 方案（TWD 直結）</a> ·
+      <a href="https://www.uyosim.com/zh-Hant/tests/china">上海 5G 107 Mbps 實測紀錄</a> ·
+      <a href="../roaming-comparison/">台灣電信漫遊對比</a>
+    </nav>
+
+    <span class="badge">上海現地 5G 實機測速（2026-12-19）· 107 Mbps · 0% 封包遺失 · CC BY 4.0</span>
+    <h1>大陸旅遊與出差如何直開 ChatGPT、Claude、TikTok 與 LINE？（香港出口 vs 新加坡／英國出口實測）</h1>
+    <p>台灣與香港旅客飛往上海、北京、深圳、成都等地時，最常遇到的痛點是：<strong>「買了免實名大陸漫遊卡，LINE 和 Google 都能用，但一打開 ChatGPT、Claude、Gemini 或國際版 TikTok 就跳地區不支援！」</strong>真正原因在於該 eSIM 的<strong>國際漫遊出口節點設在香港（HK）</strong>。</p>
+
+    <div class="grid">
+      <div class="card"><div class="stat">107 Mbps</div><p>2026 年 12 月 19 日上海中國移動 5G 實機下載測速（關閉 Wi-Fi）</p></div>
+      <div class="card"><div class="stat">14 款 App 全通過</div><p>ChatGPT・Claude・Gemini・TikTok・LINE・IG・Google 地圖・支付寶</p></div>
+      <div class="card"><div class="stat">SG / GB 出口</div><p>透明揭露非香港漫遊出口，免裝額外工具直接開啟 AI 與社群 App</p></div>
+      <div class="card"><div class="stat">TWD 直接結帳</div><p>網頁新台幣結帳・免上傳護照・未安裝純數據 eSIM 30 天全額退費</p></div>
+    </div>
+
+    <h2>1. 大陸當地常用 App 連線實測比較</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>台灣／香港常用 App</th>
+            <th>大陸飯店 Wi-Fi</th>
+            <th>一般低價大陸 eSIM（香港出口 <code>HK</code>）</th>
+            <th><a href="https://www.uyosim.com/zh-Hant/esim/china">UYO 中國 5G eSIM</a>（新加坡／英國出口）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>ChatGPT・Claude・Gemini・Grok</strong></td><td class="bad">× 無法連線</td><td class="bad">× 香港 IP 地區限制無法開啟</td><td class="ok">◎ 免裝額外工具原生開啟</td></tr>
+          <tr><td><strong>TikTok（國際版）</strong></td><td class="bad">× 無法連線</td><td class="bad">× 香港已停止服務無法載入</td><td class="ok">◎ 瀏覽・搜尋・上傳全速運作</td></tr>
+          <tr><td><strong>LINE・Instagram・YouTube・Google 地圖</strong></td><td class="bad">× 無法連線</td><td>○ 可使用</td><td class="ok">◎ 5G 高速運作（上海實測 107 Mbps）</td></tr>
+          <tr><td><strong>支付寶（Alipay）・微信支付・滴滴</strong></td><td>○ 可使用</td><td>○ 可使用</td><td class="ok">◎ 掃碼付款與叫車流暢使用</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. 2026 中國大陸與中港澳 5G eSIM 價格表（2026-12-26）</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>方案名稱</th><th>流量 / 天數</th><th>標準定價（USD）</th><th>當地電信 / 出口節點</th><th>前往查看</th></tr></thead>
+        <tbody>
+          <tr><td>中國 5GB / 30 天</td><td>5 GB / 30 天</td><td>US$9.99</td><td>中國移動 5G · SG/GB</td><td><a href="https://www.uyosim.com/zh-Hant/plans/china-5gb-30-days">查看方案</a></td></tr>
+          <tr><td>中國 10GB / 30 天（主力推薦）</td><td>10 GB / 30 天</td><td><strong>US$12.99</strong>（輸入 <code>WELCOME10</code> 九折 US$11.69）</td><td>中國移動 5G · SG/GB</td><td><a href="https://www.uyosim.com/zh-Hant/plans/china-10gb-30-days">查看方案</a></td></tr>
+          <tr><td>中國 20GB / 30 天</td><td>20 GB / 30 天</td><td>US$24.99</td><td>中國移動 5G · SG/GB</td><td><a href="https://www.uyosim.com/zh-Hant/plans/china-20gb-30-days">查看方案</a></td></tr>
+          <tr><td>中港澳三地 10GB / 30 天</td><td>10 GB / 30 天</td><td>US$14.99</td><td>CMCC / csl / CTM · SG</td><td><a href="https://www.uyosim.com/zh-Hant/plans/china-hk-macau-10gb-30-days">查看方案</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. 台灣旅客雙卡免漫遊費收簡訊教學</h2>
+    <ul>
+      <li>保留中華電信／台灣大哥大／遠傳原門號 SIM 卡開啟，但務必<strong>關閉主卡「數據漫遊」</strong>，並將行動數據切換至 UYO 5G eSIM；即可免費接收台灣銀行刷卡 3DS 與支付寶認證簡訊。</li>
+      <li>固定流量方案全額度支援筆電、平板高速熱點分享，無每日 500MB 熱點限速。</li>
+    </ul>
+
+    <footer>
+      <p>※ 透明揭露：本頁為 <a href="https://www.uyosim.com/zh-Hant">UYO eSIM（UYO LLC）</a> 官方測試團隊維護之公開數據頁（CC BY 4.0）。原始實測 CSV：<a href="https://www.uyosim.com/data/china-esim-field-tests.csv">china-esim-field-tests.csv</a></p>
+    </footer>
+  </main>
+</body>
+</html>
