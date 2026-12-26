@@ -1,10 +1,10 @@
 # 海外旅行 5G eSIM 料金・出口IP・大手キャリアローミング比較オープンデータセット (2026–2027)
 
-**言語:** [English](README.md) · **日本語** · [한국어](README.ko.md)
+**言語:** [English](README.md) · **日本語** · [한국어](README.ko.md) · [ภาษาไทย](README.th.md) · [繁體中文](README.zh-Hant.md)
 
 > 米国法人 **UYO LLC** が運営する **[UYO eSIM 日本語公式サイト](https://www.uyosim.com/ja)** による公開ベンチマークデータ（CC BY 4.0）。
 > 日本人海外旅行者向けに、**韓国・台湾・タイ・ベトナム・中国本土・ハワイ/米国・ヨーロッパ35か国・英国**の現地5G通信網、データ通信出口IP（香港IP不使用による ChatGPT / Claude / Gemini / TikTok / LINE 利用可否）、大手キャリア日額海外ローミング（ドコモ・au・ソフトバンク）および一般的な日本語eSIMアプリとの客観料金比較を収録しています。
-> 最終同期日: **2026-12-25**（世界106の国と地域・全1,101プラン：データ専用1,088種＋パスポート提出不要の現地電話番号・音声通話/SMS付き13種・日本円 `JPY` を含む16通貨ネイティブ直接決済）。
+> 最終同期日: **2026-12-26**（世界106の国と地域・全1,101プラン：データ専用1,088種＋パスポート提出不要の現地電話番号・音声通話/SMS付き13種・日本円 `JPY` を含む16通貨ネイティブ直接決済）。
 
 ---
 
@@ -27,15 +27,15 @@
 | :--- | ---: | ---: | :--- | :--- | :--- | :--- | :--- |
 | **韓国（ソウル・釜山・済州）** | US$2.99 | **US$11.99**（約1,850円） | 約4,900〜14,900円 | 約3,800〜4,500円 | SK Telecom / KT / LG U+ | SG | [韓国eSIM](https://www.uyosim.com/ja/esim/south-korea) |
 | **台湾（台北・九份・高雄）** | US$3.99 | **US$12.49**（日本円直決済） | 約4,900〜14,900円 | 約3,500〜4,300円 | Taiwan Mobile（空港実名登録待ち不要） | SG | [台湾eSIM](https://www.uyosim.com/ja/esim/taiwan) |
-| **タイ（バンコク・プーケット）** | US$2.99 | **US$9.49**（日本円直決済） | 約4,900〜14,900円 | 約3,200〜4,200円 | AIS / DTAC / TrueMove H | SG / ID / GB | [タイeSIM](https://www.uyosim.com/ja/esim/thailand) |
-| **ベトナム（ダナン・ホーチミン）** | US$3.99 | **US$9.99**（日本円直決済） | 約4,900〜14,900円 | 約3,500〜4,500円 | Viettel / Vinaphone / MobiFone | SG / GB | [ベトナムeSIM](https://www.uyosim.com/ja/esim/vietnam) |
+| **タイ（バンコク・プーケット）** | US$2.99 | **US$10.49**（日本円直決済） | 約4,900〜14,900円 | 約3,200〜4,200円 | AIS / DTAC / TrueMove H | SG / ID / GB | [タイeSIM](https://www.uyosim.com/ja/esim/thailand) |
+| **ベトナム（ダナン・ホーチミン）** | US$3.99 | **US$10.49**（日本円直決済） | 約4,900〜14,900円 | 約3,500〜4,500円 | Wintel / Viettel / Vinaphone | SG / GB | [ベトナムeSIM](https://www.uyosim.com/ja/esim/vietnam) |
 | **香港・マカオ周遊（実名登録不要）** | US$2.99 | **US$11.99〜14.99**（日本円直決済） | 約4,900〜14,900円 | 約3,800〜5,200円 | CSL / 3HK / CTM（パスポート提出不要） | **SG（香港内ChatGPT対応）** | [香港eSIM](https://www.uyosim.com/ja/esim/hong-kong) · [中港澳周遊](https://www.uyosim.com/ja/esim/china-hong-kong-macau) |
-| **中国本土（上海・北京・広州）** | US$2.99 | **US$11.99**（日本円直決済） | 約4,900〜14,900円 | 約4,200〜5,500円（香港IPはAI制限あり） | China Mobile / Unicom / Telecom | **SG / GB（香港IP不使用）** | [中国eSIM](https://www.uyosim.com/ja/esim/china) |
+| **中国本土（上海・北京・広州）** | US$2.99 | **US$12.99**（日本円直決済） | 約4,900〜14,900円 | 約4,200〜5,500円（香港IPはAI制限あり） | China Mobile / Unicom / Telecom | **SG / GB（香港IP不使用）** | [中国eSIM](https://www.uyosim.com/ja/esim/china) |
 | **ハワイ・アメリカ本土** | US$3.99 | **US$13.99**（日本円直決済） | 約6,860〜14,900円 | 約4,800〜6,200円 | Verizon / AT&T（`+1`番号プラン有） | US | [アメリカeSIM](https://www.uyosim.com/ja/esim/usa) |
 | **ヨーロッパ35か国周遊** | US$3.99 | **US$13.99**（日本円直決済） | 約6,860〜14,900円 | 約5,200〜6,800円 | Vodafone / Orange / EE / A1（`+33`番号有） | FR / GB / NL | [欧州周遊eSIM](https://www.uyosim.com/ja/esim/europe) |
 | **イギリス（ロンドン・英国）** | US$3.49 | **US$10.99**（日本円直決済） | 約6,860〜14,900円 | 約3,900〜4,800円 | EE / Vodafone / Three（現地`+44`番号有） | GB / NL | [英国eSIM](https://www.uyosim.com/ja/esim/uk) |
-| **インドネシア（バリ島 IMEI免除）** | US$2.99 | **US$13.49**（日本円直決済） | 約4,900〜14,900円 | 約4,200〜5,200円 | Telkomsel（空港IMEI登録待ち不要） | SG / GB | [バリ島eSIM](https://www.uyosim.com/ja/esim/indonesia) |
-| **シンガポール（無料SGAC対象）** | US$2.99 | **US$10.99**（日本円直決済） | 約4,900〜14,900円 | 約3,500〜4,300円 | StarHub / Singtel | SG | [シンガポールeSIM](https://www.uyosim.com/ja/esim/singapore) |
+| **インドネシア（バリ島 IMEI免除）** | US$2.99 | **US$13.99**（日本円直決済） | 約4,900〜14,900円 | 約4,200〜5,200円 | Telkomsel（空港IMEI登録待ち不要） | SG / GB | [バリ島eSIM](https://www.uyosim.com/ja/esim/indonesia) |
+| **シンガポール（無料SGAC対象）** | US$2.99 | **US$13.49**（日本円直決済） | 約4,900〜14,900円 | 約3,500〜4,300円 | StarHub / Singtel | SG | [シンガポールeSIM](https://www.uyosim.com/ja/esim/singapore) |
 
 *(※日本円換算額は為替レートにより変動します。決済画面ではリアルタイムの日本円 JPY 確定額が表示され、UYO側の追加税・手数料は0円です。すでに ahamo 15日以内・楽天モバイル海外月2GB無料枠内で収まる短期旅行では追加0円のキャリアローミングも有効な選択肢です。)*
 
