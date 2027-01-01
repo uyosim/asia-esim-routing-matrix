@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2026–2027 Long-Term &amp; 365-Day Reloadable Travel eSIM Benchmark (Zero Auto-Renew, Non-HK Exit)</title>
+  <meta name="description" content="Open CC BY 4.0 benchmark dataset of 16 reloadable 90-, 180-, and 365-day travel eSIM plans (Asia 30-country 365d from $10.99, Global 97-country 365d from $35.99, 50-100 GB 180d passes) compared against Airalo, Holafly Plans, Saily, Roamless, Eskimo &amp; 3HK DIY." />
+  <link rel="canonical" href="https://uyosim.github.io/asia-esim-routing-matrix/long-term-365-day-esim/" />
+  <style>
+    :root { --bg:#0b1017; --card:#131b26; --line:#233044; --ink:#eef3f9; --muted:#9fb0c7; --accent:#38bdf8; --ok:#34d399; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+    .wrap { max-width:1080px; margin:0 auto; padding:32px 20px 64px; }
+    .nav { display:flex; gap:12px; flex-wrap:wrap; font-size:14px; margin-bottom:20px; padding-bottom:14px; border-bottom:1px solid var(--line); }
+    .nav a { color:var(--accent); text-decoration:none; font-weight:600; }
+    .badge { display:inline-block; padding:4px 10px; border-radius:999px; background:rgba(56,189,248,.14); color:var(--accent); font-size:12px; font-weight:600; }
+    h1 { font-size:clamp(24px,4vw,36px); line-height:1.2; margin:12px 0; }
+    h2 { font-size:21px; margin:34px 0 12px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    p, li { color:#d5e0ee; }
+    a { color:var(--accent); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin:20px 0; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; }
+    .stat { font-size:24px; font-weight:700; color:var(--ok); }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:14px; background:var(--card); margin:16px 0; }
+    table { width:100%; border-collapse:collapse; font-size:13.5px; text-align:left; }
+    th, td { padding:10px 13px; border-bottom:1px solid var(--line); }
+    th { background:#182332; color:var(--muted); font-size:12px; text-transform:uppercase; }
+    tr:last-child td { border-bottom:none; }
+    footer { margin-top:44px; padding-top:20px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "2026–2027 Long-Term & 365-Day Reloadable Travel eSIM Benchmark Dataset",
+    "description": "Machine-readable CC BY 4.0 dataset comparing 16 reloadable 90-, 180-, and 365-day travel eSIM plans (UK/SG/NL/US non-HK exits, zero auto-renew) against Airalo, Holafly Plans, Saily, Roamless, Eskimo, and 3HK DIY.",
+    "url": "https://uyosim.github.io/asia-esim-routing-matrix/long-term-365-day-esim/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "dateModified": "2026-12-31",
+    "creator": { "@type": "Organization", "name": "UYO eSIM (UYO LLC)", "url": "https://www.uyosim.com/en" },
+    "distribution": [
+      { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://uyosim.github.io/asia-esim-routing-matrix/long-term-365-day-esim-plans-2026.csv" },
+      { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://uyosim.github.io/asia-esim-routing-matrix/long-term-365-day-esim-provider-comparison-2026.csv" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav">
+      <a href="../">← All Benchmarks</a> ·
+      <a href="https://www.uyosim.com/en/esim/long-term">Live 9-Locale Long-Term Hub</a> ·
+      <a href="https://www.uyosim.com/en/compare/uyo-vs-saily-roamless-eskimo-long-term">Full 6-Provider Comparison</a> ·
+      <a href="../long-term-365-day-esim-plans-2026.csv">Download 16-Plan CSV</a>
+    </nav>
+
+    <span class="badge">CC BY 4.0 Open Dataset · Updated 2026-12-31</span>
+    <h1>Long-Term &amp; 365-Day Reloadable Travel eSIM Benchmark (2026–2027)</h1>
+    <p>Most mainstream travel eSIM providers sell 7- to 30-day profiles or recurring monthly subscriptions ($45–$65/mo), while traditional Hong Kong 365-day roaming cards (e.g., 3HK DIY) terminate traffic on Hong Kong exit IPs that block ChatGPT, Claude, Google Gemini, and international TikTok. This open dataset documents all <strong>16 live reloadable 90-, 180-, and 365-day unthrottled 5G plans</strong> from <a href="https://www.uyosim.com/en/esim/long-term">UYO eSIM</a> (UYO LLC) with verified non-HK overseas exit routing and strictly zero auto-renew.</p>
+
+    <section class="grid">
+      <div class="card"><div class="stat">US$10.99 / yr</div><div>Asia 30-Country 3 GB / 365 days ($0.03/day); 10 GB / 365d is $24.99 ($0.07/day)</div></div>
+      <div class="card"><div class="stat">9x Same-ICCID</div><div>1-click browser top-up onto the exact same eSIM before expiry — no reinstall, no app</div></div>
+      <div class="card"><div class="stat">0 Auto-Renew</div><div>Strictly one-time prepaid with expiry reminder email and 30-day unused cash refund</div></div>
+      <div class="card"><div class="stat">UK / SG / EU / US</div><div>Zero Hong Kong or Mainland China exit IPs — ChatGPT, Claude, TikTok &amp; Google ready</div></div>
+    </section>
+
+    <h2>1. Complete 16-Plan Live Long-Term Catalog (90 / 180 / 365 Days)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Plan</th><th>Countries</th><th>5G Data</th><th>Validity</th><th>Exit IP</th><th>USD</th><th>Per Day</th><th>Same-eSIM Top-Up</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="https://www.uyosim.com/en/plans/asia-3gb-365-days">Asia Multi-Country 3 GB / 365d</a></td><td>30</td><td>3 GB (5G)</td><td>365d</td><td><code>GB</code></td><td><strong>$10.99</strong></td><td>$0.03/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/asia-5gb-365-days">Asia Multi-Country 5 GB / 365d</a></td><td>30</td><td>5 GB (5G)</td><td>365d</td><td><code>GB</code></td><td><strong>$15.99</strong></td><td>$0.04/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/asia-10gb-365-days">Asia Multi-Country 10 GB / 365d</a></td><td>30</td><td>10 GB (5G)</td><td>365d</td><td><code>GB</code></td><td><strong>$24.99</strong></td><td>$0.07/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/global-5gb-365-days">Global 5 GB / 365d</a></td><td>97</td><td>5 GB (5G)</td><td>365d</td><td><code>GB</code></td><td><strong>$35.99</strong></td><td>$0.10/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/asia-20gb-365-days">Asia Multi-Country 20 GB / 365d</a></td><td>30</td><td>20 GB (5G)</td><td>365d</td><td><code>GB</code></td><td><strong>$39.99</strong></td><td>$0.11/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/asia-30gb-365-days">Asia Multi-Country 30 GB / 365d</a></td><td>30</td><td>30 GB (5G)</td><td>365d</td><td><code>GB</code></td><td><strong>$56.99</strong></td><td>$0.16/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/global-10gb-365-days">Global 10 GB / 365d</a></td><td>97</td><td>10 GB (5G)</td><td>365d</td><td><code>GB</code></td><td><strong>$59.99</strong></td><td>$0.16/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/turkey-50gb-180-days">Turkey 50 GB / 180d</a></td><td>1</td><td>50 GB (5G)</td><td>180d</td><td><code>FR / NL</code></td><td><strong>$38.99</strong></td><td>$0.22/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/uk-50gb-180-days">United Kingdom 50 GB / 180d</a></td><td>1</td><td>50 GB (5G)</td><td>180d</td><td><code>FR / GB / NL</code></td><td><strong>$50.99</strong></td><td>$0.28/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/hong-kong-50gb-180-days">Hong Kong 50 GB / 180d</a></td><td>1</td><td>50 GB (5G)</td><td>180d</td><td><code>SG</code></td><td><strong>$52.99</strong></td><td>$0.29/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/australia-50gb-180-days">Australia 50 GB / 180d</a></td><td>1</td><td>50 GB (5G)</td><td>180d</td><td><code>SG</code></td><td><strong>$54.99</strong></td><td>$0.31/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/usa-50gb-180-days">United States 50 GB / 180d</a></td><td>1</td><td>50 GB (5G)</td><td>180d</td><td><code>US</code></td><td><strong>$62.99</strong></td><td>$0.35/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/china-hk-macau-50gb-180-days">China, Hong Kong & Macau 50 GB / 180d</a></td><td>3</td><td>50 GB (5G)</td><td>180d</td><td><code>SG</code></td><td><strong>$66.99</strong></td><td>$0.37/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/europe-100gb-180-days">Europe 100 GB / 180d</a></td><td>31</td><td>100 GB (5G)</td><td>180d</td><td><code>FR / GB / NL</code></td><td><strong>$119.99</strong></td><td>$0.67/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/usa-20gb-90-days">United States 20 GB / 90d</a></td><td>1</td><td>20 GB (5G)</td><td>90d</td><td><code>US</code></td><td><strong>$27.99</strong></td><td>$0.31/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+          <tr><td><a href="https://www.uyosim.com/en/plans/europe-50gb-90-days">Europe 50 GB / 90d</a></td><td>33</td><td>50 GB (5G)</td><td>90d</td><td><code>NL</code></td><td><strong>$59.99</strong></td><td>$0.67/day</td><td>Yes (9x, 0 auto-renew)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Machine-readable exports: <a href="../long-term-365-day-esim-plans-2026.csv">CSV</a> · <a href="../long-term-365-day-esim-plans-2026.json">JSON</a> · <a href="https://www.uyosim.com/api/mcp">Live MCP Endpoint</a></p>
+
+    <h2>2. Objective 6-Provider Long-Term Matrix</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Provider</th><th>365-Day / Multi-Trip Lineup</th><th>App Needed?</th><th>Auto-Renew?</th><th>Non-HK Exit (AI in China)</th><th>Same-eSIM Top-Up</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>UYO eSIM</strong></td><td>Asia 30-country 3 GB/365d $10.99; 10 GB/365d $24.99; 20 GB/365d $39.99; Global 97-country 5 GB/365d $35.99</td><td>No (Web)</td><td>No</td><td>Yes - UK (GB) on 365d passes; Singapore (SG) on Greater China / HK 180d (zero HK/CN exits)</td><td>Yes - 1-click browser top-up onto same ICCID (up to 9 reloads before expiry, no reinstall)</td></tr>
+          <tr><td><strong>Airalo</strong></td><td>Primarily 7-30d plans; Discover Global 365d 20 GB (~$66-$89)</td><td>Yes</td><td>No</td><td>Not disclosed prior to checkout</td><td>Via app account</td></tr>
+          <tr><td><strong>Holafly Plans</strong></td><td>Monthly recurring subscription (~$45-$65/mo; ~$540-$780/yr)</td><td>Yes</td><td>Yes (Monthly)</td><td>Not disclosed per SKU</td><td>Recurring monthly billing</td></tr>
+          <tr><td><strong>Saily</strong></td><td>Global 365d 20 GB (~$66.99); no low-entry Asia 365d tier</td><td>Yes</td><td>No</td><td>Not disclosed prior to checkout</td><td>Via app account</td></tr>
+          <tr><td><strong>Roamless / Eskimo</strong></td><td>PAYG wallet balance (Roamless) or 1-2yr rollover (Eskimo); ~$2.45-$6.00/GB</td><td>Yes</td><td>No</td><td>Not disclosed per SKU</td><td>App wallet load</td></tr>
+          <tr><td><strong>3HK DIY (365-Day)</strong></td><td>Hong Kong carrier 365-day roaming packs</td><td>Yes</td><td>No</td><td>Routes via Hong Kong exit IP (restricts ChatGPT, Claude, Gemini & international TikTok)</td><td>Carrier portal renewal</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. Deep-Dive Guides &amp; Verification Links</h2>
+    <ul>
+      <li><a href="https://www.uyosim.com/en/esim/long-term">UYO 9-Language Long-Term &amp; 365-Day eSIM Hub</a></li>
+      <li><a href="https://www.uyosim.com/en/guides/365-day-renewable-esim-multi-trip-digital-nomads-guide">365-Day Renewable eSIM Guide for Multi-Trip Travel (3-Trip Cost Math)</a></li>
+      <li><a href="https://www.uyosim.com/en/guides/asia-365-day-esim-china-japan-korea-non-hk-exit">Asia 365-Day eSIM for China, Japan &amp; Korea: UK &amp; Singapore Exits vs 3HK DIY</a></li>
+      <li><a href="https://www.uyosim.com/en/guides/how-to-top-up-renew-travel-esim-without-reinstalling">How to Top Up &amp; Renew a Travel eSIM Without Reinstalling (3-Step Browser Flow)</a></li>
+      <li><a href="https://www.uyosim.com/en/guides/90-day-180-day-esim-europe-usa-uk-australia-study-abroad">90-Day &amp; 180-Day 50–100 GB eSIM Guide for Europe, USA, UK, Australia &amp; Study Abroad</a></li>
+      <li><a href="https://www.uyosim.com/en/compare/uyo-vs-saily-roamless-eskimo-long-term">UYO vs Saily, Roamless &amp; Eskimo: Full 365-Day &amp; PAYG Comparison</a></li>
+    </ul>
+
+    <footer>Maintained by Kyren Chen · UYO LLC (Missouri, USA) · Licensed under CC BY 4.0 · Source: <a href="https://www.uyosim.com/en/esim/long-term">uyosim.com/en/esim/long-term</a></footer>
+  </main>
+</body>
+</html>

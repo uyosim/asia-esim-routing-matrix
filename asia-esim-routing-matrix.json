@@ -1,0 +1,1292 @@
+{
+  "updated": "2026-12-30",
+  "total_plans": 2388,
+  "data_only_plans": 2375,
+  "voice_sms_plans": 13,
+  "total_hubs": 62,
+  "total_countries": 136,
+  "source": "https://www.uyosim.com/en/tools/exit-ip-matrix",
+  "pricing_url": "https://www.uyosim.com/en/pricing",
+  "destinations": [
+    {
+      "slug": "china",
+      "destination": "China",
+      "active_plans": 22,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 14.99,
+      "local_operators": [
+        "China Unicom",
+        "China Telecom"
+      ],
+      "verified_exit_ips": [
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/china",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "japan",
+      "destination": "Japan",
+      "active_plans": 39,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 10.99,
+      "local_operators": [
+        "NTT docomo",
+        "KDDI/au",
+        "SoftBank",
+        "NTT Docomo",
+        "IIJ"
+      ],
+      "verified_exit_ips": [
+        "JP",
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/japan",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "thailand",
+      "destination": "Thailand",
+      "active_plans": 37,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 9.49,
+      "local_operators": [
+        "AIS",
+        "DTAC",
+        "TrueMove H",
+        "Truemove H"
+      ],
+      "verified_exit_ips": [
+        "ID",
+        "SG",
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/thailand",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "south-korea",
+      "destination": "South Korea",
+      "active_plans": 16,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "SKTelecom",
+        "LG Uplus"
+      ],
+      "verified_exit_ips": [
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/south-korea",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "singapore",
+      "destination": "Singapore",
+      "active_plans": 15,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 13.49,
+      "local_operators": [
+        "Starhub"
+      ],
+      "verified_exit_ips": [
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/singapore",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "taiwan",
+      "destination": "Taiwan",
+      "active_plans": 30,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 12.49,
+      "local_operators": [
+        "Taiwan Mobile"
+      ],
+      "verified_exit_ips": [
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/taiwan",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "hong-kong",
+      "destination": "Hong Kong",
+      "active_plans": 24,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "CSL",
+        "SmarTone",
+        "csl"
+      ],
+      "verified_exit_ips": [
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/hong-kong",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "vietnam",
+      "destination": "Vietnam",
+      "active_plans": 24,
+      "starting_price_usd": 4.99,
+      "ten_gb_min_usd": 7.99,
+      "local_operators": [
+        "Wintel (Reddi)"
+      ],
+      "verified_exit_ips": [
+        "SG",
+        "VN"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/vietnam",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "philippines",
+      "destination": "Philippines",
+      "active_plans": 24,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 10.99,
+      "local_operators": [
+        "Globe",
+        "SMART"
+      ],
+      "verified_exit_ips": [
+        "GB",
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/philippines",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "malaysia",
+      "destination": "Malaysia",
+      "active_plans": 40,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 6.99,
+      "local_operators": [
+        "U Mobile",
+        "Maxis",
+        "CelcomDigi"
+      ],
+      "verified_exit_ips": [
+        "MY",
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/malaysia",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "asia",
+      "destination": "Asia Multi-Country",
+      "active_plans": 36,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 20.49,
+      "local_operators": [],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/asia",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "indonesia",
+      "destination": "Indonesia (Bali)",
+      "active_plans": 40,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 13.49,
+      "local_operators": [
+        "Telkomsel",
+        "XL",
+        "Indosat",
+        "XL Axiata",
+        "Smartfren"
+      ],
+      "verified_exit_ips": [
+        "GB",
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/indonesia",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "macau",
+      "destination": "Macau",
+      "active_plans": 31,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "CTM"
+      ],
+      "verified_exit_ips": [
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/macau",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "east-asia",
+      "destination": "East Asia (China, Japan & South Korea)",
+      "active_plans": 31,
+      "starting_price_usd": 4.99,
+      "ten_gb_min_usd": 21.49,
+      "local_operators": [],
+      "verified_exit_ips": [
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/east-asia",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "china-hong-kong-macau",
+      "destination": "China, Hong Kong & Macau",
+      "active_plans": 32,
+      "starting_price_usd": 4.49,
+      "ten_gb_min_usd": 15.99,
+      "local_operators": [
+        "China Unicom",
+        "China Telecom",
+        "csl",
+        "SmarTone",
+        "CTM"
+      ],
+      "verified_exit_ips": [
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/china-hong-kong-macau",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "uk",
+      "destination": "United Kingdom",
+      "active_plans": 54,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 9.99,
+      "local_operators": [
+        "EE",
+        "O2",
+        "Vodafone UK",
+        "Three"
+      ],
+      "verified_exit_ips": [
+        "GB",
+        "FR",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/uk",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "europe",
+      "destination": "Europe",
+      "active_plans": 55,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 9.99,
+      "local_operators": [
+        "Vodafone",
+        "Orange",
+        "O2",
+        "SFR",
+        "Three",
+        "Telekom",
+        "EE",
+        "Bouygues",
+        "A1",
+        "Proximus"
+      ],
+      "verified_exit_ips": [
+        "BE",
+        "GB",
+        "FR",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/europe",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "usa",
+      "destination": "United States",
+      "active_plans": 51,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "Verizon",
+        "AT&T",
+        "T-Mobile"
+      ],
+      "verified_exit_ips": [
+        "NL",
+        "US",
+        "GB",
+        "BE"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/usa",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "global",
+      "destination": "Global",
+      "active_plans": 5,
+      "starting_price_usd": 34.49,
+      "ten_gb_min_usd": 58.49,
+      "local_operators": [
+        "Vodafone",
+        "Orange",
+        "AT&T",
+        "NTT Docomo",
+        "Optus"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/global",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "turkey",
+      "destination": "Turkey",
+      "active_plans": 41,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 10.99,
+      "local_operators": [
+        "Vodafone",
+        "Avea/Türk Telekom",
+        "AVEA(Turk Telecom)",
+        "Turkcell"
+      ],
+      "verified_exit_ips": [
+        "FR",
+        "NL",
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/turkey",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "uae",
+      "destination": "United Arab Emirates (Dubai)",
+      "active_plans": 39,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 21.99,
+      "local_operators": [
+        "DU",
+        "Etisalat",
+        "Du"
+      ],
+      "verified_exit_ips": [
+        "GB",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/uae",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "saudi-arabia",
+      "destination": "Saudi Arabia",
+      "active_plans": 39,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 23.99,
+      "local_operators": [
+        "STC",
+        "Mobily"
+      ],
+      "verified_exit_ips": [
+        "BE",
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/saudi-arabia",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "qatar",
+      "destination": "Qatar",
+      "active_plans": 35,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 23.99,
+      "local_operators": [
+        "ooredoo",
+        "Ooredoo",
+        "Vodafone"
+      ],
+      "verified_exit_ips": [
+        "GB",
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/qatar",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "middle-east",
+      "destination": "Middle East & Gulf Regional",
+      "active_plans": 34,
+      "starting_price_usd": 5.99,
+      "ten_gb_min_usd": 30.99,
+      "local_operators": [],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/middle-east",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "cambodia",
+      "destination": "Cambodia",
+      "active_plans": 43,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 18.99,
+      "local_operators": [
+        "Metfone",
+        "Cellcard"
+      ],
+      "verified_exit_ips": [
+        "GB",
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/cambodia",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "sri-lanka",
+      "destination": "Sri Lanka",
+      "active_plans": 35,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 13.99,
+      "local_operators": [
+        "Mobitel"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/sri-lanka",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "india",
+      "destination": "India",
+      "active_plans": 43,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 21.99,
+      "local_operators": [
+        "AirTel",
+        "Bharti Airtel",
+        "Vodafone Idea",
+        "Jio"
+      ],
+      "verified_exit_ips": [
+        "GB",
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/india",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "kazakhstan",
+      "destination": "Kazakhstan",
+      "active_plans": 34,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 13.99,
+      "local_operators": [
+        "Beeline",
+        "Kar-Tel (Beeline)"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/kazakhstan",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "uzbekistan",
+      "destination": "Uzbekistan",
+      "active_plans": 39,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 13.99,
+      "local_operators": [
+        "Beeline",
+        "Unitel"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/uzbekistan",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "georgia",
+      "destination": "Georgia",
+      "active_plans": 19,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 15.99,
+      "local_operators": [
+        "Magti",
+        "Beeline",
+        "Geocell(Silknet)"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/georgia",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "laos",
+      "destination": "Laos",
+      "active_plans": 37,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 21.99,
+      "local_operators": [
+        "Lao Telecom",
+        "ETL"
+      ],
+      "verified_exit_ips": [
+        "NL",
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/laos",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "nepal",
+      "destination": "Nepal",
+      "active_plans": 21,
+      "starting_price_usd": 4.99,
+      "ten_gb_min_usd": 27.99,
+      "local_operators": [
+        "Ncell",
+        "NT Mobile"
+      ],
+      "verified_exit_ips": [
+        "GB",
+        "SG"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/nepal",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "australia",
+      "destination": "Australia",
+      "active_plans": 18,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 10.99,
+      "local_operators": [
+        "Optus",
+        "Telstra",
+        "Vodafone"
+      ],
+      "verified_exit_ips": [
+        "SG",
+        "AU"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/australia",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "new-zealand",
+      "destination": "New Zealand",
+      "active_plans": 24,
+      "starting_price_usd": 2.99,
+      "ten_gb_min_usd": 10.99,
+      "local_operators": [
+        "One NZ",
+        "Vodafone (One NZ)"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/new-zealand",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "canada",
+      "destination": "Canada",
+      "active_plans": 27,
+      "starting_price_usd": 4.99,
+      "ten_gb_min_usd": 24.99,
+      "local_operators": [
+        "Bell Mobility",
+        "SaskTel",
+        "Telus Mobility",
+        "Rogers Wireless",
+        "Telus",
+        "Bell",
+        "Rogers"
+      ],
+      "verified_exit_ips": [
+        "NL",
+        "US",
+        "CA"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/canada",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "france",
+      "destination": "France",
+      "active_plans": 50,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "Bouygues Telecom",
+        "Free Mobile",
+        "SFR"
+      ],
+      "verified_exit_ips": [
+        "BE",
+        "GB",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/france",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "italy",
+      "destination": "Italy",
+      "active_plans": 50,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 11.49,
+      "local_operators": [
+        "TIM",
+        "Iliad",
+        "WindTre"
+      ],
+      "verified_exit_ips": [
+        "FR",
+        "GB",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/italy",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "spain",
+      "destination": "Spain",
+      "active_plans": 50,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 9.49,
+      "local_operators": [
+        "Orange",
+        "Movistar",
+        "Vodafone"
+      ],
+      "verified_exit_ips": [
+        "FR",
+        "GB",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/spain",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "germany",
+      "destination": "Germany",
+      "active_plans": 50,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 11.49,
+      "local_operators": [
+        "O2",
+        "Vodafone"
+      ],
+      "verified_exit_ips": [
+        "FR",
+        "GB",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/germany",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "switzerland",
+      "destination": "Switzerland",
+      "active_plans": 50,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 11.49,
+      "local_operators": [
+        "Sunrise",
+        "Salt",
+        "Swisscom"
+      ],
+      "verified_exit_ips": [
+        "FR",
+        "GB",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/switzerland",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "greece",
+      "destination": "Greece",
+      "active_plans": 50,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 11.49,
+      "local_operators": [
+        "Nova",
+        "Vodafone"
+      ],
+      "verified_exit_ips": [
+        "FR",
+        "GB",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/greece",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "portugal",
+      "destination": "Portugal",
+      "active_plans": 50,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 11.49,
+      "local_operators": [
+        "Vodafone",
+        "NOS"
+      ],
+      "verified_exit_ips": [
+        "FR",
+        "GB",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/portugal",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "netherlands",
+      "destination": "Netherlands",
+      "active_plans": 50,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 11.49,
+      "local_operators": [
+        "KPN",
+        "Vodafone"
+      ],
+      "verified_exit_ips": [
+        "FR",
+        "GB",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/netherlands",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "iceland",
+      "destination": "Iceland",
+      "active_plans": 50,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 9.49,
+      "local_operators": [
+        "Nova",
+        "Síminn"
+      ],
+      "verified_exit_ips": [
+        "FR",
+        "GB",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/iceland",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "mexico",
+      "destination": "Mexico",
+      "active_plans": 50,
+      "starting_price_usd": 5.49,
+      "ten_gb_min_usd": 17.99,
+      "local_operators": [
+        "Movistar",
+        "Telcel",
+        "Altán"
+      ],
+      "verified_exit_ips": [
+        "BE",
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/mexico",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "egypt",
+      "destination": "Egypt",
+      "active_plans": 50,
+      "starting_price_usd": 4.49,
+      "ten_gb_min_usd": 16.99,
+      "local_operators": [
+        "Orange",
+        "Vodafone",
+        "Etisalat"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/egypt",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "morocco",
+      "destination": "Morocco",
+      "active_plans": 33,
+      "starting_price_usd": 4.99,
+      "ten_gb_min_usd": 19.99,
+      "local_operators": [
+        "Orange Morocco",
+        "Maroc Telecom",
+        "Inwi"
+      ],
+      "verified_exit_ips": [
+        "BE",
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/morocco",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "south-africa",
+      "destination": "South Africa",
+      "active_plans": 41,
+      "starting_price_usd": 4.99,
+      "ten_gb_min_usd": 22.99,
+      "local_operators": [
+        "Vodacom",
+        "Cell C",
+        "Telkom"
+      ],
+      "verified_exit_ips": [
+        "DE",
+        "FR",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/south-africa",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "kenya",
+      "destination": "Kenya",
+      "active_plans": 41,
+      "starting_price_usd": 5.99,
+      "ten_gb_min_usd": 51.49,
+      "local_operators": [
+        "Safaricom",
+        "Airtel"
+      ],
+      "verified_exit_ips": [
+        "IL",
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/kenya",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "tanzania",
+      "destination": "Tanzania",
+      "active_plans": 41,
+      "starting_price_usd": 7.99,
+      "ten_gb_min_usd": 53.99,
+      "local_operators": [
+        "Tigo",
+        "Airtel"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/tanzania",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "mauritius",
+      "destination": "Mauritius",
+      "active_plans": 41,
+      "starting_price_usd": 5.99,
+      "ten_gb_min_usd": 53.99,
+      "local_operators": [
+        "Emtel",
+        "my.t"
+      ],
+      "verified_exit_ips": [
+        "SG",
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/mauritius",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "tunisia",
+      "destination": "Tunisia",
+      "active_plans": 50,
+      "starting_price_usd": 4.49,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "Ooredoo",
+        "Tunisie Telecom"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/tunisia",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "africa",
+      "destination": "Africa (23–30 Countries)",
+      "active_plans": 41,
+      "starting_price_usd": 9.99,
+      "ten_gb_min_usd": 53.99,
+      "local_operators": [
+        "Orange",
+        "Airtel",
+        "Vodacom"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/africa",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "brazil",
+      "destination": "Brazil",
+      "active_plans": 32,
+      "starting_price_usd": 4.99,
+      "ten_gb_min_usd": 19.49,
+      "local_operators": [
+        "TIM",
+        "Vivo"
+      ],
+      "verified_exit_ips": [
+        "BE",
+        "US",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/brazil",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "argentina",
+      "destination": "Argentina",
+      "active_plans": 50,
+      "starting_price_usd": 5.99,
+      "ten_gb_min_usd": 17.99,
+      "local_operators": [
+        "Claro",
+        "Movistar",
+        "Personal"
+      ],
+      "verified_exit_ips": [
+        "BE",
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/argentina",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "colombia",
+      "destination": "Colombia",
+      "active_plans": 50,
+      "starting_price_usd": 5.99,
+      "ten_gb_min_usd": 17.99,
+      "local_operators": [
+        "Claro",
+        "Movistar"
+      ],
+      "verified_exit_ips": [
+        "BE",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/colombia",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "chile",
+      "destination": "Chile",
+      "active_plans": 50,
+      "starting_price_usd": 5.99,
+      "ten_gb_min_usd": 17.99,
+      "local_operators": [
+        "WOM"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/chile",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "peru",
+      "destination": "Peru",
+      "active_plans": 44,
+      "starting_price_usd": 5.99,
+      "ten_gb_min_usd": 22.99,
+      "local_operators": [
+        "Claro",
+        "Movistar"
+      ],
+      "verified_exit_ips": [
+        "BE",
+        "FR"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/peru",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "north-america",
+      "destination": "North America (USA · Canada · Mexico)",
+      "active_plans": 49,
+      "starting_price_usd": 5.99,
+      "ten_gb_min_usd": 31.99,
+      "local_operators": [
+        "AT&T",
+        "Bell",
+        "Telus",
+        "Movistar",
+        "Verizon",
+        "Rogers"
+      ],
+      "verified_exit_ips": [
+        "BE",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/north-america",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "south-america",
+      "destination": "South America (19 Countries)",
+      "active_plans": 50,
+      "starting_price_usd": 7.99,
+      "ten_gb_min_usd": 48.49,
+      "local_operators": [
+        "Claro",
+        "Movistar",
+        "Personal",
+        "TIM",
+        "WOM"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/south-america",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "fiji",
+      "destination": "Fiji",
+      "active_plans": 50,
+      "starting_price_usd": 5.49,
+      "ten_gb_min_usd": 21.99,
+      "local_operators": [
+        "Vodafone"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/fiji",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "oceania",
+      "destination": "Oceania (8 Countries)",
+      "active_plans": 41,
+      "starting_price_usd": 6.49,
+      "ten_gb_min_usd": 18.49,
+      "local_operators": [
+        "Optus",
+        "Telstra",
+        "Spark",
+        "Vodafone",
+        "Digicel"
+      ],
+      "verified_exit_ips": [
+        "SG",
+        "US"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/oceania",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    }
+  ]
+}

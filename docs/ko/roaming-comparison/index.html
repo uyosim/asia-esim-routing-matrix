@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>통신 3사 로밍(SKT baro·KT·LG U+) vs 유심사·도시락eSIM vs 원화 직결제 eSIM 요금·출구 IP 오픈 비교표 (2026)</title>
+  <meta name="description" content="해외여행 시 SKT baro·KT·LG U+ 로밍 요금과 국내 이심 플랫폼(유심사·도시락·말톡), 원화(KRW)·카카오페이 직결제 UYO 5G eSIM의 데이터 단가, 500MB 핫스팟 제한 여부, 비홍콩 출구 IP를 객관적으로 비교한 CC BY 4.0 오픈 데이터." />
+  <link rel="canonical" href="https://uyosim.github.io/asia-esim-routing-matrix/ko/roaming-comparison/" />
+  <style>
+    :root { --bg:#0b1017; --card:#131b26; --line:#233044; --ink:#eef3f9; --muted:#9fb0c7; --accent:#38bdf8; --ok:#34d399; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",-apple-system,sans-serif; background:var(--bg); color:var(--ink); line-height:1.72; }
+    .wrap { max-width:1040px; margin:0 auto; padding:32px 20px 64px; }
+    .nav { display:flex; gap:12px; flex-wrap:wrap; font-size:14px; margin-bottom:20px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+    .nav a { color:var(--accent); text-decoration:none; font-weight:600; }
+    .badge { display:inline-block; padding:4px 10px; border-radius:999px; background:rgba(56,189,248,.14); color:var(--accent); font-size:12px; font-weight:600; }
+    h1 { font-size:clamp(22px,3.4vw,32px); line-height:1.32; margin:12px 0; }
+    h2 { font-size:19px; margin:32px 0 12px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    p, li { color:#d5e0ee; }
+    a { color:var(--accent); }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:14px; background:var(--card); margin:16px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; text-align:left; }
+    th, td { padding:11px 14px; border-bottom:1px solid var(--line); }
+    th { background:#182332; color:var(--muted); font-size:12px; white-space:nowrap; }
+    tr:last-child td { border-bottom:none; }
+    .cta-box { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin-top:24px; }
+    footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "한국 해외여행 통신 3사 로밍 vs 국내 이심 vs 원화 직결제 5G eSIM 벤치마크 (2026)",
+    "inLanguage": "ko",
+    "description": "SKT baro, KT, LG U+ 로밍 요금제와 국내 이심 리셀러, UYO 원화(KRW) 직결제 5G eSIM의 11개 주요 출국 노선별 요금·출구 IP·핫스팟 정책 비교 데이터셋.",
+    "url": "https://uyosim.github.io/asia-esim-routing-matrix/ko/roaming-comparison/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "dateModified": "2026-12-24",
+    "distribution": {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://uyosim.github.io/asia-esim-routing-matrix/ko/korea-roaming-skt-kt-lgu-usimsa-vs-esim-2026.csv"
+    }
+  }
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav">
+      <a href="../">← 한국어 오픈 데이터 홈</a> ·
+      <a href="../galaxy-iphone-esim/">갤럭시·아이폰 eSIM 지원 기종표</a> ·
+      <a href="../arrival-cards-outbound/">무료 공식 전자입국신고서 모음</a> ·
+      <a href="../korea-roaming-skt-kt-lgu-usimsa-vs-esim-2026.csv">CSV 원본 다운로드</a>
+    </nav>
+
+    <span class="badge">CC BY 4.0 엔지니어링 벤치마크 · 2026-12-24 업데이트</span>
+    <h1>통신 3사 로밍(SKT baro · KT · LG U+) vs 국내 이심(유심사·도시락) vs 원화 직결제 5G eSIM 구조 비교</h1>
+    <p>한국인 출국자가 해외 데이터를 준비할 때 선택하는 <strong>① 국내 통신 3사 정액 로밍</strong>, <strong>② 국내 앱 기반 이심 스토어(유심사·도시락eSIM·말톡 등)</strong>, <strong>③ 해외 달러(USD) 결제 글로벌 앱</strong>, 그리고 <strong>④ 원화(KRW)·카카오페이·네이버페이 직결제를 지원하는 웹 기반 <a href="https://www.uyosim.com/ko">UYO 5G eSIM</a></strong>의 요금과 네트워크 아키텍처 차이를 정리한 공개 레퍼런스입니다.</p>
+
+    <h2>1. 4가지 해외 데이터 방식 핵심 아키텍처 비교</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>비교 항목</th>
+            <th>통신 3사 로밍 (SKT baro·KT·U+)</th>
+            <th>국내 이심 플랫폼 (유심사·도시락 등)</th>
+            <th>해외 USD 전용 글로벌 앱</th>
+            <th>UYO 5G eSIM (원화 KRW 직결제)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>6~12GB 기준 비용</strong></td>
+            <td>₩39,000 (6GB) ~ ₩59,000 (12GB)</td>
+            <td>노선·일수별 상이 (₩13,000~₩35,000)</td>
+            <td>US$16~US$37 + 해외 카드 수수료</td>
+            <td><strong>US$6.99~13.99 상당 원화 확정가</strong> (수수료 0원)</td>
+          </tr>
+          <tr>
+            <td><strong>결제 통화 및 간편결제</strong></td>
+            <td>통신요금 익월 합산</td>
+            <td>원화 간편결제 (회원가입·앱 필요)</td>
+            <td>미국 달러(USD) — DCC·환전 수수료 발생</td>
+            <td><strong>원화(KRW) 직접 결제 · 카카오페이 · 네이버페이 · 애플페이</strong></td>
+          </tr>
+          <tr>
+            <td><strong>앱 설치 · 회원가입</strong></td>
+            <td>통신사 앱/고객센터 신청</td>
+            <td>전용 앱 설치 및 로그인 필요</td>
+            <td>전용 앱 설치 및 계정 생성 필수</td>
+            <td><strong>앱·회원가입·여권 업로드 불필요</strong> (20초 웹 QR 발급)</td>
+          </tr>
+          <tr>
+            <td><strong>중국·홍콩 출구 IP (AI 호환)</strong></td>
+            <td>한국(KR) 출구 IP (AI 정상 작동)</td>
+            <td>다수 저가 상품 홍콩(HK) IP 경유 (ChatGPT 차단 주의)</td>
+            <td>상품별 상이 (출구 IP 비공개 다수)</td>
+            <td><strong>전 플랜 싱가포르(SG)·영국(GB) 등 비홍콩 해외 출구 명시</strong></td>
+          </tr>
+          <tr>
+            <td><strong>노트북·태블릿 핫스팟</strong></td>
+            <td>기본 용량 내 가능</td>
+            <td>일일 무제한 상품 다수 FUP·핫스팟 제한 존재</td>
+            <td>무제한 플랜 하루 500MB~1GB 테더링 제한 흔함</td>
+            <td><strong>정량 플랜(5~50GB) 일일 500MB 제한 없이 전 용량 고속 핫스팟</strong></td>
+          </tr>
+          <tr>
+            <td><strong>가족 2~5매 묶음 &amp; 환불</strong></td>
+            <td>가족 결합 조건부</td>
+            <td>개별 쿠폰 적용</td>
+            <td>계정별 개별 관리 번거로움</td>
+            <td><strong>2매 자동 5% · 3~5매 자동 10% 할인 / 미설치 30일 전액 환불</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. 한국인 인기 출국지 11개 노선 실측 요금 · 출구 IP 매트릭스</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>출국 노선</th>
+            <th>UYO 5GB/30일</th>
+            <th>UYO 10GB/30일</th>
+            <th>SKT baro (6GB/12GB)</th>
+            <th>현지 1군 5G 접속망</th>
+            <th>출구 IP</th>
+            <th>상세 플랜</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>일본 (오사카·도쿄·후쿠오카)</td><td>US$7.99</td><td><strong>US$10.99</strong></td><td>₩39,000 / ₩59,000</td><td>NTT 도코모 · KDDI · 소프트뱅크</td><td>JP / SG</td><td><a href="https://www.uyosim.com/ko/esim/japan">일본 허브</a></td></tr>
+          <tr><td>태국 (방콕·치앙마이·푸켓)</td><td>US$6.49</td><td><strong>US$9.49</strong></td><td>₩39,000 / ₩59,000</td><td>AIS · DTAC True 5G</td><td>SG / ID / GB</td><td><a href="https://www.uyosim.com/ko/esim/thailand">태국 허브</a></td></tr>
+          <tr><td>베트남 (다낭·나트랑·푸꾸옥)</td><td>US$6.99</td><td><strong>US$9.99</strong></td><td>₩39,000 / ₩59,000</td><td>Viettel · Vinaphone</td><td>SG / GB</td><td><a href="https://www.uyosim.com/ko/esim/vietnam">베트남 허브</a></td></tr>
+          <tr><td>대만 (타이베이 무실명)</td><td>US$7.99</td><td><strong>US$12.49</strong></td><td>₩39,000 / ₩59,000</td><td>Taiwan Mobile (eKYC 불필요)</td><td>SG</td><td><a href="https://www.uyosim.com/ko/esim/taiwan">대만 허브</a></td></tr>
+          <tr><td>홍콩 · 마카오 통합 (무실명)</td><td>US$11.99</td><td><strong>US$14.99</strong></td><td>₩39,000 / ₩59,000</td><td>CSL · 3HK · CTM</td><td>SG (ChatGPT 지원)</td><td><a href="https://www.uyosim.com/ko/esim/china-hong-kong-macau">중화권 허브</a></td></tr>
+          <tr><td>중국 본토 (상하이·칭다오·장가계)</td><td>US$9.49</td><td><strong>US$11.99</strong></td><td>₩39,000 / ₩59,000</td><td>차이나모바일 · 유니콤 (107Mbps 실측)</td><td>SG / GB (비홍콩)</td><td><a href="https://www.uyosim.com/ko/esim/china">중국 허브</a></td></tr>
+          <tr><td>인도네시아 · 발리 (IMEI 면제)</td><td>US$9.49</td><td><strong>US$13.49</strong></td><td>₩39,000 / ₩59,000</td><td>Telkomsel 광역망</td><td>SG / GB</td><td><a href="https://www.uyosim.com/ko/esim/indonesia">발리 허브</a></td></tr>
+          <tr><td>말레이시아 (코타키나발루)</td><td>US$4.99</td><td><strong>US$6.99</strong></td><td>₩39,000 / ₩59,000</td><td>CelcomDigi · Maxis 5G</td><td>SG</td><td><a href="https://www.uyosim.com/ko/esim/malaysia">말레이시아 허브</a></td></tr>
+          <tr><td>유럽 35개국 (+33 번호 옵션)</td><td>US$8.99</td><td><strong>US$13.99</strong></td><td>₩39,000 / ₩59,000</td><td>Vodafone · Orange · EE</td><td>FR / GB / NL</td><td><a href="https://www.uyosim.com/ko/esim/europe">유럽 허브</a></td></tr>
+          <tr><td>미국 본토 · 하와이 (+1 번호 옵션)</td><td>US$9.99</td><td><strong>US$13.99</strong></td><td>₩39,000 / ₩59,000</td><td>Verizon · AT&amp;T · T-Mobile</td><td>US</td><td><a href="https://www.uyosim.com/ko/esim/usa">미국 허브</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cta-box">
+      <strong>실시간 원화 절감액 시뮬레이션 &amp; 전문 비교:</strong><br />
+      • <a href="https://www.uyosim.com/ko/compare/uyo-vs-usimsa-dosirak-skt-roaming">UYO eSIM vs 통신 3사 로밍 &amp; 유심사·도시락·말톡 상세 비교 페이지</a><br />
+      • <a href="https://www.uyosim.com/ko/tools/roaming-bill-calculator">내 여행 일수·인원별 통신 3사 로밍 요금 절감 계산기 (무료 웹 도구)</a>
+    </div>
+
+    <footer>
+      CC BY 4.0 오픈 데이터 · <a href="https://www.uyosim.com/ko">UYO eSIM 한국어 스토어</a> · <a href="https://github.com/uyosim/asia-esim-routing-matrix">GitHub Repository</a>
+    </footer>
+  </main>
+</body>
+</html>

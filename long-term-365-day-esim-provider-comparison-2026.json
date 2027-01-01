@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-31",
+  "license": "CC-BY-4.0",
+  "source": "https://www.uyosim.com/en/compare/uyo-vs-saily-roamless-eskimo-long-term",
+  "providers": [
+    {
+      "provider": "UYO eSIM",
+      "annual_365d_entry": "Asia 30-country 3 GB/365d $10.99; 10 GB/365d $24.99; 20 GB/365d $39.99; Global 97-country 5 GB/365d $35.99",
+      "bulk_90_180d_tiers": "China+HK+Macau 50 GB/180d $66.99; Europe 50 GB/90d $59.99 & 100 GB/180d $119.99; USA/UK/AU/HK/TR 90-180d",
+      "app_required": false,
+      "auto_renew_billing": false,
+      "same_esim_topup": "Yes - 1-click browser top-up onto same ICCID (up to 9 reloads before expiry, no reinstall)",
+      "non_hk_exit_disclosed": "Yes - UK (GB) on 365d passes; Singapore (SG) on Greater China / HK 180d (zero HK/CN exits)",
+      "id_upload_required": false,
+      "reference_url": "https://www.uyosim.com/en/compare/uyo-vs-saily-roamless-eskimo-long-term"
+    },
+    {
+      "provider": "Airalo",
+      "annual_365d_entry": "Primarily 7-30d plans; Discover Global 365d 20 GB (~$66-$89)",
+      "bulk_90_180d_tiers": "Limited 90/180d regional bulk options",
+      "app_required": true,
+      "auto_renew_billing": false,
+      "same_esim_topup": "Via app account",
+      "non_hk_exit_disclosed": "Not disclosed prior to checkout",
+      "id_upload_required": false,
+      "reference_url": "https://www.uyosim.com/en/compare/uyo-vs-airalo"
+    },
+    {
+      "provider": "Holafly Plans",
+      "annual_365d_entry": "Monthly recurring subscription (~$45-$65/mo; ~$540-$780/yr)",
+      "bulk_90_180d_tiers": "Ongoing monthly subscription",
+      "app_required": true,
+      "auto_renew_billing": true,
+      "same_esim_topup": "Recurring monthly billing",
+      "non_hk_exit_disclosed": "Not disclosed per SKU",
+      "id_upload_required": false,
+      "reference_url": "https://www.uyosim.com/en/compare/uyo-vs-holafly"
+    },
+    {
+      "provider": "Saily",
+      "annual_365d_entry": "Global 365d 20 GB (~$66.99); no low-entry Asia 365d tier",
+      "bulk_90_180d_tiers": "Limited 180d single-country bulk passes",
+      "app_required": true,
+      "auto_renew_billing": false,
+      "same_esim_topup": "Via app account",
+      "non_hk_exit_disclosed": "Not disclosed prior to checkout",
+      "id_upload_required": false,
+      "reference_url": "https://www.uyosim.com/en/compare/uyo-vs-saily"
+    },
+    {
+      "provider": "Roamless / Eskimo",
+      "annual_365d_entry": "PAYG wallet balance (Roamless) or 1-2yr rollover (Eskimo); ~$2.45-$6.00/GB",
+      "bulk_90_180d_tiers": "Higher per-GB cost at 20-100 GB scale",
+      "app_required": true,
+      "auto_renew_billing": false,
+      "same_esim_topup": "App wallet load",
+      "non_hk_exit_disclosed": "Not disclosed per SKU",
+      "id_upload_required": false,
+      "reference_url": "https://www.uyosim.com/en/compare/uyo-vs-saily-roamless-eskimo-long-term"
+    },
+    {
+      "provider": "3HK DIY (365-Day)",
+      "annual_365d_entry": "Hong Kong carrier 365-day roaming packs",
+      "bulk_90_180d_tiers": "Greater Bay Area / Asia HKD bundles",
+      "app_required": true,
+      "auto_renew_billing": false,
+      "same_esim_topup": "Carrier portal renewal",
+      "non_hk_exit_disclosed": "Routes via Hong Kong exit IP (restricts ChatGPT, Claude, Gemini & international TikTok)",
+      "id_upload_required": true,
+      "reference_url": "https://www.uyosim.com/en/guides/asia-365-day-esim-china-japan-korea-non-hk-exit"
+    }
+  ]
+}

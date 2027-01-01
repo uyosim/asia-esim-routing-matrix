@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>국내 정발 갤럭시·아이폰 eSIM 지원 기종 총정리 (S23·폴드4+ 지원 vs S22 미지원) & *#06# EID 오픈 데이터셋</title>
+  <meta name="description" content="한국 자급제·SKT·KT·LG U+ 정식 출시 삼성 갤럭시(Z 폴드4·플립4·S23·퀀텀4·A35·A55 이상 지원 vs 국내판 S22 이하 미지원)와 아이폰(중국·홍콩 듀얼유심 예외) eSIM 호환 데이터셋." />
+  <link rel="canonical" href="https://uyosim.github.io/asia-esim-routing-matrix/ko/galaxy-iphone-esim/" />
+  <style>
+    :root { --bg:#0b1017; --card:#131b26; --line:#233044; --ink:#eef3f9; --muted:#9fb0c7; --accent:#38bdf8; --ok:#34d399; --no:#f87171; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",-apple-system,sans-serif; background:var(--bg); color:var(--ink); line-height:1.72; }
+    .wrap { max-width:980px; margin:0 auto; padding:32px 20px 64px; }
+    .nav { display:flex; gap:12px; flex-wrap:wrap; font-size:14px; margin-bottom:20px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+    .nav a { color:var(--accent); text-decoration:none; font-weight:600; }
+    .badge { display:inline-block; padding:4px 10px; border-radius:999px; background:rgba(52,211,153,.14); color:var(--ok); font-size:12px; font-weight:600; }
+    h1 { font-size:clamp(22px,3.4vw,31px); line-height:1.32; margin:12px 0; }
+    h2 { font-size:19px; margin:30px 0 12px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    p, li { color:#d5e0ee; }
+    a { color:var(--accent); }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:14px; background:var(--card); margin:16px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; text-align:left; }
+    th, td { padding:11px 14px; border-bottom:1px solid var(--line); }
+    th { background:#182332; color:var(--muted); font-size:12px; white-space:nowrap; }
+    tr:last-child td { border-bottom:none; }
+    .yes { color:var(--ok); font-weight:700; }
+    .no { color:var(--no); font-weight:700; }
+    footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "한국 국내 정발 삼성 갤럭시 · 애플 아이폰 eSIM 하드웨어 지원 기종 매트릭스 (2026)",
+    "inLanguage": "ko",
+    "description": "국내 정발 삼성 갤럭시(Z 폴드4·플립4·S23 이후 지원 vs 국내판 S22 이하 미지원)와 해외 직구 아이폰 듀얼유심 변종을 구분한 한국 출국자용 eSIM 호환 오픈 데이터셋.",
+    "url": "https://uyosim.github.io/asia-esim-routing-matrix/ko/galaxy-iphone-esim/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "dateModified": "2026-12-24",
+    "distribution": {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://uyosim.github.io/asia-esim-routing-matrix/ko/korea-domestic-galaxy-iphone-esim-models-2026.csv"
+    }
+  }
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav">
+      <a href="../">← 한국어 오픈 데이터 홈</a> ·
+      <a href="../roaming-comparison/">통신 3사 로밍 vs eSIM 비교표</a> ·
+      <a href="../arrival-cards-outbound/">무료 공식 전자입국신고서 모음</a> ·
+      <a href="../korea-domestic-galaxy-iphone-esim-models-2026.csv">호환 기종 CSV 다운로드</a>
+    </nav>
+
+    <span class="badge">한국 정발 하드웨어 기준 · *#06# EID 검증</span>
+    <h1>국내 정발 갤럭시 · 아이폰 eSIM 지원 기종 &amp; eSIM 안되는 폰 판별 매트릭스</h1>
+    <p>해외 영문 자료에는 흔히 "Galaxy S20 이상 지원"으로 표기되지만, <strong>한국 국내 정식 출시(자급제·SKT·KT·LG U+) 삼성 갤럭시 단말기는 2022년 8월 출시된 갤럭시 Z 폴드4·Z 플립4부터 처음으로 eSIM 칩이 탑재</strong>되었습니다. 출국 전 통화 키패드에서 <code>*#06#</code>을 입력해 32자리 <code>EID</code> 표시 여부를 확인하거나 <a href="https://www.uyosim.com/ko/compatibility">UYO 실시간 기종 검색기</a>에서 바로 조회할 수 있습니다.</p>
+
+    <h2>1. 국내 정발 vs 해외판 eSIM 하드웨어 탑재 비교표</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>브랜드</th>
+            <th>기종 라인업</th>
+            <th>한국 국내 정발판</th>
+            <th>북미·유럽 해외판</th>
+            <th>출국 전 확인 방법 및 비고</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Samsung</td><td>갤럭시 S25 / S24 / S23 전 시리즈 (FE·울트라·엣지 포함)</td><td class="yes">지원 (O)</td><td class="yes">지원 (O)</td><td>한국 물리 유심 + 여행용 eSIM 듀얼 대기 가능</td></tr>
+          <tr><td>Samsung</td><td><strong>갤럭시 S22 / S21 / S20 / 노트 20 이하</strong></td><td class="no">미지원 (X)</td><td class="yes">일부 지원 (O)</td><td>국내 정발 S22 이하는 eSIM 칩 미탑재 — 동행자 핫스팟 공유 권장</td></tr>
+          <tr><td>Samsung</td><td>갤럭시 Z 폴드4·5·6·7 / Z 플립4·5·6·7</td><td class="yes">지원 (O)</td><td class="yes">지원 (O)</td><td>국내 최초 eSIM 탑재 폴더블 세대</td></tr>
+          <tr><td>Samsung</td><td><strong>갤럭시 Z 폴드3·2 / Z 플립3 이하</strong></td><td class="no">미지원 (X)</td><td class="yes">일부 지원 (O)</td><td>국내판 미지원 (<code>*#06#</code> 조회 시 EID 없음)</td></tr>
+          <tr><td>Samsung</td><td>갤럭시 퀀텀4 / 갤럭시 A35 5G / A55 5G</td><td class="yes">지원 (O)</td><td class="yes">지원 (O)</td><td>국내판 A34 · A53 · 퀀텀3 이하는 미지원</td></tr>
+          <tr><td>Apple</td><td>아이폰 17 / 16 / 15 / 14 / 13 / 12 / 11 / XS / XR / SE 2·3</td><td class="yes">지원 (O)</td><td class="yes">지원 (O)</td><td>주의: 중국 본토판 및 홍콩판 물리 듀얼 나노심 직구폰은 미지원</td></tr>
+          <tr><td>Apple</td><td>아이폰 X / 8 / 7 이하</td><td class="no">미지원 (X)</td><td class="no">미지원 (X)</td><td>전 지역 eSIM 미탑재</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. 관련 한국어 심층 가이드</h2>
+    <ul>
+      <li><a href="https://www.uyosim.com/ko/compatibility">실시간 휴대폰 모델명 eSIM 호환 검색기 (무료 도구)</a></li>
+      <li><a href="https://www.uyosim.com/ko/guides/galaxy-iphone-esim-supported-models-korea-eid-check-guide">국내 정발 갤럭시·아이폰 이심(eSIM) 지원 기종 총정리 &amp; 3초 EID 확인 가이드</a></li>
+      <li><a href="https://www.uyosim.com/ko/guides/china-korea-sms-otp-verification-dual-sim-guide">해외에서 한국 은행·카드사 인증문자(SMS OTP) 무료 수신 듀얼심 설정법</a></li>
+    </ul>
+
+    <footer>
+      CC BY 4.0 오픈 데이터 · <a href="https://www.uyosim.com/ko">UYO eSIM (UYO LLC)</a>
+    </footer>
+  </main>
+</body>
+</html>

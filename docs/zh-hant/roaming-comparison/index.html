@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>台灣出國上網比較：中華/台哥大/遠傳漫遊 vs DJB·威訊·Joytel vs UYO 新台幣 TWD 直刷 5G eSIM 開放基準表 (2026)</title>
+  <meta name="description" content="CC BY 4.0 開放基準資料：客觀對比台灣三大電信原號漫遊、市售旅遊網卡（DJB、威訊 Waysim、Joytel）與新台幣 TWD 直刷 UYO 5G eSIM 在日韓中港澳東南亞歐美 10 大航線的費用、熱點限制與非香港出口 IP（LINE/Threads/ChatGPT 實測）。" />
+  <link rel="canonical" href="https://uyosim.github.io/asia-esim-routing-matrix/zh-hant/roaming-comparison/" />
+  <style>
+    :root { --bg:#0b1017; --card:#131b26; --line:#233044; --ink:#eef3f9; --muted:#9fb0c7; --accent:#38bdf8; --ok:#34d399; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif; background:var(--bg); color:var(--ink); line-height:1.72; }
+    .wrap { max-width:1040px; margin:0 auto; padding:32px 20px 64px; }
+    .nav { display:flex; gap:12px; flex-wrap:wrap; font-size:14px; margin-bottom:20px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+    .nav a { color:var(--accent); text-decoration:none; font-weight:600; }
+    .badge { display:inline-block; padding:4px 10px; border-radius:999px; background:rgba(56,189,248,.14); color:var(--accent); font-size:12px; font-weight:600; }
+    h1 { font-size:clamp(22px,3.4vw,32px); line-height:1.32; margin:12px 0; }
+    h2 { font-size:19px; margin:32px 0 12px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    p, li { color:#d5e0ee; }
+    a { color:var(--accent); }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:14px; background:var(--card); margin:16px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; text-align:left; }
+    th, td { padding:11px 14px; border-bottom:1px solid var(--line); }
+    th { background:#182332; color:var(--muted); font-size:12px; white-space:nowrap; }
+    tr:last-child td { border-bottom:none; }
+    .cta-box { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin-top:24px; }
+    footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "台灣出國上網比較：三大電信漫遊 vs DJB/威訊/Joytel vs 新台幣 TWD 直刷 UYO 5G eSIM (2026)",
+    "inLanguage": "zh-Hant",
+    "description": "比較台灣三大電信原號漫遊、市售旅遊網卡與 UYO 新台幣（TWD）直刷 5G eSIM 在 10 大熱門出國目的地的費用、熱點分享規則與非香港出口 IP。",
+    "url": "https://uyosim.github.io/asia-esim-routing-matrix/zh-hant/roaming-comparison/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "dateModified": "2026-12-25",
+    "creator": { "@type": "Organization", "name": "UYO eSIM (UYO LLC)", "url": "https://www.uyosim.com/zh-Hant" }
+  }
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav">
+      <a href="../">← 繁體中文開放資料首頁</a> ·
+      <a href="https://www.uyosim.com/zh-Hant/compare/uyo-vs-djb-waysim-joytel">台灣網卡詳細比較專頁</a> ·
+      <a href="https://www.uyosim.com/zh-Hant/tools/exit-ip-matrix">互動式出口 IP 查詢表</a> ·
+      <a href="../../travel-esim-carrier-exit-ip-plans-2026.csv">下載 CSV 原始檔</a>
+    </nav>
+
+    <span class="badge">CC BY 4.0 網路工程基準對照 · 2026-12-25 更新</span>
+    <h1>台灣出國上網 4 大方案架構比較：三大電信漫遊 vs 市售網卡（DJB · 威訊 · Joytel）vs 新台幣直刷 UYO 5G eSIM</h1>
+    <p>整理台灣出國自由行旅客常見的 <strong>① 中華電信／台灣大哥大／遠傳原號漫遊</strong>、<strong>② 台灣零售網卡品牌（DJB、威訊 Waysim、Joytel 等）</strong>、<strong>③ 海外美金（USD）計價國際 App</strong> 與 <strong>④ 支援新台幣（TWD）原生直刷且免裝 App 的 <a href="https://www.uyosim.com/zh-Hant">UYO 5G eSIM</a></strong> 在資費、FUP 熱點規則與國際出口 IP 上的真實差異。</p>
+
+    <h2>1. 四種出國上網架構核心差異</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>比較項目</th>
+            <th>三大電信原號漫遊</th>
+            <th>市售旅遊網卡（DJB · 威訊 · Joytel）</th>
+            <th>海外美金計價 App</th>
+            <th>UYO 5G eSIM（新台幣 TWD 直刷）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>5–8 天 10GB 等級費用</strong></td>
+            <td>NT$988–NT$1,995（歐美更高）</td>
+            <td>吃到飽卡約 NT$650–NT$1,050</td>
+            <td>US$16–US$26 + 美金匯差</td>
+            <td><strong>約 NT$355–NT$450（US$10.99–$13.99 · TWD 直刷）</strong></td>
+          </tr>
+          <tr>
+            <td><strong>當地電信商與 FUP 透明度</strong></td>
+            <td>當地漫遊夥伴電信</td>
+            <td>部分吃到飽受隱藏 FUP 動態限速</td>
+            <td>多數結帳前未揭露降速後保底網速</td>
+            <td><strong>逐張標明 5G 電信商、每日高速額度與降速後網速</strong></td>
+          </tr>
+          <tr>
+            <td><strong>中港澳出口 IP（AI 與社群）</strong></td>
+            <td>台灣（TW）出口 IP</td>
+            <td>許多中港澳卡走香港（HK）出口，ChatGPT 受限</td>
+            <td>多數未公開出口國別</td>
+            <td><strong>全站採用新加坡（SG）/ 英國（GB）非香港出口（上海 107 Mbps 實測）</strong></td>
+          </tr>
+          <tr>
+            <td><strong>筆電與旅伴熱點分享</strong></td>
+            <td>額度內可分享</td>
+            <td>吃到飽方案常限制熱點或開熱點即降速</td>
+            <td>吃到飽常限每日 500MB–1GB 熱點</td>
+            <td><strong>定量方案（5–50GB）全額高速熱點分享無每日 500MB 上限</strong></td>
+          </tr>
+          <tr>
+            <td><strong>親友合買折扣與退費保障</strong></td>
+            <td>綁定單一門號</td>
+            <td>實體卡需等物流；eSIM 發碼後多不可退</td>
+            <td>須強制安裝專屬 App 註冊</td>
+            <td><strong>網頁 20 秒發 QR · 2 張 95 折 / 3–5 張 9 折 · 未安裝純數據 30 天全額退</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. 台灣旅客 10 大熱門航線資費、5G 電信商與出口 IP 對照表</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>熱門目的地</th>
+            <th>UYO 5GB/30天</th>
+            <th>UYO 10GB（最長30天）</th>
+            <th>當地 5G 電信商</th>
+            <th>國際出口 IP</th>
+            <th>方案專頁</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>日本（東京·大阪·北海道·沖繩）</td><td>US$7.99</td><td><strong>US$10.99–$11.99</strong></td><td>NTT docomo · KDDI · SoftBank</td><td>JP / SG</td><td><a href="https://www.uyosim.com/zh-Hant/esim/japan">日本方案</a></td></tr>
+          <tr><td>韓國（首爾·釜山·濟州）</td><td>US$7.99</td><td><strong>US$11.99</strong></td><td>SK Telecom · KT · LG U+</td><td>KR / SG</td><td><a href="https://www.uyosim.com/zh-Hant/esim/south-korea">韓國方案</a></td></tr>
+          <tr><td>中國大陸（上海·北京·深圳·成都）</td><td>US$9.49–$9.99</td><td><strong>US$11.99–$12.99</strong></td><td>中國移動 · 聯通 · 電信（107 Mbps 實測）</td><td>SG / GB（直連 LINE·ChatGPT）</td><td><a href="https://www.uyosim.com/zh-Hant/esim/china">中國大陸方案</a></td></tr>
+          <tr><td>中港澳三地通用（免實名）</td><td>US$11.99</td><td><strong>US$14.99</strong></td><td>中國移動 · CSL · 3HK · CTM</td><td>SG（香港境內亦可用 ChatGPT）</td><td><a href="https://www.uyosim.com/zh-Hant/esim/china-hong-kong-macau">中港澳方案</a></td></tr>
+          <tr><td>泰國（曼谷·清邁·普吉島）</td><td>US$5.99–$6.49</td><td><strong>US$9.49–$10.49</strong></td><td>AIS · TrueMove H · dtac 5G</td><td>SG / ID / GB</td><td><a href="https://www.uyosim.com/zh-Hant/esim/thailand">泰國方案</a></td></tr>
+          <tr><td>越南（峴港·河內·富國島·胡志明）</td><td>US$6.99</td><td><strong>US$9.99</strong></td><td>Viettel · Vinaphone · Wintel</td><td>SG / GB</td><td><a href="https://www.uyosim.com/zh-Hant/esim/vietnam">越南方案</a></td></tr>
+          <tr><td>印尼·峇里島（免排機場 IMEI）</td><td>US$9.49</td><td><strong>US$13.49–$13.99</strong></td><td>Telkomsel</td><td>SG / GB</td><td><a href="https://www.uyosim.com/zh-Hant/esim/indonesia">峇里島方案</a></td></tr>
+          <tr><td>歐洲 32–34 國（含 +33 門號可選）</td><td>US$8.99</td><td><strong>US$13.99</strong></td><td>Vodafone · Orange · O2 · Three</td><td>FR / GB / NL</td><td><a href="https://www.uyosim.com/zh-Hant/esim/europe">歐洲方案</a></td></tr>
+          <tr><td>英國單國 54 款（含 +44 EE 門號）</td><td>US$6.99</td><td><strong>US$9.99–$10.99</strong></td><td>EE · Vodafone UK · O2 · Three</td><td>GB</td><td><a href="https://www.uyosim.com/zh-Hant/esim/uk">英國方案</a></td></tr>
+          <tr><td>美國與夏威夷 52 款（含 +1 門號）</td><td>US$9.99</td><td><strong>US$11.99–$13.99</strong></td><td>Verizon · AT&amp;T · T-Mobile</td><td>US</td><td><a href="https://www.uyosim.com/zh-Hant/esim/usa">美國方案</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cta-box">
+      <strong>延伸閱讀與即時比價：</strong><br />
+      • <a href="https://www.uyosim.com/zh-Hant/compare/uyo-vs-djb-waysim-joytel">UYO eSIM 比較 DJB、威訊 Waysim、Joytel 與三大電信漫遊完整專頁</a><br />
+      • <a href="https://www.uyosim.com/zh-Hant/tests/china">上海 5G 107 Mbps 實機截圖驗證（LINE / Threads / IG / YouTube / ChatGPT 共 14 款 App）</a>
+    </div>
+
+    <footer>
+      CC BY 4.0 開放資料 · <a href="https://www.uyosim.com/zh-Hant">UYO eSIM 繁體中文站</a> · <a href="https://github.com/uyosim/asia-esim-routing-matrix">GitHub Repository</a>
+    </footer>
+  </main>
+</body>
+</html>
