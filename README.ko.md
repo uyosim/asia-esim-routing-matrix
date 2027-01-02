@@ -4,7 +4,7 @@
 
 > 미국 법인 **UYO LLC**가 운영하는 **[UYO eSIM 한국어 공식 사이트](https://www.uyosim.com/ko)** 및 **[공식 티스토리](https://uyoesim.tistory.com/)** 의 공개 벤치마크 데이터셋(CC BY 4.0)입니다.
 > 한국인 해외여행자가 가장 많이 찾는 **일본(오사카·도쿄·후쿠오카·삿포로)·베트남(다낭·나트랑·푸꾸옥)·태국(방콕·치앙마이)·대만·중국 본토·유럽 35개국·미국/하와이**의 현지 5G 통신망, 해외 데이터 출구 IP(홍콩 IP 미경유 — ChatGPT·Claude·TikTok 정상 작동), 국내 통신 3사(SKT·KT·LG U+) 로밍 및 해외 달러(USD) 결제 eSIM 앱과의 객관적인 요금·스펙 비교를 담고 있습니다.
-> 최종 동기화: **2026-12-30** (전 세계 136개 국가/지역 · 총 2,388개 플랜: 데이터 전용 2,375종 + 여권 업로드 없는 현지 전화번호(음성·문자) 포함 13종 · 원화 `KRW` 포함 16개 통화 현지 직결제).
+> 최종 동기화: **2027-01-02** (전 세계 136개 국가/지역 · 총 2,983개 플랜: 데이터 전용 2,970종 + 여권 업로드 없는 현지 전화번호(음성·문자) 포함 13종 · 원화 `KRW` 포함 16개 통화 현지 직결제).
 
 ---
 
@@ -75,7 +75,7 @@
 - **공식 티스토리 블로그:** https://uyoesim.tistory.com/
 - **공식 Velog 기술 벤치마크:** https://velog.io/@uyosim
 - **한국어 전용 GitHub 오픈 가이드 저장소:** https://github.com/uyosim/korea-overseas-travel-esim-guide · https://uyosim.github.io/korea-overseas-travel-esim-guide/
-- **DEV.to 한국어 기술 벤치마크 시리즈:** [3GPP 출구 IP & 2,388 플랜 데이터](https://dev.to/uyosim/haeoeyeohaeng-esimeseo-ai-aebi-jiyeog-cadandoeneun-gisuljeog-weonin-3gpp-pgw-culgu-ip-rauting-mic-591gae-peulraen-opeun-deiteo-27bl) · [국내 정발 갤럭시 EID & 듀얼심 설계](https://dev.to/uyosim/gugnae-jeongbal-gaelreogsi-esim-hadeuweeo-bungis23poldeu4-vs-s22-mijiweon-haeoe-dyueolsim-sms-muryo-susin-seolgye-mic-2026-muryo-jeonjaibgugsingoseotdacmdacsgac-6o9) · [통신 3사 로밍 vs 원화 직결제 비교](https://dev.to/uyosim/haeoeyeohaeng-esim-biyongneteuweokeu-gujo-bigyo-3gpp-culgu-iphongkong-vs-singgaporeu-dalreo-dcc-susuryo-tongsin-3sa-roming-vs-weonhwakrw-jiggyeolje-1ab5)
+- **DEV.to 한국어 기술 벤치마크 시리즈:** [3GPP 출구 IP & 2,983 플랜 데이터](https://dev.to/uyosim/haeoeyeohaeng-esimeseo-ai-aebi-jiyeog-cadandoeneun-gisuljeog-weonin-3gpp-pgw-culgu-ip-rauting-mic-591gae-peulraen-opeun-deiteo-27bl) · [국내 정발 갤럭시 EID & 듀얼심 설계](https://dev.to/uyosim/gugnae-jeongbal-gaelreogsi-esim-hadeuweeo-bungis23poldeu4-vs-s22-mijiweon-haeoe-dyueolsim-sms-muryo-susin-seolgye-mic-2026-muryo-jeonjaibgugsingoseotdacmdacsgac-6o9) · [통신 3사 로밍 vs 원화 직결제 비교](https://dev.to/uyosim/haeoeyeohaeng-esim-biyongneteuweokeu-gujo-bigyo-3gpp-culgu-iphongkong-vs-singgaporeu-dalreo-dcc-susuryo-tongsin-3sa-roming-vs-weonhwakrw-jiggyeolje-1ab5)
 - **여행사 · 단체 배낭여행 대량 QR 발급 데스크:** https://www.uyosim.com/ko/travel-agencies
 
 ---

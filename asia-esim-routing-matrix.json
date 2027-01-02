@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30",
-  "total_plans": 2388,
-  "data_only_plans": 2375,
+  "updated": "2027-01-02",
+  "total_plans": 2983,
+  "data_only_plans": 2970,
   "voice_sms_plans": 13,
-  "total_hubs": 62,
+  "total_hubs": 74,
   "total_countries": 136,
   "source": "https://www.uyosim.com/en/tools/exit-ip-matrix",
   "pricing_url": "https://www.uyosim.com/en/pricing",
@@ -1286,6 +1286,243 @@
       "chatgpt_claude_gemini_ready": true,
       "tiktok_ready": true,
       "hub_url": "https://www.uyosim.com/en/esim/oceania",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "albania",
+      "destination": "Albania",
+      "active_plans": 50,
+      "starting_price_usd": 4.49,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "One Albania",
+        "Vodafone"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/albania",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "costa-rica",
+      "destination": "Costa Rica",
+      "active_plans": 50,
+      "starting_price_usd": 5.99,
+      "ten_gb_min_usd": 17.99,
+      "local_operators": [
+        "Liberty",
+        "Claro"
+      ],
+      "verified_exit_ips": [
+        "GB",
+        "US"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/costa-rica",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "kyrgyzstan",
+      "destination": "Kyrgyzstan",
+      "active_plans": 50,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "Beeline",
+        "Sky Mobile"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/kyrgyzstan",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "armenia",
+      "destination": "Armenia",
+      "active_plans": 50,
+      "starting_price_usd": 4.99,
+      "ten_gb_min_usd": 16.99,
+      "local_operators": [
+        "VivaCell-MTS",
+        "Ucom"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/armenia",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "serbia",
+      "destination": "Serbia",
+      "active_plans": 50,
+      "starting_price_usd": 4.49,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "A1 Serbia",
+        "Yettel"
+      ],
+      "verified_exit_ips": [
+        "AT",
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/serbia",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "oman",
+      "destination": "Oman",
+      "active_plans": 50,
+      "starting_price_usd": 4.99,
+      "ten_gb_min_usd": 23.99,
+      "local_operators": [
+        "Ooredoo",
+        "Vodafone"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/oman",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "azerbaijan",
+      "destination": "Azerbaijan",
+      "active_plans": 50,
+      "starting_price_usd": 5.49,
+      "ten_gb_min_usd": 21.99,
+      "local_operators": [
+        "Azercell",
+        "Bakcell"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/azerbaijan",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "pakistan",
+      "destination": "Pakistan",
+      "active_plans": 45,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "Jazz"
+      ],
+      "verified_exit_ips": [
+        "GB"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/pakistan",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "poland",
+      "destination": "Poland",
+      "active_plans": 50,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "Play",
+        "Orange",
+        "Plus"
+      ],
+      "verified_exit_ips": [
+        "FR",
+        "GB",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/poland",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "croatia",
+      "destination": "Croatia",
+      "active_plans": 50,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "Tele2",
+        "A1"
+      ],
+      "verified_exit_ips": [
+        "FR",
+        "GB",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/croatia",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "norway",
+      "destination": "Norway",
+      "active_plans": 50,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "Telia",
+        "Telenor"
+      ],
+      "verified_exit_ips": [
+        "FR",
+        "GB",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/norway",
+      "pricing_url": "https://www.uyosim.com/en/pricing"
+    },
+    {
+      "slug": "cyprus",
+      "destination": "Cyprus",
+      "active_plans": 50,
+      "starting_price_usd": 3.99,
+      "ten_gb_min_usd": 11.99,
+      "local_operators": [
+        "Vodafone",
+        "Epic"
+      ],
+      "verified_exit_ips": [
+        "BE",
+        "NL"
+      ],
+      "hk_cn_mo_exit": false,
+      "chatgpt_claude_gemini_ready": true,
+      "tiktok_ready": true,
+      "hub_url": "https://www.uyosim.com/en/esim/cyprus",
       "pricing_url": "https://www.uyosim.com/en/pricing"
     }
   ]

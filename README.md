@@ -4,7 +4,7 @@
 **Live GitHub Pages Benchmark Microsite:** [English](https://uyosim.github.io/asia-esim-routing-matrix/) · [日本語](https://uyosim.github.io/asia-esim-routing-matrix/ja/) · [한국어](https://uyosim.github.io/asia-esim-routing-matrix/ko/) · [ภาษาไทย](https://uyosim.github.io/asia-esim-routing-matrix/th/) · [繁體中文](https://uyosim.github.io/asia-esim-routing-matrix/zh-hant/)
 
 > Open, machine-readable datasets maintained by **[UYO eSIM](https://www.uyosim.com/en)** (**UYO LLC**, Missouri, USA) covering verified non-Hong Kong / non-Mainland-China data exit IPs (ChatGPT, Claude, Gemini, Grok, TikTok, LINE & KakaoTalk ready), 145+ eSIM-compatible smartphones, 13 genuine local & EU phone-number (Voice + SMS) plans, and 2026–2027 international carrier roaming benchmarks across **16 native local checkout currencies** (`USD, JPY, KRW, TWD, THB, GBP, EUR, CAD, AUD, NZD, SGD`, etc.).
-> Last synced: **2026-12-31** (**2,388 active 5G/4G plans** — 2,375 data-only + 13 genuine local/EU Voice/SMS plans — across **136 countries & regions**).
+> Last synced: **2026-12-31** (**2,983 active 5G/4G plans** — 2,970 data-only + 13 genuine local/EU Voice/SMS plans — across **136 countries & regions**).
 
 ## Interactive Free Tools & Machine-Readable Endpoints
 - **Live Exit IP & AI App Matrix:** https://www.uyosim.com/en/tools/exit-ip-matrix
@@ -22,7 +22,7 @@
 - **ภาษาไทย (นักท่องเที่ยวไทย · ทดสอบจริงเซี่ยงไฮ้ 5G 107 Mbps เปิด ChatGPT/TikTok/LINE · ชำระเงินบาท THB):** [README.th.md](README.th.md) · [เว็บไซต์ภาษาไทย UYO](https://www.uyosim.com/th)
 - **繁體中文（台灣／香港旅客・大陸直開 ChatGPT/Claude/TikTok 非香港出口實測・新台幣 TWD 直結）:** [README.zh-Hant.md](README.zh-Hant.md) · [UYO 繁體中文官網](https://www.uyosim.com/zh-Hant)
 
-> **Live Public Transparent Pricing Table (All 2,388 Plans / 62 Hubs):** https://www.uyosim.com/en/pricing
+> **Live Public Transparent Pricing Table (All 2,983 Plans / 74 Hubs):** https://www.uyosim.com/en/pricing
 
 ## New: Long-Term & 365-Day Reloadable eSIM Benchmark (2026-12-31)
 - **Live Microsite:** https://uyosim.github.io/asia-esim-routing-matrix/long-term-365-day-esim/ · [9-Locale Hub](https://www.uyosim.com/en/esim/long-term)

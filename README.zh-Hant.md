@@ -3,8 +3,8 @@
 **語言切換：** [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [ภาษาไทย](README.th.md) · **繁體中文**
 **GitHub Pages 靜態查詢站：** [繁體中文總覽](https://uyosim.github.io/asia-esim-routing-matrix/zh-hant/) · [電信漫遊比較](https://uyosim.github.io/asia-esim-routing-matrix/zh-hant/roaming-comparison/)
 
-> 本公開數據集（CC BY 4.0）由美國公司 **UYO LLC** 旗下 **[UYO eSIM 繁體中文官網](https://www.uyosim.com/zh-Hant)** 維護，整理台灣與香港旅客出國最重視的 **非香港／非大陸漫遊出口 IP（實測原生開啟 ChatGPT、Claude、Gemini、TikTok、LINE、Instagram、Google Maps）**、145+ 款支援 eSIM 手機清冊、以及 **136 個國家與地區共 2,388 款 5G/4G 方案**（支援 **新台幣 TWD** 直接結帳、免上傳護照、未安裝純數據 eSIM 享 30 天全額退費）。
-> 最後同步日期：**2026-12-30**
+> 本公開數據集（CC BY 4.0）由美國公司 **UYO LLC** 旗下 **[UYO eSIM 繁體中文官網](https://www.uyosim.com/zh-Hant)** 維護，整理台灣與香港旅客出國最重視的 **非香港／非大陸漫遊出口 IP（實測原生開啟 ChatGPT、Claude、Gemini、TikTok、LINE、Instagram、Google Maps）**、145+ 款支援 eSIM 手機清冊、以及 **136 個國家與地區共 2,983 款 5G/4G 方案**（支援 **新台幣 TWD** 直接結帳、免上傳護照、未安裝純數據 eSIM 享 30 天全額退費）。
+> 最後同步日期：**2027-01-02**
 
 ---
 
@@ -33,7 +33,7 @@
 
 ---
 
-## 3. 2026 熱門出國目的地 5G eSIM 價格與出口 IP 對照表（2026-12-30）
+## 3. 2026 熱門出國目的地 5G eSIM 價格與出口 IP 對照表（2027-01-02）
 
 | 目的地 | 最低起價 (USD) | 10GB / 30天方案 | 當地合作 5G/4G 電信 | 驗證漫遊出口 IP（非 HK） | 繁中方案頁 |
 | :--- | ---: | ---: | :--- | :--- | :--- |

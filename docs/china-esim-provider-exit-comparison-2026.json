@@ -2,7 +2,7 @@
   "dataset": "Mainland China Travel eSIM Provider Exit-IP & AI/Social App Comparison (Dec 2026)",
   "license": "CC-BY-4.0",
   "maintainedBy": "Kyren & UYO Connectivity Lab (UYO LLC)",
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2027-01-02",
   "sourceUrl": "https://www.uyosim.com/en/tests/china",
   "providers": [
     {
@@ -21,7 +21,7 @@
       "account_or_app_required": "No (20-sec web guest checkout, 16 native currencies incl. USD/JPY/KRW/TWD/THB/AUD/EUR/GBP)",
       "unused_data_refund_policy": "30-day full refund if uninstalled and unactivated",
       "open_verification_url": "https://www.uyosim.com/en/tests/china",
-      "last_checked": "2026-12-30"
+      "last_checked": "2027-01-02"
     },
     {
       "provider": "Airalo",

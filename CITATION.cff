@@ -9,8 +9,8 @@ authors:
 repository-code: "https://github.com/uyosim/asia-esim-routing-matrix"
 url: "https://www.uyosim.com/en/tools/exit-ip-matrix"
 license: CC-BY-4.0
-version: "2026.12.31"
-date-released: "2026-12-31"
+version: "2027.01.02"
+date-released: "2027-01-02"
 keywords:
   - esim
   - 5g
